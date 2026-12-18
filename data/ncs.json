@@ -1,0 +1,9752 @@
+[
+  {
+    "code": "NCS S 0300-N",
+    "name": null,
+    "hex": "#FFFFFF"
+  },
+  {
+    "code": "NCS S 0500-N",
+    "name": null,
+    "hex": "#FCFCFB"
+  },
+  {
+    "code": "NCS S 1000-N",
+    "name": null,
+    "hex": "#F2F2F0"
+  },
+  {
+    "code": "NCS S 1500-N",
+    "name": null,
+    "hex": "#E0DFDE"
+  },
+  {
+    "code": "NCS S 2000-N",
+    "name": null,
+    "hex": "#D8D8D7"
+  },
+  {
+    "code": "NCS S 2500-N",
+    "name": null,
+    "hex": "#CECDCC"
+  },
+  {
+    "code": "NCS S 3000-N",
+    "name": null,
+    "hex": "#C0BFBE"
+  },
+  {
+    "code": "NCS S 3500-N",
+    "name": null,
+    "hex": "#B0B0AF"
+  },
+  {
+    "code": "NCS S 4000-N",
+    "name": null,
+    "hex": "#A5A5A4"
+  },
+  {
+    "code": "NCS S 4500-N",
+    "name": null,
+    "hex": "#979796"
+  },
+  {
+    "code": "NCS S 5000-N",
+    "name": null,
+    "hex": "#8E8E8D"
+  },
+  {
+    "code": "NCS S 5500-N",
+    "name": null,
+    "hex": "#858583"
+  },
+  {
+    "code": "NCS S 6000-N",
+    "name": null,
+    "hex": "#7A7977"
+  },
+  {
+    "code": "NCS S 6500-N",
+    "name": null,
+    "hex": "#6D6D6B"
+  },
+  {
+    "code": "NCS S 7000-N",
+    "name": null,
+    "hex": "#60605E"
+  },
+  {
+    "code": "NCS S 7500-N",
+    "name": null,
+    "hex": "#545452"
+  },
+  {
+    "code": "NCS S 8000-N",
+    "name": null,
+    "hex": "#434241"
+  },
+  {
+    "code": "NCS S 8500-N",
+    "name": null,
+    "hex": "#262824"
+  },
+  {
+    "code": "NCS S 9000-N",
+    "name": null,
+    "hex": "#111410"
+  },
+  {
+    "code": "NCS S 0502-Y",
+    "name": null,
+    "hex": "#FFFDF2"
+  },
+  {
+    "code": "NCS S 0505-Y",
+    "name": null,
+    "hex": "#FFFBE7"
+  },
+  {
+    "code": "NCS S 0507-Y",
+    "name": null,
+    "hex": "#FFF9D6"
+  },
+  {
+    "code": "NCS S 0510-Y",
+    "name": null,
+    "hex": "#FFF8CA"
+  },
+  {
+    "code": "NCS S 0515-Y",
+    "name": null,
+    "hex": "#FFF6BE"
+  },
+  {
+    "code": "NCS S 0520-Y",
+    "name": null,
+    "hex": "#FFEEA7"
+  },
+  {
+    "code": "NCS S 0530-Y",
+    "name": null,
+    "hex": "#FFEB92"
+  },
+  {
+    "code": "NCS S 0540-Y",
+    "name": null,
+    "hex": "#FEE66B"
+  },
+  {
+    "code": "NCS S 0550-Y",
+    "name": null,
+    "hex": "#FDDD4E"
+  },
+  {
+    "code": "NCS S 0560-Y",
+    "name": null,
+    "hex": "#FDD72C"
+  },
+  {
+    "code": "NCS S 0570-Y",
+    "name": null,
+    "hex": "#FAD500"
+  },
+  {
+    "code": "NCS S 0580-Y",
+    "name": null,
+    "hex": "#F9CF00"
+  },
+  {
+    "code": "NCS S 1002-Y",
+    "name": null,
+    "hex": "#EAE8DB"
+  },
+  {
+    "code": "NCS S 1005-Y",
+    "name": null,
+    "hex": "#F5F0D3"
+  },
+  {
+    "code": "NCS S 1010-Y",
+    "name": null,
+    "hex": "#F4EAB5"
+  },
+  {
+    "code": "NCS S 1015-Y",
+    "name": null,
+    "hex": "#F6E9B0"
+  },
+  {
+    "code": "NCS S 1020-Y",
+    "name": null,
+    "hex": "#F4E5A3"
+  },
+  {
+    "code": "NCS S 1030-Y",
+    "name": null,
+    "hex": "#F6DE8A"
+  },
+  {
+    "code": "NCS S 1040-Y",
+    "name": null,
+    "hex": "#F9DD80"
+  },
+  {
+    "code": "NCS S 1050-Y",
+    "name": null,
+    "hex": "#FED74C"
+  },
+  {
+    "code": "NCS S 1060-Y",
+    "name": null,
+    "hex": "#FCD32B"
+  },
+  {
+    "code": "NCS S 1070-Y",
+    "name": null,
+    "hex": "#F7CA27"
+  },
+  {
+    "code": "NCS S 1080-Y",
+    "name": null,
+    "hex": "#ECBC00"
+  },
+  {
+    "code": "NCS S 1502-Y",
+    "name": null,
+    "hex": "#D5D3C7"
+  },
+  {
+    "code": "NCS S 1505-Y",
+    "name": null,
+    "hex": "#E5DFC4"
+  },
+  {
+    "code": "NCS S 1510-Y",
+    "name": null,
+    "hex": "#DED5A5"
+  },
+  {
+    "code": "NCS S 1515-Y",
+    "name": null,
+    "hex": "#DDD19A"
+  },
+  {
+    "code": "NCS S 2002-Y",
+    "name": null,
+    "hex": "#C9C8BD"
+  },
+  {
+    "code": "NCS S 2005-Y",
+    "name": null,
+    "hex": "#C8C4AD"
+  },
+  {
+    "code": "NCS S 2010-Y",
+    "name": null,
+    "hex": "#C6BE9E"
+  },
+  {
+    "code": "NCS S 2020-Y",
+    "name": null,
+    "hex": "#C8BB86"
+  },
+  {
+    "code": "NCS S 2030-Y",
+    "name": null,
+    "hex": "#CDB867"
+  },
+  {
+    "code": "NCS S 2040-Y",
+    "name": null,
+    "hex": "#D0B353"
+  },
+  {
+    "code": "NCS S 2050-Y",
+    "name": null,
+    "hex": "#CEA926"
+  },
+  {
+    "code": "NCS S 2060-Y",
+    "name": null,
+    "hex": "#C7A300"
+  },
+  {
+    "code": "NCS S 2070-Y",
+    "name": null,
+    "hex": "#C19F00"
+  },
+  {
+    "code": "NCS S 2502-Y",
+    "name": null,
+    "hex": "#B8B7AD"
+  },
+  {
+    "code": "NCS S 3010-Y",
+    "name": null,
+    "hex": "#AFA580"
+  },
+  {
+    "code": "NCS S 3020-Y",
+    "name": null,
+    "hex": "#B1A16D"
+  },
+  {
+    "code": "NCS S 3030-Y",
+    "name": null,
+    "hex": "#AF9B58"
+  },
+  {
+    "code": "NCS S 3040-Y",
+    "name": null,
+    "hex": "#A88A36"
+  },
+  {
+    "code": "NCS S 3050-Y",
+    "name": null,
+    "hex": "#9C7A19"
+  },
+  {
+    "code": "NCS S 3060-Y",
+    "name": null,
+    "hex": "#9C7900"
+  },
+  {
+    "code": "NCS S 3502-Y",
+    "name": null,
+    "hex": "#9A9B92"
+  },
+  {
+    "code": "NCS S 3560-Y",
+    "name": null,
+    "hex": "#987400"
+  },
+  {
+    "code": "NCS S 4020-Y",
+    "name": null,
+    "hex": "#907E47"
+  },
+  {
+    "code": "NCS S 4030-Y",
+    "name": null,
+    "hex": "#93792E"
+  },
+  {
+    "code": "NCS S 4040-Y",
+    "name": null,
+    "hex": "#8B6E13"
+  },
+  {
+    "code": "NCS S 4050-Y",
+    "name": null,
+    "hex": "#866800"
+  },
+  {
+    "code": "NCS S 4502-Y",
+    "name": null,
+    "hex": "#86867E"
+  },
+  {
+    "code": "NCS S 4550-Y",
+    "name": null,
+    "hex": "#816300"
+  },
+  {
+    "code": "NCS S 5020-Y",
+    "name": null,
+    "hex": "#746438"
+  },
+  {
+    "code": "NCS S 5030-Y",
+    "name": null,
+    "hex": "#765B14"
+  },
+  {
+    "code": "NCS S 5040-Y",
+    "name": null,
+    "hex": "#6A4F00"
+  },
+  {
+    "code": "NCS S 5502-Y",
+    "name": null,
+    "hex": "#6D6D66"
+  },
+  {
+    "code": "NCS S 6020-Y",
+    "name": null,
+    "hex": "#624F2C"
+  },
+  {
+    "code": "NCS S 6030-Y",
+    "name": null,
+    "hex": "#3E3000"
+  },
+  {
+    "code": "NCS S 6502-Y",
+    "name": null,
+    "hex": "#55554F"
+  },
+  {
+    "code": "NCS S 7020-Y",
+    "name": null,
+    "hex": "#433212"
+  },
+  {
+    "code": "NCS S 7502-Y",
+    "name": null,
+    "hex": "#353430"
+  },
+  {
+    "code": "NCS S 8502-Y",
+    "name": null,
+    "hex": "#151311"
+  },
+  {
+    "code": "NCS S 0505-Y10R",
+    "name": null,
+    "hex": "#FFF9E5"
+  },
+  {
+    "code": "NCS S 0510-Y10R",
+    "name": null,
+    "hex": "#FFF4C8"
+  },
+  {
+    "code": "NCS S 0515-Y10R",
+    "name": null,
+    "hex": "#FFEFB3"
+  },
+  {
+    "code": "NCS S 0520-Y10R",
+    "name": null,
+    "hex": "#FFEBA5"
+  },
+  {
+    "code": "NCS S 0530-Y10R",
+    "name": null,
+    "hex": "#FFE292"
+  },
+  {
+    "code": "NCS S 0540-Y10R",
+    "name": null,
+    "hex": "#FFDC7A"
+  },
+  {
+    "code": "NCS S 0550-Y10R",
+    "name": null,
+    "hex": "#FFD562"
+  },
+  {
+    "code": "NCS S 0560-Y10R",
+    "name": null,
+    "hex": "#FDC336"
+  },
+  {
+    "code": "NCS S 0570-Y10R",
+    "name": null,
+    "hex": "#FBBB22"
+  },
+  {
+    "code": "NCS S 0580-Y10R",
+    "name": null,
+    "hex": "#F8AF00"
+  },
+  {
+    "code": "NCS S 0804-Y10R",
+    "name": null,
+    "hex": "#FDF9EF"
+  },
+  {
+    "code": "NCS S 0907-Y10R",
+    "name": null,
+    "hex": "#F9EECB"
+  },
+  {
+    "code": "NCS S 1005-Y10R",
+    "name": null,
+    "hex": "#F3EACE"
+  },
+  {
+    "code": "NCS S 1010-Y10R",
+    "name": null,
+    "hex": "#F3E5B4"
+  },
+  {
+    "code": "NCS S 1015-Y10R",
+    "name": null,
+    "hex": "#F2E0A8"
+  },
+  {
+    "code": "NCS S 1020-Y10R",
+    "name": null,
+    "hex": "#F5E09F"
+  },
+  {
+    "code": "NCS S 1030-Y10R",
+    "name": null,
+    "hex": "#FADB8A"
+  },
+  {
+    "code": "NCS S 1040-Y10R",
+    "name": null,
+    "hex": "#FFD566"
+  },
+  {
+    "code": "NCS S 1050-Y10R",
+    "name": null,
+    "hex": "#FFCD4E"
+  },
+  {
+    "code": "NCS S 1060-Y10R",
+    "name": null,
+    "hex": "#FBC028"
+  },
+  {
+    "code": "NCS S 1070-Y10R",
+    "name": null,
+    "hex": "#F9BC00"
+  },
+  {
+    "code": "NCS S 1080-Y10R",
+    "name": null,
+    "hex": "#F8B500"
+  },
+  {
+    "code": "NCS S 1505-Y10R",
+    "name": null,
+    "hex": "#DED4B4"
+  },
+  {
+    "code": "NCS S 1510-Y10R",
+    "name": null,
+    "hex": "#E8DBAB"
+  },
+  {
+    "code": "NCS S 1515-Y10R",
+    "name": null,
+    "hex": "#E7D59F"
+  },
+  {
+    "code": "NCS S 2005-Y10R",
+    "name": null,
+    "hex": "#CBC1A5"
+  },
+  {
+    "code": "NCS S 2010-Y10R",
+    "name": null,
+    "hex": "#C8BD97"
+  },
+  {
+    "code": "NCS S 2020-Y10R",
+    "name": null,
+    "hex": "#D2BB7D"
+  },
+  {
+    "code": "NCS S 2030-Y10R",
+    "name": null,
+    "hex": "#D8B364"
+  },
+  {
+    "code": "NCS S 2040-Y10R",
+    "name": null,
+    "hex": "#E1AF55"
+  },
+  {
+    "code": "NCS S 2050-Y10R",
+    "name": null,
+    "hex": "#DEA73D"
+  },
+  {
+    "code": "NCS S 2060-Y10R",
+    "name": null,
+    "hex": "#D19518"
+  },
+  {
+    "code": "NCS S 2070-Y10R",
+    "name": null,
+    "hex": "#E19D00"
+  },
+  {
+    "code": "NCS S 3010-Y10R",
+    "name": null,
+    "hex": "#A79973"
+  },
+  {
+    "code": "NCS S 3020-Y10R",
+    "name": null,
+    "hex": "#B69F6B"
+  },
+  {
+    "code": "NCS S 3030-Y10R",
+    "name": null,
+    "hex": "#B49653"
+  },
+  {
+    "code": "NCS S 3040-Y10R",
+    "name": null,
+    "hex": "#B08538"
+  },
+  {
+    "code": "NCS S 3050-Y10R",
+    "name": null,
+    "hex": "#AF7812"
+  },
+  {
+    "code": "NCS S 3060-Y10R",
+    "name": null,
+    "hex": "#B57E00"
+  },
+  {
+    "code": "NCS S 4010-Y10R",
+    "name": null,
+    "hex": "#968560"
+  },
+  {
+    "code": "NCS S 4020-Y10R",
+    "name": null,
+    "hex": "#927645"
+  },
+  {
+    "code": "NCS S 4030-Y10R",
+    "name": null,
+    "hex": "#9C7736"
+  },
+  {
+    "code": "NCS S 4040-Y10R",
+    "name": null,
+    "hex": "#916623"
+  },
+  {
+    "code": "NCS S 4050-Y10R",
+    "name": null,
+    "hex": "#915C00"
+  },
+  {
+    "code": "NCS S 4055-Y10R",
+    "name": null,
+    "hex": "#955F00"
+  },
+  {
+    "code": "NCS S 5010-Y10R",
+    "name": null,
+    "hex": "#75684A"
+  },
+  {
+    "code": "NCS S 5020-Y10R",
+    "name": null,
+    "hex": "#7F623A"
+  },
+  {
+    "code": "NCS S 5030-Y10R",
+    "name": null,
+    "hex": "#825F2B"
+  },
+  {
+    "code": "NCS S 5040-Y10R",
+    "name": null,
+    "hex": "#714702"
+  },
+  {
+    "code": "NCS S 6010-Y10R",
+    "name": null,
+    "hex": "#6A5A41"
+  },
+  {
+    "code": "NCS S 6020-Y10R",
+    "name": null,
+    "hex": "#725330"
+  },
+  {
+    "code": "NCS S 6030-Y10R",
+    "name": null,
+    "hex": "#53330B"
+  },
+  {
+    "code": "NCS S 7010-Y10R",
+    "name": null,
+    "hex": "#5A4833"
+  },
+  {
+    "code": "NCS S 7020-Y10R",
+    "name": null,
+    "hex": "#442900"
+  },
+  {
+    "code": "NCS S 8010-Y10R",
+    "name": null,
+    "hex": "#2E2112"
+  },
+  {
+    "code": "NCS S 0505-Y20R",
+    "name": null,
+    "hex": "#FFF8E1"
+  },
+  {
+    "code": "NCS S 0507-Y20R",
+    "name": null,
+    "hex": "#FFF5D3"
+  },
+  {
+    "code": "NCS S 0510-Y20R",
+    "name": null,
+    "hex": "#FFF0BD"
+  },
+  {
+    "code": "NCS S 0515-Y20R",
+    "name": null,
+    "hex": "#FFEAB1"
+  },
+  {
+    "code": "NCS S 0520-Y20R",
+    "name": null,
+    "hex": "#FFE4A3"
+  },
+  {
+    "code": "NCS S 0530-Y20R",
+    "name": null,
+    "hex": "#FFD17A"
+  },
+  {
+    "code": "NCS S 0540-Y20R",
+    "name": null,
+    "hex": "#FFC05F"
+  },
+  {
+    "code": "NCS S 0550-Y20R",
+    "name": null,
+    "hex": "#FBB343"
+  },
+  {
+    "code": "NCS S 0560-Y20R",
+    "name": null,
+    "hex": "#F8A622"
+  },
+  {
+    "code": "NCS S 0570-Y20R",
+    "name": null,
+    "hex": "#F49A0A"
+  },
+  {
+    "code": "NCS S 0580-Y20R",
+    "name": null,
+    "hex": "#F49A00"
+  },
+  {
+    "code": "NCS S 0585-Y20R",
+    "name": null,
+    "hex": "#F49900"
+  },
+  {
+    "code": "NCS S 0603-Y20R",
+    "name": null,
+    "hex": "#FFFAEA"
+  },
+  {
+    "code": "NCS S 1005-Y20R",
+    "name": null,
+    "hex": "#F4EACC"
+  },
+  {
+    "code": "NCS S 1010-Y20R",
+    "name": null,
+    "hex": "#F4E7BD"
+  },
+  {
+    "code": "NCS S 1015-Y20R",
+    "name": null,
+    "hex": "#FFE7AF"
+  },
+  {
+    "code": "NCS S 1020-Y20R",
+    "name": null,
+    "hex": "#FFDE9F"
+  },
+  {
+    "code": "NCS S 1030-Y20R",
+    "name": null,
+    "hex": "#FFCB78"
+  },
+  {
+    "code": "NCS S 1040-Y20R",
+    "name": null,
+    "hex": "#FFC05E"
+  },
+  {
+    "code": "NCS S 1050-Y20R",
+    "name": null,
+    "hex": "#FAAC42"
+  },
+  {
+    "code": "NCS S 1060-Y20R",
+    "name": null,
+    "hex": "#F8A722"
+  },
+  {
+    "code": "NCS S 1070-Y20R",
+    "name": null,
+    "hex": "#F5A300"
+  },
+  {
+    "code": "NCS S 1080-Y20R",
+    "name": null,
+    "hex": "#F49900"
+  },
+  {
+    "code": "NCS S 1505-Y20R",
+    "name": null,
+    "hex": "#E4D9B9"
+  },
+  {
+    "code": "NCS S 1510-Y20R",
+    "name": null,
+    "hex": "#E7D4A8"
+  },
+  {
+    "code": "NCS S 1515-Y20R",
+    "name": null,
+    "hex": "#E7CF9C"
+  },
+  {
+    "code": "NCS S 2005-Y20R",
+    "name": null,
+    "hex": "#D4C9AD"
+  },
+  {
+    "code": "NCS S 2010-Y20R",
+    "name": null,
+    "hex": "#C9B892"
+  },
+  {
+    "code": "NCS S 2020-Y20R",
+    "name": null,
+    "hex": "#D6B47A"
+  },
+  {
+    "code": "NCS S 2030-Y20R",
+    "name": null,
+    "hex": "#D6A965"
+  },
+  {
+    "code": "NCS S 2040-Y20R",
+    "name": null,
+    "hex": "#EBAB57"
+  },
+  {
+    "code": "NCS S 2050-Y20R",
+    "name": null,
+    "hex": "#DB993D"
+  },
+  {
+    "code": "NCS S 2060-Y20R",
+    "name": null,
+    "hex": "#D78921"
+  },
+  {
+    "code": "NCS S 2070-Y20R",
+    "name": null,
+    "hex": "#DD8300"
+  },
+  {
+    "code": "NCS S 3005-Y20R",
+    "name": null,
+    "hex": "#A49B81"
+  },
+  {
+    "code": "NCS S 3010-Y20R",
+    "name": null,
+    "hex": "#A69371"
+  },
+  {
+    "code": "NCS S 3020-Y20R",
+    "name": null,
+    "hex": "#B59668"
+  },
+  {
+    "code": "NCS S 3030-Y20R",
+    "name": null,
+    "hex": "#B0884F"
+  },
+  {
+    "code": "NCS S 3040-Y20R",
+    "name": null,
+    "hex": "#AD7730"
+  },
+  {
+    "code": "NCS S 3050-Y20R",
+    "name": null,
+    "hex": "#B27014"
+  },
+  {
+    "code": "NCS S 3060-Y20R",
+    "name": null,
+    "hex": "#AF6600"
+  },
+  {
+    "code": "NCS S 3065-Y20R",
+    "name": null,
+    "hex": "#B36500"
+  },
+  {
+    "code": "NCS S 3560-Y20R",
+    "name": null,
+    "hex": "#A45D00"
+  },
+  {
+    "code": "NCS S 4005-Y20R",
+    "name": null,
+    "hex": "#8E846F"
+  },
+  {
+    "code": "NCS S 4020-Y20R",
+    "name": null,
+    "hex": "#957345"
+  },
+  {
+    "code": "NCS S 4030-Y20R",
+    "name": null,
+    "hex": "#9A6D37"
+  },
+  {
+    "code": "NCS S 4040-Y20R",
+    "name": null,
+    "hex": "#8F5E22"
+  },
+  {
+    "code": "NCS S 4050-Y20R",
+    "name": null,
+    "hex": "#8F4B00"
+  },
+  {
+    "code": "NCS S 5005-Y20R",
+    "name": null,
+    "hex": "#776D5C"
+  },
+  {
+    "code": "NCS S 5020-Y20R",
+    "name": null,
+    "hex": "#7D5C38"
+  },
+  {
+    "code": "NCS S 5030-Y20R",
+    "name": null,
+    "hex": "#8B602E"
+  },
+  {
+    "code": "NCS S 5040-Y20R",
+    "name": null,
+    "hex": "#7B4710"
+  },
+  {
+    "code": "NCS S 6005-Y20R",
+    "name": null,
+    "hex": "#5F5648"
+  },
+  {
+    "code": "NCS S 6020-Y20R",
+    "name": null,
+    "hex": "#714824"
+  },
+  {
+    "code": "NCS S 6030-Y20R",
+    "name": null,
+    "hex": "#592F0F"
+  },
+  {
+    "code": "NCS S 7005-Y20R",
+    "name": null,
+    "hex": "#3C352B"
+  },
+  {
+    "code": "NCS S 7020-Y20R",
+    "name": null,
+    "hex": "#4E3013"
+  },
+  {
+    "code": "NCS S 8005-Y20R",
+    "name": null,
+    "hex": "#30281D"
+  },
+  {
+    "code": "NCS S 8505-Y20R",
+    "name": null,
+    "hex": "#2F2317"
+  },
+  {
+    "code": "NCS S 0505-Y30R",
+    "name": null,
+    "hex": "#FFF5DC"
+  },
+  {
+    "code": "NCS S 0510-Y30R",
+    "name": null,
+    "hex": "#FFEFC6"
+  },
+  {
+    "code": "NCS S 0515-Y30R",
+    "name": null,
+    "hex": "#FFE1AA"
+  },
+  {
+    "code": "NCS S 0520-Y30R",
+    "name": null,
+    "hex": "#FFD89E"
+  },
+  {
+    "code": "NCS S 0530-Y30R",
+    "name": null,
+    "hex": "#FFCE90"
+  },
+  {
+    "code": "NCS S 0540-Y30R",
+    "name": null,
+    "hex": "#FEB25F"
+  },
+  {
+    "code": "NCS S 0550-Y30R",
+    "name": null,
+    "hex": "#F7993B"
+  },
+  {
+    "code": "NCS S 0560-Y30R",
+    "name": null,
+    "hex": "#F4941E"
+  },
+  {
+    "code": "NCS S 0570-Y30R",
+    "name": null,
+    "hex": "#F38F1B"
+  },
+  {
+    "code": "NCS S 0580-Y30R",
+    "name": null,
+    "hex": "#F08400"
+  },
+  {
+    "code": "NCS S 0585-Y30R",
+    "name": null,
+    "hex": "#F07E00"
+  },
+  {
+    "code": "NCS S 0804-Y30R",
+    "name": null,
+    "hex": "#FFF6E2"
+  },
+  {
+    "code": "NCS S 0907-Y30R",
+    "name": null,
+    "hex": "#F9ECD2"
+  },
+  {
+    "code": "NCS S 1005-Y30R",
+    "name": null,
+    "hex": "#F5EBD6"
+  },
+  {
+    "code": "NCS S 1010-Y30R",
+    "name": null,
+    "hex": "#FBE4B6"
+  },
+  {
+    "code": "NCS S 1015-Y30R",
+    "name": null,
+    "hex": "#FFE0AE"
+  },
+  {
+    "code": "NCS S 1020-Y30R",
+    "name": null,
+    "hex": "#FFD69F"
+  },
+  {
+    "code": "NCS S 1030-Y30R",
+    "name": null,
+    "hex": "#FFCB8A"
+  },
+  {
+    "code": "NCS S 1040-Y30R",
+    "name": null,
+    "hex": "#FEBA6F"
+  },
+  {
+    "code": "NCS S 1050-Y30R",
+    "name": null,
+    "hex": "#FDA951"
+  },
+  {
+    "code": "NCS S 1060-Y30R",
+    "name": null,
+    "hex": "#F7953A"
+  },
+  {
+    "code": "NCS S 1070-Y30R",
+    "name": null,
+    "hex": "#F3871C"
+  },
+  {
+    "code": "NCS S 1080-Y30R",
+    "name": null,
+    "hex": "#EF7900"
+  },
+  {
+    "code": "NCS S 1505-Y30R",
+    "name": null,
+    "hex": "#E9DEC4"
+  },
+  {
+    "code": "NCS S 1510-Y30R",
+    "name": null,
+    "hex": "#E7D3A7"
+  },
+  {
+    "code": "NCS S 1515-Y30R",
+    "name": null,
+    "hex": "#F1CB93"
+  },
+  {
+    "code": "NCS S 2005-Y30R",
+    "name": null,
+    "hex": "#D6CBB5"
+  },
+  {
+    "code": "NCS S 2010-Y30R",
+    "name": null,
+    "hex": "#CAB38D"
+  },
+  {
+    "code": "NCS S 2020-Y30R",
+    "name": null,
+    "hex": "#DDB27E"
+  },
+  {
+    "code": "NCS S 2030-Y30R",
+    "name": null,
+    "hex": "#DFA463"
+  },
+  {
+    "code": "NCS S 2040-Y30R",
+    "name": null,
+    "hex": "#E99E53"
+  },
+  {
+    "code": "NCS S 2050-Y30R",
+    "name": null,
+    "hex": "#E1873C"
+  },
+  {
+    "code": "NCS S 2060-Y30R",
+    "name": null,
+    "hex": "#E07D20"
+  },
+  {
+    "code": "NCS S 2070-Y30R",
+    "name": null,
+    "hex": "#DE7100"
+  },
+  {
+    "code": "NCS S 2570-Y30R",
+    "name": null,
+    "hex": "#CE6800"
+  },
+  {
+    "code": "NCS S 3010-Y30R",
+    "name": null,
+    "hex": "#B3A081"
+  },
+  {
+    "code": "NCS S 3020-Y30R",
+    "name": null,
+    "hex": "#B99368"
+  },
+  {
+    "code": "NCS S 3030-Y30R",
+    "name": null,
+    "hex": "#B88047"
+  },
+  {
+    "code": "NCS S 3040-Y30R",
+    "name": null,
+    "hex": "#B46D30"
+  },
+  {
+    "code": "NCS S 3050-Y30R",
+    "name": null,
+    "hex": "#BC6923"
+  },
+  {
+    "code": "NCS S 3060-Y30R",
+    "name": null,
+    "hex": "#C06000"
+  },
+  {
+    "code": "NCS S 3560-Y30R",
+    "name": null,
+    "hex": "#A65200"
+  },
+  {
+    "code": "NCS S 4010-Y30R",
+    "name": null,
+    "hex": "#947C5C"
+  },
+  {
+    "code": "NCS S 4020-Y30R",
+    "name": null,
+    "hex": "#966D44"
+  },
+  {
+    "code": "NCS S 4030-Y30R",
+    "name": null,
+    "hex": "#A26837"
+  },
+  {
+    "code": "NCS S 4040-Y30R",
+    "name": null,
+    "hex": "#97551E"
+  },
+  {
+    "code": "NCS S 4050-Y30R",
+    "name": null,
+    "hex": "#9B4800"
+  },
+  {
+    "code": "NCS S 4550-Y30R",
+    "name": null,
+    "hex": "#883F00"
+  },
+  {
+    "code": "NCS S 5010-Y30R",
+    "name": null,
+    "hex": "#7E6245"
+  },
+  {
+    "code": "NCS S 5020-Y30R",
+    "name": null,
+    "hex": "#7F5937"
+  },
+  {
+    "code": "NCS S 5030-Y30R",
+    "name": null,
+    "hex": "#885229"
+  },
+  {
+    "code": "NCS S 5040-Y30R",
+    "name": null,
+    "hex": "#7A3801"
+  },
+  {
+    "code": "NCS S 6010-Y30R",
+    "name": null,
+    "hex": "#6F533C"
+  },
+  {
+    "code": "NCS S 6020-Y30R",
+    "name": null,
+    "hex": "#704325"
+  },
+  {
+    "code": "NCS S 6030-Y30R",
+    "name": null,
+    "hex": "#592904"
+  },
+  {
+    "code": "NCS S 7010-Y30R",
+    "name": null,
+    "hex": "#584025"
+  },
+  {
+    "code": "NCS S 7020-Y30R",
+    "name": null,
+    "hex": "#4C2C15"
+  },
+  {
+    "code": "NCS S 8010-Y30R",
+    "name": null,
+    "hex": "#2D1B03"
+  },
+  {
+    "code": "NCS S 0505-Y40R",
+    "name": null,
+    "hex": "#FFF3D7"
+  },
+  {
+    "code": "NCS S 0507-Y40R",
+    "name": null,
+    "hex": "#FFF2D3"
+  },
+  {
+    "code": "NCS S 0510-Y40R",
+    "name": null,
+    "hex": "#FFEBC7"
+  },
+  {
+    "code": "NCS S 0515-Y40R",
+    "name": null,
+    "hex": "#FFE6B8"
+  },
+  {
+    "code": "NCS S 0520-Y40R",
+    "name": null,
+    "hex": "#FFD7A5"
+  },
+  {
+    "code": "NCS S 0530-Y40R",
+    "name": null,
+    "hex": "#FFC388"
+  },
+  {
+    "code": "NCS S 0540-Y40R",
+    "name": null,
+    "hex": "#FEAF6D"
+  },
+  {
+    "code": "NCS S 0550-Y40R",
+    "name": null,
+    "hex": "#FB974D"
+  },
+  {
+    "code": "NCS S 0560-Y40R",
+    "name": null,
+    "hex": "#F48032"
+  },
+  {
+    "code": "NCS S 0570-Y40R",
+    "name": null,
+    "hex": "#F27A1A"
+  },
+  {
+    "code": "NCS S 0580-Y40R",
+    "name": null,
+    "hex": "#EC6D00"
+  },
+  {
+    "code": "NCS S 0585-Y40R",
+    "name": null,
+    "hex": "#EC6D00"
+  },
+  {
+    "code": "NCS S 0603-Y40R",
+    "name": null,
+    "hex": "#FFF9E9"
+  },
+  {
+    "code": "NCS S 1005-Y40R",
+    "name": null,
+    "hex": "#F4E9D6"
+  },
+  {
+    "code": "NCS S 1010-Y40R",
+    "name": null,
+    "hex": "#F8DFC2"
+  },
+  {
+    "code": "NCS S 1015-Y40R",
+    "name": null,
+    "hex": "#FFDBAB"
+  },
+  {
+    "code": "NCS S 1020-Y40R",
+    "name": null,
+    "hex": "#FFCD9C"
+  },
+  {
+    "code": "NCS S 1030-Y40R",
+    "name": null,
+    "hex": "#FFBF84"
+  },
+  {
+    "code": "NCS S 1040-Y40R",
+    "name": null,
+    "hex": "#FEAF6D"
+  },
+  {
+    "code": "NCS S 1050-Y40R",
+    "name": null,
+    "hex": "#FC9E50"
+  },
+  {
+    "code": "NCS S 1060-Y40R",
+    "name": null,
+    "hex": "#F4802A"
+  },
+  {
+    "code": "NCS S 1070-Y40R",
+    "name": null,
+    "hex": "#F07800"
+  },
+  {
+    "code": "NCS S 1080-Y40R",
+    "name": null,
+    "hex": "#EC6200"
+  },
+  {
+    "code": "NCS S 1505-Y40R",
+    "name": null,
+    "hex": "#E6DAC2"
+  },
+  {
+    "code": "NCS S 1510-Y40R",
+    "name": null,
+    "hex": "#E7CDAC"
+  },
+  {
+    "code": "NCS S 1515-Y40R",
+    "name": null,
+    "hex": "#F1CC9D"
+  },
+  {
+    "code": "NCS S 2005-Y40R",
+    "name": null,
+    "hex": "#D2C4B0"
+  },
+  {
+    "code": "NCS S 2010-Y40R",
+    "name": null,
+    "hex": "#CDB089"
+  },
+  {
+    "code": "NCS S 2020-Y40R",
+    "name": null,
+    "hex": "#D5A576"
+  },
+  {
+    "code": "NCS S 2030-Y40R",
+    "name": null,
+    "hex": "#DC985F"
+  },
+  {
+    "code": "NCS S 2040-Y40R",
+    "name": null,
+    "hex": "#E68D4D"
+  },
+  {
+    "code": "NCS S 2050-Y40R",
+    "name": null,
+    "hex": "#E28037"
+  },
+  {
+    "code": "NCS S 2060-Y40R",
+    "name": null,
+    "hex": "#D1641A"
+  },
+  {
+    "code": "NCS S 2070-Y40R",
+    "name": null,
+    "hex": "#D65800"
+  },
+  {
+    "code": "NCS S 2570-Y40R",
+    "name": null,
+    "hex": "#C65100"
+  },
+  {
+    "code": "NCS S 3010-Y40R",
+    "name": null,
+    "hex": "#B8A183"
+  },
+  {
+    "code": "NCS S 3020-Y40R",
+    "name": null,
+    "hex": "#B88F66"
+  },
+  {
+    "code": "NCS S 3030-Y40R",
+    "name": null,
+    "hex": "#B57747"
+  },
+  {
+    "code": "NCS S 3040-Y40R",
+    "name": null,
+    "hex": "#BA6A37"
+  },
+  {
+    "code": "NCS S 3050-Y40R",
+    "name": null,
+    "hex": "#B9602C"
+  },
+  {
+    "code": "NCS S 3060-Y40R",
+    "name": null,
+    "hex": "#BD4C00"
+  },
+  {
+    "code": "NCS S 3560-Y40R",
+    "name": null,
+    "hex": "#A34000"
+  },
+  {
+    "code": "NCS S 4020-Y40R",
+    "name": null,
+    "hex": "#996B44"
+  },
+  {
+    "code": "NCS S 4030-Y40R",
+    "name": null,
+    "hex": "#9F5D34"
+  },
+  {
+    "code": "NCS S 4040-Y40R",
+    "name": null,
+    "hex": "#944B1F"
+  },
+  {
+    "code": "NCS S 4050-Y40R",
+    "name": null,
+    "hex": "#943804"
+  },
+  {
+    "code": "NCS S 4550-Y40R",
+    "name": null,
+    "hex": "#853000"
+  },
+  {
+    "code": "NCS S 5020-Y40R",
+    "name": null,
+    "hex": "#85573B"
+  },
+  {
+    "code": "NCS S 5030-Y40R",
+    "name": null,
+    "hex": "#834D28"
+  },
+  {
+    "code": "NCS S 5040-Y40R",
+    "name": null,
+    "hex": "#7A2B00"
+  },
+  {
+    "code": "NCS S 6020-Y40R",
+    "name": null,
+    "hex": "#703D21"
+  },
+  {
+    "code": "NCS S 6030-Y40R",
+    "name": null,
+    "hex": "#5E280E"
+  },
+  {
+    "code": "NCS S 7020-Y40R",
+    "name": null,
+    "hex": "#441E06"
+  },
+  {
+    "code": "NCS S 0502-Y50R",
+    "name": null,
+    "hex": "#FFFAED"
+  },
+  {
+    "code": "NCS S 0505-Y50R",
+    "name": null,
+    "hex": "#FFF3DB"
+  },
+  {
+    "code": "NCS S 0510-Y50R",
+    "name": null,
+    "hex": "#FFECD4"
+  },
+  {
+    "code": "NCS S 0515-Y50R",
+    "name": null,
+    "hex": "#FFE2BA"
+  },
+  {
+    "code": "NCS S 0520-Y50R",
+    "name": null,
+    "hex": "#FFD0A5"
+  },
+  {
+    "code": "NCS S 0530-Y50R",
+    "name": null,
+    "hex": "#FFBB86"
+  },
+  {
+    "code": "NCS S 0540-Y50R",
+    "name": null,
+    "hex": "#FEA66A"
+  },
+  {
+    "code": "NCS S 0550-Y50R",
+    "name": null,
+    "hex": "#FA8D4C"
+  },
+  {
+    "code": "NCS S 0560-Y50R",
+    "name": null,
+    "hex": "#F67E3D"
+  },
+  {
+    "code": "NCS S 0570-Y50R",
+    "name": null,
+    "hex": "#F17024"
+  },
+  {
+    "code": "NCS S 0580-Y50R",
+    "name": null,
+    "hex": "#EC6202"
+  },
+  {
+    "code": "NCS S 0585-Y50R",
+    "name": null,
+    "hex": "#EC6100"
+  },
+  {
+    "code": "NCS S 0804-Y50R",
+    "name": null,
+    "hex": "#F8EFDB"
+  },
+  {
+    "code": "NCS S 0907-Y50R",
+    "name": null,
+    "hex": "#F9E9D3"
+  },
+  {
+    "code": "NCS S 1002-Y50R",
+    "name": null,
+    "hex": "#F0E9DD"
+  },
+  {
+    "code": "NCS S 1005-Y50R",
+    "name": null,
+    "hex": "#F4E9D7"
+  },
+  {
+    "code": "NCS S 1010-Y50R",
+    "name": null,
+    "hex": "#FFE4C7"
+  },
+  {
+    "code": "NCS S 1015-Y50R",
+    "name": null,
+    "hex": "#FFD8AF"
+  },
+  {
+    "code": "NCS S 1020-Y50R",
+    "name": null,
+    "hex": "#FFCEA1"
+  },
+  {
+    "code": "NCS S 1030-Y50R",
+    "name": null,
+    "hex": "#FFB780"
+  },
+  {
+    "code": "NCS S 1040-Y50R",
+    "name": null,
+    "hex": "#FEA163"
+  },
+  {
+    "code": "NCS S 1050-Y50R",
+    "name": null,
+    "hex": "#F88847"
+  },
+  {
+    "code": "NCS S 1060-Y50R",
+    "name": null,
+    "hex": "#F47D32"
+  },
+  {
+    "code": "NCS S 1070-Y50R",
+    "name": null,
+    "hex": "#EE6316"
+  },
+  {
+    "code": "NCS S 1080-Y50R",
+    "name": null,
+    "hex": "#EB6100"
+  },
+  {
+    "code": "NCS S 1502-Y50R",
+    "name": null,
+    "hex": "#DAD4CA"
+  },
+  {
+    "code": "NCS S 1505-Y50R",
+    "name": null,
+    "hex": "#E9DBCB"
+  },
+  {
+    "code": "NCS S 1510-Y50R",
+    "name": null,
+    "hex": "#EBD1B3"
+  },
+  {
+    "code": "NCS S 1515-Y50R",
+    "name": null,
+    "hex": "#EFC39E"
+  },
+  {
+    "code": "NCS S 2002-Y50R",
+    "name": null,
+    "hex": "#C8C1B9"
+  },
+  {
+    "code": "NCS S 2005-Y50R",
+    "name": null,
+    "hex": "#D1C3B7"
+  },
+  {
+    "code": "NCS S 2010-Y50R",
+    "name": null,
+    "hex": "#CDB191"
+  },
+  {
+    "code": "NCS S 2020-Y50R",
+    "name": null,
+    "hex": "#DAA47D"
+  },
+  {
+    "code": "NCS S 2030-Y50R",
+    "name": null,
+    "hex": "#E99561"
+  },
+  {
+    "code": "NCS S 2040-Y50R",
+    "name": null,
+    "hex": "#E48249"
+  },
+  {
+    "code": "NCS S 2050-Y50R",
+    "name": null,
+    "hex": "#DF7133"
+  },
+  {
+    "code": "NCS S 2060-Y50R",
+    "name": null,
+    "hex": "#CB5017"
+  },
+  {
+    "code": "NCS S 2070-Y50R",
+    "name": null,
+    "hex": "#CB4900"
+  },
+  {
+    "code": "NCS S 2570-Y50R",
+    "name": null,
+    "hex": "#C53C00"
+  },
+  {
+    "code": "NCS S 3005-Y50R",
+    "name": null,
+    "hex": "#A59B8D"
+  },
+  {
+    "code": "NCS S 3010-Y50R",
+    "name": null,
+    "hex": "#B69A7E"
+  },
+  {
+    "code": "NCS S 3020-Y50R",
+    "name": null,
+    "hex": "#BB886B"
+  },
+  {
+    "code": "NCS S 3030-Y50R",
+    "name": null,
+    "hex": "#B4704C"
+  },
+  {
+    "code": "NCS S 3040-Y50R",
+    "name": null,
+    "hex": "#BA663D"
+  },
+  {
+    "code": "NCS S 3050-Y50R",
+    "name": null,
+    "hex": "#AE5227"
+  },
+  {
+    "code": "NCS S 3060-Y50R",
+    "name": null,
+    "hex": "#AB4000"
+  },
+  {
+    "code": "NCS S 3560-Y50R",
+    "name": null,
+    "hex": "#9C2D00"
+  },
+  {
+    "code": "NCS S 4005-Y50R",
+    "name": null,
+    "hex": "#887D73"
+  },
+  {
+    "code": "NCS S 4010-Y50R",
+    "name": null,
+    "hex": "#947B66"
+  },
+  {
+    "code": "NCS S 4020-Y50R",
+    "name": null,
+    "hex": "#976042"
+  },
+  {
+    "code": "NCS S 4030-Y50R",
+    "name": null,
+    "hex": "#9E5638"
+  },
+  {
+    "code": "NCS S 4040-Y50R",
+    "name": null,
+    "hex": "#93431E"
+  },
+  {
+    "code": "NCS S 4050-Y50R",
+    "name": null,
+    "hex": "#973400"
+  },
+  {
+    "code": "NCS S 4550-Y50R",
+    "name": null,
+    "hex": "#842500"
+  },
+  {
+    "code": "NCS S 5005-Y50R",
+    "name": null,
+    "hex": "#776D65"
+  },
+  {
+    "code": "NCS S 5010-Y50R",
+    "name": null,
+    "hex": "#745E4B"
+  },
+  {
+    "code": "NCS S 5020-Y50R",
+    "name": null,
+    "hex": "#85583F"
+  },
+  {
+    "code": "NCS S 5030-Y50R",
+    "name": null,
+    "hex": "#814428"
+  },
+  {
+    "code": "NCS S 5040-Y50R",
+    "name": null,
+    "hex": "#7C2B0A"
+  },
+  {
+    "code": "NCS S 6005-Y50R",
+    "name": null,
+    "hex": "#645953"
+  },
+  {
+    "code": "NCS S 6010-Y50R",
+    "name": null,
+    "hex": "#624A3D"
+  },
+  {
+    "code": "NCS S 6020-Y50R",
+    "name": null,
+    "hex": "#6C3E28"
+  },
+  {
+    "code": "NCS S 6030-Y50R",
+    "name": null,
+    "hex": "#622100"
+  },
+  {
+    "code": "NCS S 7005-Y50R",
+    "name": null,
+    "hex": "#2F2925"
+  },
+  {
+    "code": "NCS S 7010-Y50R",
+    "name": null,
+    "hex": "#513522"
+  },
+  {
+    "code": "NCS S 7020-Y50R",
+    "name": null,
+    "hex": "#431B00"
+  },
+  {
+    "code": "NCS S 8005-Y50R",
+    "name": null,
+    "hex": "#2F2620"
+  },
+  {
+    "code": "NCS S 8010-Y50R",
+    "name": null,
+    "hex": "#30251E"
+  },
+  {
+    "code": "NCS S 0505-Y60R",
+    "name": null,
+    "hex": "#FFF3E0"
+  },
+  {
+    "code": "NCS S 0507-Y60R",
+    "name": null,
+    "hex": "#FFF0D6"
+  },
+  {
+    "code": "NCS S 0510-Y60R",
+    "name": null,
+    "hex": "#FFEAD0"
+  },
+  {
+    "code": "NCS S 0515-Y60R",
+    "name": null,
+    "hex": "#FFE3C4"
+  },
+  {
+    "code": "NCS S 0520-Y60R",
+    "name": null,
+    "hex": "#FFD7B6"
+  },
+  {
+    "code": "NCS S 0530-Y60R",
+    "name": null,
+    "hex": "#FFBA92"
+  },
+  {
+    "code": "NCS S 0540-Y60R",
+    "name": null,
+    "hex": "#FDA276"
+  },
+  {
+    "code": "NCS S 0550-Y60R",
+    "name": null,
+    "hex": "#FB8C5B"
+  },
+  {
+    "code": "NCS S 0560-Y60R",
+    "name": null,
+    "hex": "#F77F44"
+  },
+  {
+    "code": "NCS S 0570-Y60R",
+    "name": null,
+    "hex": "#F0642C"
+  },
+  {
+    "code": "NCS S 0580-Y60R",
+    "name": null,
+    "hex": "#EB5716"
+  },
+  {
+    "code": "NCS S 0585-Y60R",
+    "name": null,
+    "hex": "#E74800"
+  },
+  {
+    "code": "NCS S 0603-Y60R",
+    "name": null,
+    "hex": "#FFF8EC"
+  },
+  {
+    "code": "NCS S 1005-Y60R",
+    "name": null,
+    "hex": "#F4E7D5"
+  },
+  {
+    "code": "NCS S 1010-Y60R",
+    "name": null,
+    "hex": "#FFE2C6"
+  },
+  {
+    "code": "NCS S 1015-Y60R",
+    "name": null,
+    "hex": "#FFD5B1"
+  },
+  {
+    "code": "NCS S 1020-Y60R",
+    "name": null,
+    "hex": "#FFC49D"
+  },
+  {
+    "code": "NCS S 1030-Y60R",
+    "name": null,
+    "hex": "#FDAE86"
+  },
+  {
+    "code": "NCS S 1040-Y60R",
+    "name": null,
+    "hex": "#FC9562"
+  },
+  {
+    "code": "NCS S 1050-Y60R",
+    "name": null,
+    "hex": "#F87F46"
+  },
+  {
+    "code": "NCS S 1060-Y60R",
+    "name": null,
+    "hex": "#F0642C"
+  },
+  {
+    "code": "NCS S 1070-Y60R",
+    "name": null,
+    "hex": "#EE6119"
+  },
+  {
+    "code": "NCS S 1080-Y60R",
+    "name": null,
+    "hex": "#E74800"
+  },
+  {
+    "code": "NCS S 1505-Y60R",
+    "name": null,
+    "hex": "#E8D8C9"
+  },
+  {
+    "code": "NCS S 1510-Y60R",
+    "name": null,
+    "hex": "#E5C4A7"
+  },
+  {
+    "code": "NCS S 1515-Y60R",
+    "name": null,
+    "hex": "#F0C4A3"
+  },
+  {
+    "code": "NCS S 2005-Y60R",
+    "name": null,
+    "hex": "#CDBEB2"
+  },
+  {
+    "code": "NCS S 2010-Y60R",
+    "name": null,
+    "hex": "#D1B094"
+  },
+  {
+    "code": "NCS S 2020-Y60R",
+    "name": null,
+    "hex": "#D49F81"
+  },
+  {
+    "code": "NCS S 2030-Y60R",
+    "name": null,
+    "hex": "#EA9571"
+  },
+  {
+    "code": "NCS S 2040-Y60R",
+    "name": null,
+    "hex": "#E47C56"
+  },
+  {
+    "code": "NCS S 2050-Y60R",
+    "name": null,
+    "hex": "#DF6B3A"
+  },
+  {
+    "code": "NCS S 2060-Y60R",
+    "name": null,
+    "hex": "#CD4D18"
+  },
+  {
+    "code": "NCS S 2070-Y60R",
+    "name": null,
+    "hex": "#C33706"
+  },
+  {
+    "code": "NCS S 2075-Y60R",
+    "name": null,
+    "hex": "#D03200"
+  },
+  {
+    "code": "NCS S 2570-Y60R",
+    "name": null,
+    "hex": "#BF3A00"
+  },
+  {
+    "code": "NCS S 3010-Y60R",
+    "name": null,
+    "hex": "#B59684"
+  },
+  {
+    "code": "NCS S 3020-Y60R",
+    "name": null,
+    "hex": "#B78A6E"
+  },
+  {
+    "code": "NCS S 3030-Y60R",
+    "name": null,
+    "hex": "#B46D4F"
+  },
+  {
+    "code": "NCS S 3040-Y60R",
+    "name": null,
+    "hex": "#B35D3C"
+  },
+  {
+    "code": "NCS S 3050-Y60R",
+    "name": null,
+    "hex": "#AF400B"
+  },
+  {
+    "code": "NCS S 3060-Y60R",
+    "name": null,
+    "hex": "#B33200"
+  },
+  {
+    "code": "NCS S 3560-Y60R",
+    "name": null,
+    "hex": "#962300"
+  },
+  {
+    "code": "NCS S 4020-Y60R",
+    "name": null,
+    "hex": "#95644D"
+  },
+  {
+    "code": "NCS S 4030-Y60R",
+    "name": null,
+    "hex": "#934D33"
+  },
+  {
+    "code": "NCS S 4040-Y60R",
+    "name": null,
+    "hex": "#923C1C"
+  },
+  {
+    "code": "NCS S 4050-Y60R",
+    "name": null,
+    "hex": "#922705"
+  },
+  {
+    "code": "NCS S 4550-Y60R",
+    "name": null,
+    "hex": "#7D1D03"
+  },
+  {
+    "code": "NCS S 5020-Y60R",
+    "name": null,
+    "hex": "#845341"
+  },
+  {
+    "code": "NCS S 5030-Y60R",
+    "name": null,
+    "hex": "#803C24"
+  },
+  {
+    "code": "NCS S 5040-Y60R",
+    "name": null,
+    "hex": "#6E1B00"
+  },
+  {
+    "code": "NCS S 6020-Y60R",
+    "name": null,
+    "hex": "#6F381F"
+  },
+  {
+    "code": "NCS S 6030-Y60R",
+    "name": null,
+    "hex": "#5F1800"
+  },
+  {
+    "code": "NCS S 7020-Y60R",
+    "name": null,
+    "hex": "#441904"
+  },
+  {
+    "code": "NCS S 0505-Y70R",
+    "name": null,
+    "hex": "#FFF2E2"
+  },
+  {
+    "code": "NCS S 0510-Y70R",
+    "name": null,
+    "hex": "#FFF0DB"
+  },
+  {
+    "code": "NCS S 0515-Y70R",
+    "name": null,
+    "hex": "#FFE4CA"
+  },
+  {
+    "code": "NCS S 0520-Y70R",
+    "name": null,
+    "hex": "#FFD0B8"
+  },
+  {
+    "code": "NCS S 0530-Y70R",
+    "name": null,
+    "hex": "#FEAE91"
+  },
+  {
+    "code": "NCS S 0540-Y70R",
+    "name": null,
+    "hex": "#FE9978"
+  },
+  {
+    "code": "NCS S 0550-Y70R",
+    "name": null,
+    "hex": "#FB835C"
+  },
+  {
+    "code": "NCS S 0560-Y70R",
+    "name": null,
+    "hex": "#F56A44"
+  },
+  {
+    "code": "NCS S 0570-Y70R",
+    "name": null,
+    "hex": "#ED4E29"
+  },
+  {
+    "code": "NCS S 0580-Y70R",
+    "name": null,
+    "hex": "#E94815"
+  },
+  {
+    "code": "NCS S 0585-Y70R",
+    "name": null,
+    "hex": "#E02F07"
+  },
+  {
+    "code": "NCS S 0804-Y70R",
+    "name": null,
+    "hex": "#FFF5EC"
+  },
+  {
+    "code": "NCS S 0907-Y70R",
+    "name": null,
+    "hex": "#F7E4D1"
+  },
+  {
+    "code": "NCS S 1005-Y70R",
+    "name": null,
+    "hex": "#F4E7D5"
+  },
+  {
+    "code": "NCS S 1010-Y70R",
+    "name": null,
+    "hex": "#FFDDCA"
+  },
+  {
+    "code": "NCS S 1015-Y70R",
+    "name": null,
+    "hex": "#FFD2BB"
+  },
+  {
+    "code": "NCS S 1020-Y70R",
+    "name": null,
+    "hex": "#FFC1A6"
+  },
+  {
+    "code": "NCS S 1030-Y70R",
+    "name": null,
+    "hex": "#FFA88B"
+  },
+  {
+    "code": "NCS S 1040-Y70R",
+    "name": null,
+    "hex": "#FF977C"
+  },
+  {
+    "code": "NCS S 1050-Y70R",
+    "name": null,
+    "hex": "#F98050"
+  },
+  {
+    "code": "NCS S 1060-Y70R",
+    "name": null,
+    "hex": "#F4653F"
+  },
+  {
+    "code": "NCS S 1070-Y70R",
+    "name": null,
+    "hex": "#EC4B30"
+  },
+  {
+    "code": "NCS S 1080-Y70R",
+    "name": null,
+    "hex": "#E23403"
+  },
+  {
+    "code": "NCS S 1505-Y70R",
+    "name": null,
+    "hex": "#E7D4C7"
+  },
+  {
+    "code": "NCS S 1510-Y70R",
+    "name": null,
+    "hex": "#E5C5B0"
+  },
+  {
+    "code": "NCS S 1515-Y70R",
+    "name": null,
+    "hex": "#F0C4AA"
+  },
+  {
+    "code": "NCS S 2005-Y70R",
+    "name": null,
+    "hex": "#C6B6AC"
+  },
+  {
+    "code": "NCS S 2010-Y70R",
+    "name": null,
+    "hex": "#D1AF9E"
+  },
+  {
+    "code": "NCS S 2020-Y70R",
+    "name": null,
+    "hex": "#DEA187"
+  },
+  {
+    "code": "NCS S 2030-Y70R",
+    "name": null,
+    "hex": "#E98C6F"
+  },
+  {
+    "code": "NCS S 2040-Y70R",
+    "name": null,
+    "hex": "#DE7758"
+  },
+  {
+    "code": "NCS S 2050-Y70R",
+    "name": null,
+    "hex": "#DF6241"
+  },
+  {
+    "code": "NCS S 2060-Y70R",
+    "name": null,
+    "hex": "#CB401E"
+  },
+  {
+    "code": "NCS S 2070-Y70R",
+    "name": null,
+    "hex": "#CD2A03"
+  },
+  {
+    "code": "NCS S 2075-Y70R",
+    "name": null,
+    "hex": "#C22308"
+  },
+  {
+    "code": "NCS S 2570-Y70R",
+    "name": null,
+    "hex": "#B12304"
+  },
+  {
+    "code": "NCS S 3010-Y70R",
+    "name": null,
+    "hex": "#AC9385"
+  },
+  {
+    "code": "NCS S 3020-Y70R",
+    "name": null,
+    "hex": "#B7836F"
+  },
+  {
+    "code": "NCS S 3030-Y70R",
+    "name": null,
+    "hex": "#B46E56"
+  },
+  {
+    "code": "NCS S 3040-Y70R",
+    "name": null,
+    "hex": "#B75E45"
+  },
+  {
+    "code": "NCS S 3050-Y70R",
+    "name": null,
+    "hex": "#B74030"
+  },
+  {
+    "code": "NCS S 3060-Y70R",
+    "name": null,
+    "hex": "#A0270B"
+  },
+  {
+    "code": "NCS S 3560-Y70R",
+    "name": null,
+    "hex": "#921A0E"
+  },
+  {
+    "code": "NCS S 4010-Y70R",
+    "name": null,
+    "hex": "#90776E"
+  },
+  {
+    "code": "NCS S 4020-Y70R",
+    "name": null,
+    "hex": "#925F4A"
+  },
+  {
+    "code": "NCS S 4030-Y70R",
+    "name": null,
+    "hex": "#98503B"
+  },
+  {
+    "code": "NCS S 4040-Y70R",
+    "name": null,
+    "hex": "#963E29"
+  },
+  {
+    "code": "NCS S 4050-Y70R",
+    "name": null,
+    "hex": "#8A1F07"
+  },
+  {
+    "code": "NCS S 4550-Y70R",
+    "name": null,
+    "hex": "#81220F"
+  },
+  {
+    "code": "NCS S 5010-Y70R",
+    "name": null,
+    "hex": "#745B53"
+  },
+  {
+    "code": "NCS S 5020-Y70R",
+    "name": null,
+    "hex": "#834E3F"
+  },
+  {
+    "code": "NCS S 5030-Y70R",
+    "name": null,
+    "hex": "#81402F"
+  },
+  {
+    "code": "NCS S 5040-Y70R",
+    "name": null,
+    "hex": "#721C0B"
+  },
+  {
+    "code": "NCS S 6010-Y70R",
+    "name": null,
+    "hex": "#634E43"
+  },
+  {
+    "code": "NCS S 6020-Y70R",
+    "name": null,
+    "hex": "#6B3728"
+  },
+  {
+    "code": "NCS S 6030-Y70R",
+    "name": null,
+    "hex": "#682519"
+  },
+  {
+    "code": "NCS S 7010-Y70R",
+    "name": null,
+    "hex": "#4F342A"
+  },
+  {
+    "code": "NCS S 7020-Y70R",
+    "name": null,
+    "hex": "#441C13"
+  },
+  {
+    "code": "NCS S 8010-Y70R",
+    "name": null,
+    "hex": "#2E1410"
+  },
+  {
+    "code": "NCS S 0505-Y80R",
+    "name": null,
+    "hex": "#FFF2E7"
+  },
+  {
+    "code": "NCS S 0507-Y80R",
+    "name": null,
+    "hex": "#FFF1E3"
+  },
+  {
+    "code": "NCS S 0510-Y80R",
+    "name": null,
+    "hex": "#FFEEE1"
+  },
+  {
+    "code": "NCS S 0515-Y80R",
+    "name": null,
+    "hex": "#FFE2D2"
+  },
+  {
+    "code": "NCS S 0520-Y80R",
+    "name": null,
+    "hex": "#FFD3C0"
+  },
+  {
+    "code": "NCS S 0530-Y80R",
+    "name": null,
+    "hex": "#FFB9A2"
+  },
+  {
+    "code": "NCS S 0540-Y80R",
+    "name": null,
+    "hex": "#FFA499"
+  },
+  {
+    "code": "NCS S 0550-Y80R",
+    "name": null,
+    "hex": "#FA7871"
+  },
+  {
+    "code": "NCS S 0560-Y80R",
+    "name": null,
+    "hex": "#F25A59"
+  },
+  {
+    "code": "NCS S 0570-Y80R",
+    "name": null,
+    "hex": "#E9473C"
+  },
+  {
+    "code": "NCS S 0580-Y80R",
+    "name": null,
+    "hex": "#E23420"
+  },
+  {
+    "code": "NCS S 0585-Y80R",
+    "name": null,
+    "hex": "#E33832"
+  },
+  {
+    "code": "NCS S 0603-Y80R",
+    "name": null,
+    "hex": "#FFFAF4"
+  },
+  {
+    "code": "NCS S 1005-Y80R",
+    "name": null,
+    "hex": "#F3E7DD"
+  },
+  {
+    "code": "NCS S 1010-Y80R",
+    "name": null,
+    "hex": "#FBDFD3"
+  },
+  {
+    "code": "NCS S 1015-Y80R",
+    "name": null,
+    "hex": "#FFD4C6"
+  },
+  {
+    "code": "NCS S 1020-Y80R",
+    "name": null,
+    "hex": "#FFC8B3"
+  },
+  {
+    "code": "NCS S 1030-Y80R",
+    "name": null,
+    "hex": "#FFAB97"
+  },
+  {
+    "code": "NCS S 1040-Y80R",
+    "name": null,
+    "hex": "#FF9689"
+  },
+  {
+    "code": "NCS S 1050-Y80R",
+    "name": null,
+    "hex": "#FB806B"
+  },
+  {
+    "code": "NCS S 1060-Y80R",
+    "name": null,
+    "hex": "#F4665B"
+  },
+  {
+    "code": "NCS S 1070-Y80R",
+    "name": null,
+    "hex": "#EB4B44"
+  },
+  {
+    "code": "NCS S 1080-Y80R",
+    "name": null,
+    "hex": "#DE2A19"
+  },
+  {
+    "code": "NCS S 1085-Y80R",
+    "name": null,
+    "hex": "#DA1D16"
+  },
+  {
+    "code": "NCS S 1505-Y80R",
+    "name": null,
+    "hex": "#DED3CB"
+  },
+  {
+    "code": "NCS S 1510-Y80R",
+    "name": null,
+    "hex": "#E6CBBB"
+  },
+  {
+    "code": "NCS S 1515-Y80R",
+    "name": null,
+    "hex": "#F0C5B3"
+  },
+  {
+    "code": "NCS S 1580-Y80R",
+    "name": null,
+    "hex": "#C6121A"
+  },
+  {
+    "code": "NCS S 2005-Y80R",
+    "name": null,
+    "hex": "#C6B6AC"
+  },
+  {
+    "code": "NCS S 2010-Y80R",
+    "name": null,
+    "hex": "#CEAFA5"
+  },
+  {
+    "code": "NCS S 2020-Y80R",
+    "name": null,
+    "hex": "#D5A190"
+  },
+  {
+    "code": "NCS S 2030-Y80R",
+    "name": null,
+    "hex": "#DE8875"
+  },
+  {
+    "code": "NCS S 2040-Y80R",
+    "name": null,
+    "hex": "#EA7E6D"
+  },
+  {
+    "code": "NCS S 2050-Y80R",
+    "name": null,
+    "hex": "#E46757"
+  },
+  {
+    "code": "NCS S 2060-Y80R",
+    "name": null,
+    "hex": "#CE463D"
+  },
+  {
+    "code": "NCS S 2070-Y80R",
+    "name": null,
+    "hex": "#BF302B"
+  },
+  {
+    "code": "NCS S 2570-Y80R",
+    "name": null,
+    "hex": "#9E170B"
+  },
+  {
+    "code": "NCS S 3005-Y80R",
+    "name": null,
+    "hex": "#A5968F"
+  },
+  {
+    "code": "NCS S 3010-Y80R",
+    "name": null,
+    "hex": "#AD958C"
+  },
+  {
+    "code": "NCS S 3020-Y80R",
+    "name": null,
+    "hex": "#B17F72"
+  },
+  {
+    "code": "NCS S 3030-Y80R",
+    "name": null,
+    "hex": "#B16C60"
+  },
+  {
+    "code": "NCS S 3040-Y80R",
+    "name": null,
+    "hex": "#B05343"
+  },
+  {
+    "code": "NCS S 3050-Y80R",
+    "name": null,
+    "hex": "#A44130"
+  },
+  {
+    "code": "NCS S 3060-Y80R",
+    "name": null,
+    "hex": "#9B1D10"
+  },
+  {
+    "code": "NCS S 3560-Y80R",
+    "name": null,
+    "hex": "#7E0E0F"
+  },
+  {
+    "code": "NCS S 4005-Y80R",
+    "name": null,
+    "hex": "#8D817C"
+  },
+  {
+    "code": "NCS S 4020-Y80R",
+    "name": null,
+    "hex": "#8E5A50"
+  },
+  {
+    "code": "NCS S 4030-Y80R",
+    "name": null,
+    "hex": "#965146"
+  },
+  {
+    "code": "NCS S 4040-Y80R",
+    "name": null,
+    "hex": "#953C36"
+  },
+  {
+    "code": "NCS S 4050-Y80R",
+    "name": null,
+    "hex": "#892725"
+  },
+  {
+    "code": "NCS S 4550-Y80R",
+    "name": null,
+    "hex": "#6B0B0A"
+  },
+  {
+    "code": "NCS S 5005-Y80R",
+    "name": null,
+    "hex": "#776C64"
+  },
+  {
+    "code": "NCS S 5020-Y80R",
+    "name": null,
+    "hex": "#7B473F"
+  },
+  {
+    "code": "NCS S 5030-Y80R",
+    "name": null,
+    "hex": "#82392F"
+  },
+  {
+    "code": "NCS S 5040-Y80R",
+    "name": null,
+    "hex": "#6C1311"
+  },
+  {
+    "code": "NCS S 6005-Y80R",
+    "name": null,
+    "hex": "#645952"
+  },
+  {
+    "code": "NCS S 6020-Y80R",
+    "name": null,
+    "hex": "#6D3A32"
+  },
+  {
+    "code": "NCS S 6030-Y80R",
+    "name": null,
+    "hex": "#5E1E1B"
+  },
+  {
+    "code": "NCS S 7005-Y80R",
+    "name": null,
+    "hex": "#493E3A"
+  },
+  {
+    "code": "NCS S 7020-Y80R",
+    "name": null,
+    "hex": "#431813"
+  },
+  {
+    "code": "NCS S 8005-Y80R",
+    "name": null,
+    "hex": "#231616"
+  },
+  {
+    "code": "NCS S 8505-Y80R",
+    "name": null,
+    "hex": "#231715"
+  },
+  {
+    "code": "NCS S 0505-Y90R",
+    "name": null,
+    "hex": "#FFF5EC"
+  },
+  {
+    "code": "NCS S 0510-Y90R",
+    "name": null,
+    "hex": "#FFE9E2"
+  },
+  {
+    "code": "NCS S 0515-Y90R",
+    "name": null,
+    "hex": "#FFE0D5"
+  },
+  {
+    "code": "NCS S 0520-Y90R",
+    "name": null,
+    "hex": "#FFCFC5"
+  },
+  {
+    "code": "NCS S 0530-Y90R",
+    "name": null,
+    "hex": "#FFBEB2"
+  },
+  {
+    "code": "NCS S 0540-Y90R",
+    "name": null,
+    "hex": "#FFA19D"
+  },
+  {
+    "code": "NCS S 0550-Y90R",
+    "name": null,
+    "hex": "#FA7870"
+  },
+  {
+    "code": "NCS S 0560-Y90R",
+    "name": null,
+    "hex": "#F05554"
+  },
+  {
+    "code": "NCS S 0570-Y90R",
+    "name": null,
+    "hex": "#E6373F"
+  },
+  {
+    "code": "NCS S 0580-Y90R",
+    "name": null,
+    "hex": "#D91023"
+  },
+  {
+    "code": "NCS S 0804-Y90R",
+    "name": null,
+    "hex": "#FBF1E5"
+  },
+  {
+    "code": "NCS S 0907-Y90R",
+    "name": null,
+    "hex": "#FCEDE3"
+  },
+  {
+    "code": "NCS S 1005-Y90R",
+    "name": null,
+    "hex": "#F3E5DC"
+  },
+  {
+    "code": "NCS S 1010-Y90R",
+    "name": null,
+    "hex": "#FCE0D3"
+  },
+  {
+    "code": "NCS S 1015-Y90R",
+    "name": null,
+    "hex": "#FFD1C4"
+  },
+  {
+    "code": "NCS S 1020-Y90R",
+    "name": null,
+    "hex": "#FFC7B9"
+  },
+  {
+    "code": "NCS S 1030-Y90R",
+    "name": null,
+    "hex": "#FFABA4"
+  },
+  {
+    "code": "NCS S 1040-Y90R",
+    "name": null,
+    "hex": "#FF9B95"
+  },
+  {
+    "code": "NCS S 1050-Y90R",
+    "name": null,
+    "hex": "#FC7F73"
+  },
+  {
+    "code": "NCS S 1060-Y90R",
+    "name": null,
+    "hex": "#F36359"
+  },
+  {
+    "code": "NCS S 1070-Y90R",
+    "name": null,
+    "hex": "#E83F41"
+  },
+  {
+    "code": "NCS S 1080-Y90R",
+    "name": null,
+    "hex": "#CF1021"
+  },
+  {
+    "code": "NCS S 1085-Y90R",
+    "name": null,
+    "hex": "#D00B25"
+  },
+  {
+    "code": "NCS S 1505-Y90R",
+    "name": null,
+    "hex": "#DDCFC8"
+  },
+  {
+    "code": "NCS S 1510-Y90R",
+    "name": null,
+    "hex": "#E5C5B7"
+  },
+  {
+    "code": "NCS S 1515-Y90R",
+    "name": null,
+    "hex": "#EFC0B0"
+  },
+  {
+    "code": "NCS S 1580-Y90R",
+    "name": null,
+    "hex": "#BD0721"
+  },
+  {
+    "code": "NCS S 2005-Y90R",
+    "name": null,
+    "hex": "#C5B3AB"
+  },
+  {
+    "code": "NCS S 2010-Y90R",
+    "name": null,
+    "hex": "#CEB0A8"
+  },
+  {
+    "code": "NCS S 2020-Y90R",
+    "name": null,
+    "hex": "#D69990"
+  },
+  {
+    "code": "NCS S 2030-Y90R",
+    "name": null,
+    "hex": "#D38277"
+  },
+  {
+    "code": "NCS S 2040-Y90R",
+    "name": null,
+    "hex": "#D1736A"
+  },
+  {
+    "code": "NCS S 2050-Y90R",
+    "name": null,
+    "hex": "#C9584E"
+  },
+  {
+    "code": "NCS S 2060-Y90R",
+    "name": null,
+    "hex": "#BE453F"
+  },
+  {
+    "code": "NCS S 2070-Y90R",
+    "name": null,
+    "hex": "#B51F27"
+  },
+  {
+    "code": "NCS S 2570-Y90R",
+    "name": null,
+    "hex": "#960A18"
+  },
+  {
+    "code": "NCS S 3010-Y90R",
+    "name": null,
+    "hex": "#A68D86"
+  },
+  {
+    "code": "NCS S 3020-Y90R",
+    "name": null,
+    "hex": "#A6766C"
+  },
+  {
+    "code": "NCS S 3030-Y90R",
+    "name": null,
+    "hex": "#AD6360"
+  },
+  {
+    "code": "NCS S 3040-Y90R",
+    "name": null,
+    "hex": "#B3514F"
+  },
+  {
+    "code": "NCS S 3050-Y90R",
+    "name": null,
+    "hex": "#B03F3E"
+  },
+  {
+    "code": "NCS S 3060-Y90R",
+    "name": null,
+    "hex": "#9B2428"
+  },
+  {
+    "code": "NCS S 3560-Y90R",
+    "name": null,
+    "hex": "#7E1118"
+  },
+  {
+    "code": "NCS S 4010-Y90R",
+    "name": null,
+    "hex": "#8B746B"
+  },
+  {
+    "code": "NCS S 4020-Y90R",
+    "name": null,
+    "hex": "#8B5954"
+  },
+  {
+    "code": "NCS S 4030-Y90R",
+    "name": null,
+    "hex": "#904741"
+  },
+  {
+    "code": "NCS S 4040-Y90R",
+    "name": null,
+    "hex": "#8C3431"
+  },
+  {
+    "code": "NCS S 4050-Y90R",
+    "name": null,
+    "hex": "#841D22"
+  },
+  {
+    "code": "NCS S 4550-Y90R",
+    "name": null,
+    "hex": "#6B0E12"
+  },
+  {
+    "code": "NCS S 5010-Y90R",
+    "name": null,
+    "hex": "#755D58"
+  },
+  {
+    "code": "NCS S 5020-Y90R",
+    "name": null,
+    "hex": "#764944"
+  },
+  {
+    "code": "NCS S 5030-Y90R",
+    "name": null,
+    "hex": "#743331"
+  },
+  {
+    "code": "NCS S 5040-Y90R",
+    "name": null,
+    "hex": "#530C07"
+  },
+  {
+    "code": "NCS S 5540-Y90R",
+    "name": null,
+    "hex": "#460304"
+  },
+  {
+    "code": "NCS S 6010-Y90R",
+    "name": null,
+    "hex": "#5D4644"
+  },
+  {
+    "code": "NCS S 6020-Y90R",
+    "name": null,
+    "hex": "#5C3233"
+  },
+  {
+    "code": "NCS S 6030-Y90R",
+    "name": null,
+    "hex": "#450B00"
+  },
+  {
+    "code": "NCS S 7010-Y90R",
+    "name": null,
+    "hex": "#4C3230"
+  },
+  {
+    "code": "NCS S 7020-Y90R",
+    "name": null,
+    "hex": "#39100C"
+  },
+  {
+    "code": "NCS S 8010-Y90R",
+    "name": null,
+    "hex": "#291214"
+  },
+  {
+    "code": "NCS S 0502-R",
+    "name": null,
+    "hex": "#FFFBF8"
+  },
+  {
+    "code": "NCS S 0505-R",
+    "name": null,
+    "hex": "#FFF4EF"
+  },
+  {
+    "code": "NCS S 0507-R",
+    "name": null,
+    "hex": "#FFEEE8"
+  },
+  {
+    "code": "NCS S 0510-R",
+    "name": null,
+    "hex": "#FFE7E2"
+  },
+  {
+    "code": "NCS S 0515-R",
+    "name": null,
+    "hex": "#FFDCD5"
+  },
+  {
+    "code": "NCS S 0520-R",
+    "name": null,
+    "hex": "#FFD3CF"
+  },
+  {
+    "code": "NCS S 0530-R",
+    "name": null,
+    "hex": "#FFC1B9"
+  },
+  {
+    "code": "NCS S 0540-R",
+    "name": null,
+    "hex": "#FFA7A2"
+  },
+  {
+    "code": "NCS S 0550-R",
+    "name": null,
+    "hex": "#FE8784"
+  },
+  {
+    "code": "NCS S 0560-R",
+    "name": null,
+    "hex": "#F15268"
+  },
+  {
+    "code": "NCS S 0565-R",
+    "name": null,
+    "hex": "#F15361"
+  },
+  {
+    "code": "NCS S 1002-R",
+    "name": null,
+    "hex": "#E9E4DF"
+  },
+  {
+    "code": "NCS S 1005-R",
+    "name": null,
+    "hex": "#F4E3DE"
+  },
+  {
+    "code": "NCS S 1010-R",
+    "name": null,
+    "hex": "#F1D9D5"
+  },
+  {
+    "code": "NCS S 1015-R",
+    "name": null,
+    "hex": "#FFD5D1"
+  },
+  {
+    "code": "NCS S 1020-R",
+    "name": null,
+    "hex": "#FCC8C9"
+  },
+  {
+    "code": "NCS S 1030-R",
+    "name": null,
+    "hex": "#FFB2B8"
+  },
+  {
+    "code": "NCS S 1040-R",
+    "name": null,
+    "hex": "#FF9FA7"
+  },
+  {
+    "code": "NCS S 1050-R",
+    "name": null,
+    "hex": "#FD7D86"
+  },
+  {
+    "code": "NCS S 1060-R",
+    "name": null,
+    "hex": "#F15267"
+  },
+  {
+    "code": "NCS S 1070-R",
+    "name": null,
+    "hex": "#E7344A"
+  },
+  {
+    "code": "NCS S 1080-R",
+    "name": null,
+    "hex": "#BF002A"
+  },
+  {
+    "code": "NCS S 1502-R",
+    "name": null,
+    "hex": "#D4CFCC"
+  },
+  {
+    "code": "NCS S 1510-R",
+    "name": null,
+    "hex": "#E4BDB3"
+  },
+  {
+    "code": "NCS S 1515-R",
+    "name": null,
+    "hex": "#F0BCAE"
+  },
+  {
+    "code": "NCS S 1580-R",
+    "name": null,
+    "hex": "#9B0025"
+  },
+  {
+    "code": "NCS S 2002-R",
+    "name": null,
+    "hex": "#C3BEBC"
+  },
+  {
+    "code": "NCS S 2005-R",
+    "name": null,
+    "hex": "#C6B7B0"
+  },
+  {
+    "code": "NCS S 2010-R",
+    "name": null,
+    "hex": "#C5B2AA"
+  },
+  {
+    "code": "NCS S 2020-R",
+    "name": null,
+    "hex": "#D99C99"
+  },
+  {
+    "code": "NCS S 2030-R",
+    "name": null,
+    "hex": "#D68486"
+  },
+  {
+    "code": "NCS S 2040-R",
+    "name": null,
+    "hex": "#D27070"
+  },
+  {
+    "code": "NCS S 2050-R",
+    "name": null,
+    "hex": "#C94C59"
+  },
+  {
+    "code": "NCS S 2060-R",
+    "name": null,
+    "hex": "#BC2D3E"
+  },
+  {
+    "code": "NCS S 2070-R",
+    "name": null,
+    "hex": "#A30024"
+  },
+  {
+    "code": "NCS S 2502-R",
+    "name": null,
+    "hex": "#B9B4B2"
+  },
+  {
+    "code": "NCS S 2570-R",
+    "name": null,
+    "hex": "#920022"
+  },
+  {
+    "code": "NCS S 3010-R",
+    "name": null,
+    "hex": "#A18586"
+  },
+  {
+    "code": "NCS S 3020-R",
+    "name": null,
+    "hex": "#A6736D"
+  },
+  {
+    "code": "NCS S 3030-R",
+    "name": null,
+    "hex": "#A36563"
+  },
+  {
+    "code": "NCS S 3040-R",
+    "name": null,
+    "hex": "#A54E54"
+  },
+  {
+    "code": "NCS S 3050-R",
+    "name": null,
+    "hex": "#A43942"
+  },
+  {
+    "code": "NCS S 3060-R",
+    "name": null,
+    "hex": "#890023"
+  },
+  {
+    "code": "NCS S 3502-R",
+    "name": null,
+    "hex": "#918D8D"
+  },
+  {
+    "code": "NCS S 3560-R",
+    "name": null,
+    "hex": "#6D001A"
+  },
+  {
+    "code": "NCS S 4020-R",
+    "name": null,
+    "hex": "#8B5A58"
+  },
+  {
+    "code": "NCS S 4030-R",
+    "name": null,
+    "hex": "#874747"
+  },
+  {
+    "code": "NCS S 4040-R",
+    "name": null,
+    "hex": "#8C3138"
+  },
+  {
+    "code": "NCS S 4050-R",
+    "name": null,
+    "hex": "#811C27"
+  },
+  {
+    "code": "NCS S 4502-R",
+    "name": null,
+    "hex": "#7A7776"
+  },
+  {
+    "code": "NCS S 5020-R",
+    "name": null,
+    "hex": "#754A47"
+  },
+  {
+    "code": "NCS S 5030-R",
+    "name": null,
+    "hex": "#6F2F35"
+  },
+  {
+    "code": "NCS S 5040-R",
+    "name": null,
+    "hex": "#6D001C"
+  },
+  {
+    "code": "NCS S 5502-R",
+    "name": null,
+    "hex": "#6C6965"
+  },
+  {
+    "code": "NCS S 6020-R",
+    "name": null,
+    "hex": "#5D2C31"
+  },
+  {
+    "code": "NCS S 6030-R",
+    "name": null,
+    "hex": "#3B030A"
+  },
+  {
+    "code": "NCS S 6502-R",
+    "name": null,
+    "hex": "#54504D"
+  },
+  {
+    "code": "NCS S 7020-R",
+    "name": null,
+    "hex": "#3B030A"
+  },
+  {
+    "code": "NCS S 7502-R",
+    "name": null,
+    "hex": "#2F2C2A"
+  },
+  {
+    "code": "NCS S 8502-R",
+    "name": null,
+    "hex": "#161212"
+  },
+  {
+    "code": "NCS S 0505-R10B",
+    "name": null,
+    "hex": "#FFF3EF"
+  },
+  {
+    "code": "NCS S 0510-R10B",
+    "name": null,
+    "hex": "#FFEAEA"
+  },
+  {
+    "code": "NCS S 0515-R10B",
+    "name": null,
+    "hex": "#FFE4E9"
+  },
+  {
+    "code": "NCS S 0520-R10B",
+    "name": null,
+    "hex": "#FFD7DC"
+  },
+  {
+    "code": "NCS S 0530-R10B",
+    "name": null,
+    "hex": "#FFC7CF"
+  },
+  {
+    "code": "NCS S 0540-R10B",
+    "name": null,
+    "hex": "#FFACB7"
+  },
+  {
+    "code": "NCS S 0550-R10B",
+    "name": null,
+    "hex": "#FF96A4"
+  },
+  {
+    "code": "NCS S 0804-R10B",
+    "name": null,
+    "hex": "#FFF5F1"
+  },
+  {
+    "code": "NCS S 0907-R10B",
+    "name": null,
+    "hex": "#F4E4E0"
+  },
+  {
+    "code": "NCS S 1005-R10B",
+    "name": null,
+    "hex": "#EFE4DE"
+  },
+  {
+    "code": "NCS S 1010-R10B",
+    "name": null,
+    "hex": "#F4DBD7"
+  },
+  {
+    "code": "NCS S 1015-R10B",
+    "name": null,
+    "hex": "#F4D3D3"
+  },
+  {
+    "code": "NCS S 1020-R10B",
+    "name": null,
+    "hex": "#F4C5C6"
+  },
+  {
+    "code": "NCS S 1030-R10B",
+    "name": null,
+    "hex": "#FFB4C2"
+  },
+  {
+    "code": "NCS S 1040-R10B",
+    "name": null,
+    "hex": "#FF97AC"
+  },
+  {
+    "code": "NCS S 1050-R10B",
+    "name": null,
+    "hex": "#FC758C"
+  },
+  {
+    "code": "NCS S 1060-R10B",
+    "name": null,
+    "hex": "#F25072"
+  },
+  {
+    "code": "NCS S 1070-R10B",
+    "name": null,
+    "hex": "#D9315A"
+  },
+  {
+    "code": "NCS S 1510-R10B",
+    "name": null,
+    "hex": "#E8CECC"
+  },
+  {
+    "code": "NCS S 1515-R10B",
+    "name": null,
+    "hex": "#DBB6B7"
+  },
+  {
+    "code": "NCS S 1575-R10B",
+    "name": null,
+    "hex": "#B0003E"
+  },
+  {
+    "code": "NCS S 2005-R10B",
+    "name": null,
+    "hex": "#C6B8B4"
+  },
+  {
+    "code": "NCS S 2010-R10B",
+    "name": null,
+    "hex": "#C4ABA9"
+  },
+  {
+    "code": "NCS S 2020-R10B",
+    "name": null,
+    "hex": "#CDA0A7"
+  },
+  {
+    "code": "NCS S 2030-R10B",
+    "name": null,
+    "hex": "#D78996"
+  },
+  {
+    "code": "NCS S 2040-R10B",
+    "name": null,
+    "hex": "#D26F7F"
+  },
+  {
+    "code": "NCS S 2050-R10B",
+    "name": null,
+    "hex": "#CC586A"
+  },
+  {
+    "code": "NCS S 2060-R10B",
+    "name": null,
+    "hex": "#B82750"
+  },
+  {
+    "code": "NCS S 2070-R10B",
+    "name": null,
+    "hex": "#950036"
+  },
+  {
+    "code": "NCS S 3010-R10B",
+    "name": null,
+    "hex": "#A69093"
+  },
+  {
+    "code": "NCS S 3020-R10B",
+    "name": null,
+    "hex": "#A77A81"
+  },
+  {
+    "code": "NCS S 3030-R10B",
+    "name": null,
+    "hex": "#A46674"
+  },
+  {
+    "code": "NCS S 3040-R10B",
+    "name": null,
+    "hex": "#A04852"
+  },
+  {
+    "code": "NCS S 3050-R10B",
+    "name": null,
+    "hex": "#952941"
+  },
+  {
+    "code": "NCS S 3060-R10B",
+    "name": null,
+    "hex": "#8B0029"
+  },
+  {
+    "code": "NCS S 4010-R10B",
+    "name": null,
+    "hex": "#8B7374"
+  },
+  {
+    "code": "NCS S 4020-R10B",
+    "name": null,
+    "hex": "#876169"
+  },
+  {
+    "code": "NCS S 4030-R10B",
+    "name": null,
+    "hex": "#884754"
+  },
+  {
+    "code": "NCS S 4040-R10B",
+    "name": null,
+    "hex": "#84303F"
+  },
+  {
+    "code": "NCS S 4050-R10B",
+    "name": null,
+    "hex": "#6F0022"
+  },
+  {
+    "code": "NCS S 5010-R10B",
+    "name": null,
+    "hex": "#756161"
+  },
+  {
+    "code": "NCS S 5020-R10B",
+    "name": null,
+    "hex": "#724B51"
+  },
+  {
+    "code": "NCS S 5030-R10B",
+    "name": null,
+    "hex": "#6F3139"
+  },
+  {
+    "code": "NCS S 5040-R10B",
+    "name": null,
+    "hex": "#52071C"
+  },
+  {
+    "code": "NCS S 6010-R10B",
+    "name": null,
+    "hex": "#624D4F"
+  },
+  {
+    "code": "NCS S 6020-R10B",
+    "name": null,
+    "hex": "#5C2F3B"
+  },
+  {
+    "code": "NCS S 6030-R10B",
+    "name": null,
+    "hex": "#3B0A13"
+  },
+  {
+    "code": "NCS S 7010-R10B",
+    "name": null,
+    "hex": "#42282C"
+  },
+  {
+    "code": "NCS S 7020-R10B",
+    "name": null,
+    "hex": "#2D060E"
+  },
+  {
+    "code": "NCS S 8010-R10B",
+    "name": null,
+    "hex": "#1D0106"
+  },
+  {
+    "code": "NCS S 0505-R20B",
+    "name": null,
+    "hex": "#FFF5F3"
+  },
+  {
+    "code": "NCS S 0507-R20B",
+    "name": null,
+    "hex": "#FFF3F2"
+  },
+  {
+    "code": "NCS S 0510-R20B",
+    "name": null,
+    "hex": "#FFEFF1"
+  },
+  {
+    "code": "NCS S 0515-R20B",
+    "name": null,
+    "hex": "#FFE3EB"
+  },
+  {
+    "code": "NCS S 0520-R20B",
+    "name": null,
+    "hex": "#FFDBE3"
+  },
+  {
+    "code": "NCS S 0530-R20B",
+    "name": null,
+    "hex": "#FDC1D4"
+  },
+  {
+    "code": "NCS S 0540-R20B",
+    "name": null,
+    "hex": "#F8A8C4"
+  },
+  {
+    "code": "NCS S 0603-R20B",
+    "name": null,
+    "hex": "#FFF9F8"
+  },
+  {
+    "code": "NCS S 1005-R20B",
+    "name": null,
+    "hex": "#EDE3E0"
+  },
+  {
+    "code": "NCS S 1010-R20B",
+    "name": null,
+    "hex": "#F4DCDC"
+  },
+  {
+    "code": "NCS S 1015-R20B",
+    "name": null,
+    "hex": "#F4D3D8"
+  },
+  {
+    "code": "NCS S 1020-R20B",
+    "name": null,
+    "hex": "#F3C9D1"
+  },
+  {
+    "code": "NCS S 1030-R20B",
+    "name": null,
+    "hex": "#FBAEC7"
+  },
+  {
+    "code": "NCS S 1040-R20B",
+    "name": null,
+    "hex": "#F893B6"
+  },
+  {
+    "code": "NCS S 1050-R20B",
+    "name": null,
+    "hex": "#F26C9F"
+  },
+  {
+    "code": "NCS S 1060-R20B",
+    "name": null,
+    "hex": "#EF538E"
+  },
+  {
+    "code": "NCS S 1070-R20B",
+    "name": null,
+    "hex": "#D82E71"
+  },
+  {
+    "code": "NCS S 1510-R20B",
+    "name": null,
+    "hex": "#DDCCCD"
+  },
+  {
+    "code": "NCS S 1515-R20B",
+    "name": null,
+    "hex": "#DAB6BA"
+  },
+  {
+    "code": "NCS S 2005-R20B",
+    "name": null,
+    "hex": "#C6BBB9"
+  },
+  {
+    "code": "NCS S 2010-R20B",
+    "name": null,
+    "hex": "#C4ABAC"
+  },
+  {
+    "code": "NCS S 2020-R20B",
+    "name": null,
+    "hex": "#C598A6"
+  },
+  {
+    "code": "NCS S 2030-R20B",
+    "name": null,
+    "hex": "#CC859C"
+  },
+  {
+    "code": "NCS S 2040-R20B",
+    "name": null,
+    "hex": "#C66E88"
+  },
+  {
+    "code": "NCS S 2050-R20B",
+    "name": null,
+    "hex": "#C64475"
+  },
+  {
+    "code": "NCS S 2060-R20B",
+    "name": null,
+    "hex": "#B82360"
+  },
+  {
+    "code": "NCS S 2065-R20B",
+    "name": null,
+    "hex": "#9C004B"
+  },
+  {
+    "code": "NCS S 3005-R20B",
+    "name": null,
+    "hex": "#A69D9B"
+  },
+  {
+    "code": "NCS S 3010-R20B",
+    "name": null,
+    "hex": "#9B8A8F"
+  },
+  {
+    "code": "NCS S 3020-R20B",
+    "name": null,
+    "hex": "#9B737F"
+  },
+  {
+    "code": "NCS S 3030-R20B",
+    "name": null,
+    "hex": "#9A5D73"
+  },
+  {
+    "code": "NCS S 3040-R20B",
+    "name": null,
+    "hex": "#96435F"
+  },
+  {
+    "code": "NCS S 3050-R20B",
+    "name": null,
+    "hex": "#8B1C44"
+  },
+  {
+    "code": "NCS S 3060-R20B",
+    "name": null,
+    "hex": "#81023D"
+  },
+  {
+    "code": "NCS S 4005-R20B",
+    "name": null,
+    "hex": "#847D7E"
+  },
+  {
+    "code": "NCS S 4020-R20B",
+    "name": null,
+    "hex": "#8A6671"
+  },
+  {
+    "code": "NCS S 4030-R20B",
+    "name": null,
+    "hex": "#84475A"
+  },
+  {
+    "code": "NCS S 4040-R20B",
+    "name": null,
+    "hex": "#7F2444"
+  },
+  {
+    "code": "NCS S 4050-R20B",
+    "name": null,
+    "hex": "#720038"
+  },
+  {
+    "code": "NCS S 5005-R20B",
+    "name": null,
+    "hex": "#786F75"
+  },
+  {
+    "code": "NCS S 5020-R20B",
+    "name": null,
+    "hex": "#724853"
+  },
+  {
+    "code": "NCS S 5030-R20B",
+    "name": null,
+    "hex": "#6D2841"
+  },
+  {
+    "code": "NCS S 5040-R20B",
+    "name": null,
+    "hex": "#5F002F"
+  },
+  {
+    "code": "NCS S 6005-R20B",
+    "name": null,
+    "hex": "#5F575C"
+  },
+  {
+    "code": "NCS S 6020-R20B",
+    "name": null,
+    "hex": "#5C253A"
+  },
+  {
+    "code": "NCS S 6030-R20B",
+    "name": null,
+    "hex": "#3E001C"
+  },
+  {
+    "code": "NCS S 7005-R20B",
+    "name": null,
+    "hex": "#483F44"
+  },
+  {
+    "code": "NCS S 7020-R20B",
+    "name": null,
+    "hex": "#2C0214"
+  },
+  {
+    "code": "NCS S 8005-R20B",
+    "name": null,
+    "hex": "#2A1F24"
+  },
+  {
+    "code": "NCS S 8505-R20B",
+    "name": null,
+    "hex": "#15010A"
+  },
+  {
+    "code": "NCS S 0505-R30B",
+    "name": null,
+    "hex": "#FFF6F7"
+  },
+  {
+    "code": "NCS S 0510-R30B",
+    "name": null,
+    "hex": "#FFF2F4"
+  },
+  {
+    "code": "NCS S 0520-R30B",
+    "name": null,
+    "hex": "#FEDCE9"
+  },
+  {
+    "code": "NCS S 0530-R30B",
+    "name": null,
+    "hex": "#FAC0D9"
+  },
+  {
+    "code": "NCS S 0540-R30B",
+    "name": null,
+    "hex": "#F6AECD"
+  },
+  {
+    "code": "NCS S 0804-R30B",
+    "name": null,
+    "hex": "#F6F0F0"
+  },
+  {
+    "code": "NCS S 0907-R30B",
+    "name": null,
+    "hex": "#F3E8E5"
+  },
+  {
+    "code": "NCS S 1005-R30B",
+    "name": null,
+    "hex": "#F1E8E8"
+  },
+  {
+    "code": "NCS S 1010-R30B",
+    "name": null,
+    "hex": "#F3DFE0"
+  },
+  {
+    "code": "NCS S 1020-R30B",
+    "name": null,
+    "hex": "#F0C8D5"
+  },
+  {
+    "code": "NCS S 1030-R30B",
+    "name": null,
+    "hex": "#E8AAC4"
+  },
+  {
+    "code": "NCS S 1040-R30B",
+    "name": null,
+    "hex": "#E997C5"
+  },
+  {
+    "code": "NCS S 1050-R30B",
+    "name": null,
+    "hex": "#DD64A4"
+  },
+  {
+    "code": "NCS S 1060-R30B",
+    "name": null,
+    "hex": "#D94997"
+  },
+  {
+    "code": "NCS S 2005-R30B",
+    "name": null,
+    "hex": "#C7BBBC"
+  },
+  {
+    "code": "NCS S 2010-R30B",
+    "name": null,
+    "hex": "#C3ABB2"
+  },
+  {
+    "code": "NCS S 2020-R30B",
+    "name": null,
+    "hex": "#C699AA"
+  },
+  {
+    "code": "NCS S 2030-R30B",
+    "name": null,
+    "hex": "#CA85A3"
+  },
+  {
+    "code": "NCS S 2040-R30B",
+    "name": null,
+    "hex": "#BD6F95"
+  },
+  {
+    "code": "NCS S 2050-R30B",
+    "name": null,
+    "hex": "#B94F82"
+  },
+  {
+    "code": "NCS S 2060-R30B",
+    "name": null,
+    "hex": "#A9206E"
+  },
+  {
+    "code": "NCS S 3010-R30B",
+    "name": null,
+    "hex": "#A1909A"
+  },
+  {
+    "code": "NCS S 3020-R30B",
+    "name": null,
+    "hex": "#9C7589"
+  },
+  {
+    "code": "NCS S 3030-R30B",
+    "name": null,
+    "hex": "#9F6280"
+  },
+  {
+    "code": "NCS S 3040-R30B",
+    "name": null,
+    "hex": "#95446B"
+  },
+  {
+    "code": "NCS S 3050-R30B",
+    "name": null,
+    "hex": "#912761"
+  },
+  {
+    "code": "NCS S 3055-R30B",
+    "name": null,
+    "hex": "#87005A"
+  },
+  {
+    "code": "NCS S 4010-R30B",
+    "name": null,
+    "hex": "#8C7884"
+  },
+  {
+    "code": "NCS S 4020-R30B",
+    "name": null,
+    "hex": "#886577"
+  },
+  {
+    "code": "NCS S 4030-R30B",
+    "name": null,
+    "hex": "#844966"
+  },
+  {
+    "code": "NCS S 4040-R30B",
+    "name": null,
+    "hex": "#7C2B58"
+  },
+  {
+    "code": "NCS S 4050-R30B",
+    "name": null,
+    "hex": "#74004B"
+  },
+  {
+    "code": "NCS S 5010-R30B",
+    "name": null,
+    "hex": "#75606C"
+  },
+  {
+    "code": "NCS S 5020-R30B",
+    "name": null,
+    "hex": "#71495D"
+  },
+  {
+    "code": "NCS S 5030-R30B",
+    "name": null,
+    "hex": "#6D3150"
+  },
+  {
+    "code": "NCS S 5040-R30B",
+    "name": null,
+    "hex": "#510035"
+  },
+  {
+    "code": "NCS S 6010-R30B",
+    "name": null,
+    "hex": "#5D4852"
+  },
+  {
+    "code": "NCS S 6020-R30B",
+    "name": null,
+    "hex": "#58233B"
+  },
+  {
+    "code": "NCS S 6030-R30B",
+    "name": null,
+    "hex": "#3A0023"
+  },
+  {
+    "code": "NCS S 7010-R30B",
+    "name": null,
+    "hex": "#48333C"
+  },
+  {
+    "code": "NCS S 7020-R30B",
+    "name": null,
+    "hex": "#260117"
+  },
+  {
+    "code": "NCS S 8010-R30B",
+    "name": null,
+    "hex": "#15010A"
+  },
+  {
+    "code": "NCS S 0505-R40B",
+    "name": null,
+    "hex": "#FFF6FA"
+  },
+  {
+    "code": "NCS S 0507-R40B",
+    "name": null,
+    "hex": "#FFF6FA"
+  },
+  {
+    "code": "NCS S 0510-R40B",
+    "name": null,
+    "hex": "#FFF2F8"
+  },
+  {
+    "code": "NCS S 0515-R40B",
+    "name": null,
+    "hex": "#FFEDF5"
+  },
+  {
+    "code": "NCS S 0520-R40B",
+    "name": null,
+    "hex": "#FDDCEC"
+  },
+  {
+    "code": "NCS S 0530-R40B",
+    "name": null,
+    "hex": "#F5C4E3"
+  },
+  {
+    "code": "NCS S 0603-R40B",
+    "name": null,
+    "hex": "#FBF6F9"
+  },
+  {
+    "code": "NCS S 1005-R40B",
+    "name": null,
+    "hex": "#E8E2E6"
+  },
+  {
+    "code": "NCS S 1010-R40B",
+    "name": null,
+    "hex": "#E7DBE1"
+  },
+  {
+    "code": "NCS S 1015-R40B",
+    "name": null,
+    "hex": "#E5D2DC"
+  },
+  {
+    "code": "NCS S 1020-R40B",
+    "name": null,
+    "hex": "#EACFE2"
+  },
+  {
+    "code": "NCS S 1030-R40B",
+    "name": null,
+    "hex": "#EFB9E1"
+  },
+  {
+    "code": "NCS S 1040-R40B",
+    "name": null,
+    "hex": "#E6A0D3"
+  },
+  {
+    "code": "NCS S 1050-R40B",
+    "name": null,
+    "hex": "#D777B9"
+  },
+  {
+    "code": "NCS S 1510-R40B",
+    "name": null,
+    "hex": "#D6CBD1"
+  },
+  {
+    "code": "NCS S 1515-R40B",
+    "name": null,
+    "hex": "#D5BECD"
+  },
+  {
+    "code": "NCS S 2005-R40B",
+    "name": null,
+    "hex": "#C2BEC2"
+  },
+  {
+    "code": "NCS S 2010-R40B",
+    "name": null,
+    "hex": "#C5B7BF"
+  },
+  {
+    "code": "NCS S 2020-R40B",
+    "name": null,
+    "hex": "#C4A4B9"
+  },
+  {
+    "code": "NCS S 2030-R40B",
+    "name": null,
+    "hex": "#C78BB8"
+  },
+  {
+    "code": "NCS S 2040-R40B",
+    "name": null,
+    "hex": "#CA77C8"
+  },
+  {
+    "code": "NCS S 2050-R40B",
+    "name": null,
+    "hex": "#B853B7"
+  },
+  {
+    "code": "NCS S 2060-R40B",
+    "name": null,
+    "hex": "#AC30A3"
+  },
+  {
+    "code": "NCS S 3010-R40B",
+    "name": null,
+    "hex": "#A3929C"
+  },
+  {
+    "code": "NCS S 3020-R40B",
+    "name": null,
+    "hex": "#997C8F"
+  },
+  {
+    "code": "NCS S 3030-R40B",
+    "name": null,
+    "hex": "#9E7298"
+  },
+  {
+    "code": "NCS S 3040-R40B",
+    "name": null,
+    "hex": "#984E86"
+  },
+  {
+    "code": "NCS S 3050-R40B",
+    "name": null,
+    "hex": "#8D2C7D"
+  },
+  {
+    "code": "NCS S 3055-R40B",
+    "name": null,
+    "hex": "#8B057F"
+  },
+  {
+    "code": "NCS S 4020-R40B",
+    "name": null,
+    "hex": "#7F6377"
+  },
+  {
+    "code": "NCS S 4030-R40B",
+    "name": null,
+    "hex": "#7B496D"
+  },
+  {
+    "code": "NCS S 4040-R40B",
+    "name": null,
+    "hex": "#7A2F6E"
+  },
+  {
+    "code": "NCS S 4050-R40B",
+    "name": null,
+    "hex": "#6D0168"
+  },
+  {
+    "code": "NCS S 5020-R40B",
+    "name": null,
+    "hex": "#6C4E61"
+  },
+  {
+    "code": "NCS S 5030-R40B",
+    "name": null,
+    "hex": "#623258"
+  },
+  {
+    "code": "NCS S 5040-R40B",
+    "name": null,
+    "hex": "#540053"
+  },
+  {
+    "code": "NCS S 6020-R40B",
+    "name": null,
+    "hex": "#53324B"
+  },
+  {
+    "code": "NCS S 6030-R40B",
+    "name": null,
+    "hex": "#3B0041"
+  },
+  {
+    "code": "NCS S 7020-R40B",
+    "name": null,
+    "hex": "#25021D"
+  },
+  {
+    "code": "NCS S 0502-R50B",
+    "name": null,
+    "hex": "#FCFBFD"
+  },
+  {
+    "code": "NCS S 0505-R50B",
+    "name": null,
+    "hex": "#FFFAFD"
+  },
+  {
+    "code": "NCS S 0510-R50B",
+    "name": null,
+    "hex": "#FCF5FA"
+  },
+  {
+    "code": "NCS S 0520-R50B",
+    "name": null,
+    "hex": "#F8E3F7"
+  },
+  {
+    "code": "NCS S 0530-R50B",
+    "name": null,
+    "hex": "#EEC7EF"
+  },
+  {
+    "code": "NCS S 0804-R50B",
+    "name": null,
+    "hex": "#F6F6F9"
+  },
+  {
+    "code": "NCS S 0907-R50B",
+    "name": null,
+    "hex": "#EFEBEF"
+  },
+  {
+    "code": "NCS S 1002-R50B",
+    "name": null,
+    "hex": "#E1E2E5"
+  },
+  {
+    "code": "NCS S 1005-R50B",
+    "name": null,
+    "hex": "#E7E2E6"
+  },
+  {
+    "code": "NCS S 1010-R50B",
+    "name": null,
+    "hex": "#E8DFE9"
+  },
+  {
+    "code": "NCS S 1020-R50B",
+    "name": null,
+    "hex": "#ECD1F5"
+  },
+  {
+    "code": "NCS S 1030-R50B",
+    "name": null,
+    "hex": "#EAC1ED"
+  },
+  {
+    "code": "NCS S 1040-R50B",
+    "name": null,
+    "hex": "#DDAAE7"
+  },
+  {
+    "code": "NCS S 1502-R50B",
+    "name": null,
+    "hex": "#D1D1D6"
+  },
+  {
+    "code": "NCS S 2002-R50B",
+    "name": null,
+    "hex": "#BCBDC2"
+  },
+  {
+    "code": "NCS S 2005-R50B",
+    "name": null,
+    "hex": "#BDB9BD"
+  },
+  {
+    "code": "NCS S 2010-R50B",
+    "name": null,
+    "hex": "#BFB4BF"
+  },
+  {
+    "code": "NCS S 2020-R50B",
+    "name": null,
+    "hex": "#C4A5CD"
+  },
+  {
+    "code": "NCS S 2030-R50B",
+    "name": null,
+    "hex": "#C89ED7"
+  },
+  {
+    "code": "NCS S 2040-R50B",
+    "name": null,
+    "hex": "#C180D5"
+  },
+  {
+    "code": "NCS S 2050-R50B",
+    "name": null,
+    "hex": "#A957C1"
+  },
+  {
+    "code": "NCS S 3005-R50B",
+    "name": null,
+    "hex": "#A09CA4"
+  },
+  {
+    "code": "NCS S 3010-R50B",
+    "name": null,
+    "hex": "#A196A1"
+  },
+  {
+    "code": "NCS S 3020-R50B",
+    "name": null,
+    "hex": "#9F8AA6"
+  },
+  {
+    "code": "NCS S 3030-R50B",
+    "name": null,
+    "hex": "#A075AF"
+  },
+  {
+    "code": "NCS S 3040-R50B",
+    "name": null,
+    "hex": "#9B54A9"
+  },
+  {
+    "code": "NCS S 3050-R50B",
+    "name": null,
+    "hex": "#943BA9"
+  },
+  {
+    "code": "NCS S 3055-R50B",
+    "name": null,
+    "hex": "#8126A3"
+  },
+  {
+    "code": "NCS S 4005-R50B",
+    "name": null,
+    "hex": "#7E7F8A"
+  },
+  {
+    "code": "NCS S 4010-R50B",
+    "name": null,
+    "hex": "#817C8D"
+  },
+  {
+    "code": "NCS S 4020-R50B",
+    "name": null,
+    "hex": "#7E6A85"
+  },
+  {
+    "code": "NCS S 4030-R50B",
+    "name": null,
+    "hex": "#704D79"
+  },
+  {
+    "code": "NCS S 4040-R50B",
+    "name": null,
+    "hex": "#773982"
+  },
+  {
+    "code": "NCS S 4050-R50B",
+    "name": null,
+    "hex": "#56007C"
+  },
+  {
+    "code": "NCS S 5005-R50B",
+    "name": null,
+    "hex": "#757479"
+  },
+  {
+    "code": "NCS S 5010-R50B",
+    "name": null,
+    "hex": "#6E6671"
+  },
+  {
+    "code": "NCS S 5020-R50B",
+    "name": null,
+    "hex": "#684F6E"
+  },
+  {
+    "code": "NCS S 5030-R50B",
+    "name": null,
+    "hex": "#5E3664"
+  },
+  {
+    "code": "NCS S 5040-R50B",
+    "name": null,
+    "hex": "#4D1063"
+  },
+  {
+    "code": "NCS S 6005-R50B",
+    "name": null,
+    "hex": "#5D595E"
+  },
+  {
+    "code": "NCS S 6010-R50B",
+    "name": null,
+    "hex": "#584C56"
+  },
+  {
+    "code": "NCS S 6020-R50B",
+    "name": null,
+    "hex": "#4D374F"
+  },
+  {
+    "code": "NCS S 6030-R50B",
+    "name": null,
+    "hex": "#3A004B"
+  },
+  {
+    "code": "NCS S 7005-R50B",
+    "name": null,
+    "hex": "#3E3A3F"
+  },
+  {
+    "code": "NCS S 7010-R50B",
+    "name": null,
+    "hex": "#3D3640"
+  },
+  {
+    "code": "NCS S 7020-R50B",
+    "name": null,
+    "hex": "#27002D"
+  },
+  {
+    "code": "NCS S 8005-R50B",
+    "name": null,
+    "hex": "#121820"
+  },
+  {
+    "code": "NCS S 8010-R50B",
+    "name": null,
+    "hex": "#1D0724"
+  },
+  {
+    "code": "NCS S 0505-R60B",
+    "name": null,
+    "hex": "#FCFAFD"
+  },
+  {
+    "code": "NCS S 0507-R60B",
+    "name": null,
+    "hex": "#F9F6FB"
+  },
+  {
+    "code": "NCS S 0510-R60B",
+    "name": null,
+    "hex": "#F4F1FB"
+  },
+  {
+    "code": "NCS S 0515-R60B",
+    "name": null,
+    "hex": "#EEEAFA"
+  },
+  {
+    "code": "NCS S 0520-R60B",
+    "name": null,
+    "hex": "#E9E6F9"
+  },
+  {
+    "code": "NCS S 0525-R60B",
+    "name": null,
+    "hex": "#DFDCF5"
+  },
+  {
+    "code": "NCS S 0603-R60B",
+    "name": null,
+    "hex": "#F7F6F9"
+  },
+  {
+    "code": "NCS S 1005-R60B",
+    "name": null,
+    "hex": "#ECEBF0"
+  },
+  {
+    "code": "NCS S 1010-R60B",
+    "name": null,
+    "hex": "#E5E3EE"
+  },
+  {
+    "code": "NCS S 1015-R60B",
+    "name": null,
+    "hex": "#DDD9EA"
+  },
+  {
+    "code": "NCS S 1020-R60B",
+    "name": null,
+    "hex": "#DDD5F4"
+  },
+  {
+    "code": "NCS S 1030-R60B",
+    "name": null,
+    "hex": "#CBBFEC"
+  },
+  {
+    "code": "NCS S 1040-R60B",
+    "name": null,
+    "hex": "#C6AFE8"
+  },
+  {
+    "code": "NCS S 1510-R60B",
+    "name": null,
+    "hex": "#D1CFD9"
+  },
+  {
+    "code": "NCS S 1515-R60B",
+    "name": null,
+    "hex": "#CAC5DA"
+  },
+  {
+    "code": "NCS S 2005-R60B",
+    "name": null,
+    "hex": "#C1C0C7"
+  },
+  {
+    "code": "NCS S 2010-R60B",
+    "name": null,
+    "hex": "#C0BFC9"
+  },
+  {
+    "code": "NCS S 2020-R60B",
+    "name": null,
+    "hex": "#ABA2C6"
+  },
+  {
+    "code": "NCS S 2030-R60B",
+    "name": null,
+    "hex": "#BAADE5"
+  },
+  {
+    "code": "NCS S 2040-R60B",
+    "name": null,
+    "hex": "#B294DD"
+  },
+  {
+    "code": "NCS S 2050-R60B",
+    "name": null,
+    "hex": "#925FC2"
+  },
+  {
+    "code": "NCS S 3010-R60B",
+    "name": null,
+    "hex": "#9D9BA9"
+  },
+  {
+    "code": "NCS S 3020-R60B",
+    "name": null,
+    "hex": "#9993AF"
+  },
+  {
+    "code": "NCS S 3030-R60B",
+    "name": null,
+    "hex": "#8573AA"
+  },
+  {
+    "code": "NCS S 3040-R60B",
+    "name": null,
+    "hex": "#8065B6"
+  },
+  {
+    "code": "NCS S 3050-R60B",
+    "name": null,
+    "hex": "#6F44AF"
+  },
+  {
+    "code": "NCS S 3555-R60B",
+    "name": null,
+    "hex": "#462193"
+  },
+  {
+    "code": "NCS S 4020-R60B",
+    "name": null,
+    "hex": "#716D8A"
+  },
+  {
+    "code": "NCS S 4030-R60B",
+    "name": null,
+    "hex": "#5F5180"
+  },
+  {
+    "code": "NCS S 4040-R60B",
+    "name": null,
+    "hex": "#593B7B"
+  },
+  {
+    "code": "NCS S 4050-R60B",
+    "name": null,
+    "hex": "#49277F"
+  },
+  {
+    "code": "NCS S 5020-R60B",
+    "name": null,
+    "hex": "#564E6F"
+  },
+  {
+    "code": "NCS S 5030-R60B",
+    "name": null,
+    "hex": "#4B3E67"
+  },
+  {
+    "code": "NCS S 5040-R60B",
+    "name": null,
+    "hex": "#381067"
+  },
+  {
+    "code": "NCS S 6020-R60B",
+    "name": null,
+    "hex": "#453A5B"
+  },
+  {
+    "code": "NCS S 6030-R60B",
+    "name": null,
+    "hex": "#2C1153"
+  },
+  {
+    "code": "NCS S 7020-R60B",
+    "name": null,
+    "hex": "#14042D"
+  },
+  {
+    "code": "NCS S 0505-R70B",
+    "name": null,
+    "hex": "#F8F9FD"
+  },
+  {
+    "code": "NCS S 0510-R70B",
+    "name": null,
+    "hex": "#F2F4FC"
+  },
+  {
+    "code": "NCS S 0520-R70B",
+    "name": null,
+    "hex": "#E3E6F8"
+  },
+  {
+    "code": "NCS S 0525-R70B",
+    "name": null,
+    "hex": "#D7E0F5"
+  },
+  {
+    "code": "NCS S 0804-R70B",
+    "name": null,
+    "hex": "#EEEFF3"
+  },
+  {
+    "code": "NCS S 0907-R70B",
+    "name": null,
+    "hex": "#EBECF1"
+  },
+  {
+    "code": "NCS S 1005-R70B",
+    "name": null,
+    "hex": "#E5E8ED"
+  },
+  {
+    "code": "NCS S 1010-R70B",
+    "name": null,
+    "hex": "#DBDFE9"
+  },
+  {
+    "code": "NCS S 1020-R70B",
+    "name": null,
+    "hex": "#D0DDF3"
+  },
+  {
+    "code": "NCS S 1030-R70B",
+    "name": null,
+    "hex": "#C1D1EE"
+  },
+  {
+    "code": "NCS S 1040-R70B",
+    "name": null,
+    "hex": "#B1BEE5"
+  },
+  {
+    "code": "NCS S 1550-R70B",
+    "name": null,
+    "hex": "#949CD4"
+  },
+  {
+    "code": "NCS S 1555-R70B",
+    "name": null,
+    "hex": "#7D83C5"
+  },
+  {
+    "code": "NCS S 2005-R70B",
+    "name": null,
+    "hex": "#BDBFC6"
+  },
+  {
+    "code": "NCS S 2010-R70B",
+    "name": null,
+    "hex": "#AFB8C7"
+  },
+  {
+    "code": "NCS S 2020-R70B",
+    "name": null,
+    "hex": "#A3AAC8"
+  },
+  {
+    "code": "NCS S 2030-R70B",
+    "name": null,
+    "hex": "#989EC7"
+  },
+  {
+    "code": "NCS S 2040-R70B",
+    "name": null,
+    "hex": "#8795CE"
+  },
+  {
+    "code": "NCS S 2050-R70B",
+    "name": null,
+    "hex": "#7D83C5"
+  },
+  {
+    "code": "NCS S 2060-R70B",
+    "name": null,
+    "hex": "#5757A9"
+  },
+  {
+    "code": "NCS S 3010-R70B",
+    "name": null,
+    "hex": "#969AA5"
+  },
+  {
+    "code": "NCS S 3020-R70B",
+    "name": null,
+    "hex": "#8691A9"
+  },
+  {
+    "code": "NCS S 3030-R70B",
+    "name": null,
+    "hex": "#8287AF"
+  },
+  {
+    "code": "NCS S 3040-R70B",
+    "name": null,
+    "hex": "#6E71B4"
+  },
+  {
+    "code": "NCS S 3050-R70B",
+    "name": null,
+    "hex": "#5158A7"
+  },
+  {
+    "code": "NCS S 3060-R70B",
+    "name": null,
+    "hex": "#403F9A"
+  },
+  {
+    "code": "NCS S 4010-R70B",
+    "name": null,
+    "hex": "#787D89"
+  },
+  {
+    "code": "NCS S 4020-R70B",
+    "name": null,
+    "hex": "#6A6D8B"
+  },
+  {
+    "code": "NCS S 4030-R70B",
+    "name": null,
+    "hex": "#64618E"
+  },
+  {
+    "code": "NCS S 4040-R70B",
+    "name": null,
+    "hex": "#51518B"
+  },
+  {
+    "code": "NCS S 4050-R70B",
+    "name": null,
+    "hex": "#343589"
+  },
+  {
+    "code": "NCS S 4055-R70B",
+    "name": null,
+    "hex": "#2D2E8C"
+  },
+  {
+    "code": "NCS S 4550-R70B",
+    "name": null,
+    "hex": "#27277C"
+  },
+  {
+    "code": "NCS S 5010-R70B",
+    "name": null,
+    "hex": "#646B75"
+  },
+  {
+    "code": "NCS S 5020-R70B",
+    "name": null,
+    "hex": "#545671"
+  },
+  {
+    "code": "NCS S 5030-R70B",
+    "name": null,
+    "hex": "#42416F"
+  },
+  {
+    "code": "NCS S 5040-R70B",
+    "name": null,
+    "hex": "#2C2A69"
+  },
+  {
+    "code": "NCS S 5540-R70B",
+    "name": null,
+    "hex": "#192263"
+  },
+  {
+    "code": "NCS S 6010-R70B",
+    "name": null,
+    "hex": "#636571"
+  },
+  {
+    "code": "NCS S 6020-R70B",
+    "name": null,
+    "hex": "#3C3A5B"
+  },
+  {
+    "code": "NCS S 6030-R70B",
+    "name": null,
+    "hex": "#0F1E53"
+  },
+  {
+    "code": "NCS S 7010-R70B",
+    "name": null,
+    "hex": "#31323F"
+  },
+  {
+    "code": "NCS S 7020-R70B",
+    "name": null,
+    "hex": "#0C0A28"
+  },
+  {
+    "code": "NCS S 8010-R70B",
+    "name": null,
+    "hex": "#131620"
+  },
+  {
+    "code": "NCS S 0505-R80B",
+    "name": null,
+    "hex": "#F6F9FD"
+  },
+  {
+    "code": "NCS S 0507-R80B",
+    "name": null,
+    "hex": "#F4F9FD"
+  },
+  {
+    "code": "NCS S 0510-R80B",
+    "name": null,
+    "hex": "#EEF7FC"
+  },
+  {
+    "code": "NCS S 0515-R80B",
+    "name": null,
+    "hex": "#E4F2FA"
+  },
+  {
+    "code": "NCS S 0520-R80B",
+    "name": null,
+    "hex": "#DAEDF9"
+  },
+  {
+    "code": "NCS S 0530-R80B",
+    "name": null,
+    "hex": "#C2DFF2"
+  },
+  {
+    "code": "NCS S 0603-R80B",
+    "name": null,
+    "hex": "#F7F9FA"
+  },
+  {
+    "code": "NCS S 1005-R80B",
+    "name": null,
+    "hex": "#E1E5E9"
+  },
+  {
+    "code": "NCS S 1010-R80B",
+    "name": null,
+    "hex": "#D9E2E9"
+  },
+  {
+    "code": "NCS S 1015-R80B",
+    "name": null,
+    "hex": "#D8E9F7"
+  },
+  {
+    "code": "NCS S 1020-R80B",
+    "name": null,
+    "hex": "#CDE2F5"
+  },
+  {
+    "code": "NCS S 1030-R80B",
+    "name": null,
+    "hex": "#B6D4ED"
+  },
+  {
+    "code": "NCS S 1040-R80B",
+    "name": null,
+    "hex": "#9CC4E4"
+  },
+  {
+    "code": "NCS S 1510-R80B",
+    "name": null,
+    "hex": "#C5D1DB"
+  },
+  {
+    "code": "NCS S 1515-R80B",
+    "name": null,
+    "hex": "#BBCCD9"
+  },
+  {
+    "code": "NCS S 1550-R80B",
+    "name": null,
+    "hex": "#74A5D3"
+  },
+  {
+    "code": "NCS S 1555-R80B",
+    "name": null,
+    "hex": "#5597C9"
+  },
+  {
+    "code": "NCS S 2005-R80B",
+    "name": null,
+    "hex": "#BBC1C4"
+  },
+  {
+    "code": "NCS S 2010-R80B",
+    "name": null,
+    "hex": "#B7C2CD"
+  },
+  {
+    "code": "NCS S 2020-R80B",
+    "name": null,
+    "hex": "#99B1CA"
+  },
+  {
+    "code": "NCS S 2030-R80B",
+    "name": null,
+    "hex": "#80ABD1"
+  },
+  {
+    "code": "NCS S 2040-R80B",
+    "name": null,
+    "hex": "#709FCD"
+  },
+  {
+    "code": "NCS S 2050-R80B",
+    "name": null,
+    "hex": "#5990C6"
+  },
+  {
+    "code": "NCS S 2060-R80B",
+    "name": null,
+    "hex": "#3F7CB9"
+  },
+  {
+    "code": "NCS S 2565-R80B",
+    "name": null,
+    "hex": "#00569E"
+  },
+  {
+    "code": "NCS S 3005-R80B",
+    "name": null,
+    "hex": "#969C9F"
+  },
+  {
+    "code": "NCS S 3010-R80B",
+    "name": null,
+    "hex": "#8D989F"
+  },
+  {
+    "code": "NCS S 3020-R80B",
+    "name": null,
+    "hex": "#7A8DA8"
+  },
+  {
+    "code": "NCS S 3030-R80B",
+    "name": null,
+    "hex": "#6A85A6"
+  },
+  {
+    "code": "NCS S 3040-R80B",
+    "name": null,
+    "hex": "#5173AD"
+  },
+  {
+    "code": "NCS S 3050-R80B",
+    "name": null,
+    "hex": "#2564A6"
+  },
+  {
+    "code": "NCS S 3060-R80B",
+    "name": null,
+    "hex": "#134A98"
+  },
+  {
+    "code": "NCS S 3560-R80B",
+    "name": null,
+    "hex": "#103D82"
+  },
+  {
+    "code": "NCS S 4005-R80B",
+    "name": null,
+    "hex": "#80848A"
+  },
+  {
+    "code": "NCS S 4020-R80B",
+    "name": null,
+    "hex": "#5A7088"
+  },
+  {
+    "code": "NCS S 4030-R80B",
+    "name": null,
+    "hex": "#4E688E"
+  },
+  {
+    "code": "NCS S 4040-R80B",
+    "name": null,
+    "hex": "#385B94"
+  },
+  {
+    "code": "NCS S 4050-R80B",
+    "name": null,
+    "hex": "#113D83"
+  },
+  {
+    "code": "NCS S 4550-R80B",
+    "name": null,
+    "hex": "#0B2F6B"
+  },
+  {
+    "code": "NCS S 5005-R80B",
+    "name": null,
+    "hex": "#6B6E74"
+  },
+  {
+    "code": "NCS S 5020-R80B",
+    "name": null,
+    "hex": "#475A72"
+  },
+  {
+    "code": "NCS S 5030-R80B",
+    "name": null,
+    "hex": "#2D4A6D"
+  },
+  {
+    "code": "NCS S 5040-R80B",
+    "name": null,
+    "hex": "#053665"
+  },
+  {
+    "code": "NCS S 6005-R80B",
+    "name": null,
+    "hex": "#50585E"
+  },
+  {
+    "code": "NCS S 6020-R80B",
+    "name": null,
+    "hex": "#274161"
+  },
+  {
+    "code": "NCS S 6030-R80B",
+    "name": null,
+    "hex": "#032352"
+  },
+  {
+    "code": "NCS S 7005-R80B",
+    "name": null,
+    "hex": "#383E45"
+  },
+  {
+    "code": "NCS S 7020-R80B",
+    "name": null,
+    "hex": "#031531"
+  },
+  {
+    "code": "NCS S 8005-R80B",
+    "name": null,
+    "hex": "#1A2127"
+  },
+  {
+    "code": "NCS S 8505-R80B",
+    "name": null,
+    "hex": "#000C15"
+  },
+  {
+    "code": "NCS S 0505-R90B",
+    "name": null,
+    "hex": "#F6FBFD"
+  },
+  {
+    "code": "NCS S 0510-R90B",
+    "name": null,
+    "hex": "#ECF7FC"
+  },
+  {
+    "code": "NCS S 0515-R90B",
+    "name": null,
+    "hex": "#E2F2FB"
+  },
+  {
+    "code": "NCS S 0520-R90B",
+    "name": null,
+    "hex": "#D4EDF9"
+  },
+  {
+    "code": "NCS S 0530-R90B",
+    "name": null,
+    "hex": "#BAE2F3"
+  },
+  {
+    "code": "NCS S 0540-R90B",
+    "name": null,
+    "hex": "#9ED4EB"
+  },
+  {
+    "code": "NCS S 0804-R90B",
+    "name": null,
+    "hex": "#EBF1F4"
+  },
+  {
+    "code": "NCS S 0907-R90B",
+    "name": null,
+    "hex": "#E5EBEE"
+  },
+  {
+    "code": "NCS S 1005-R90B",
+    "name": null,
+    "hex": "#E1E7EB"
+  },
+  {
+    "code": "NCS S 1010-R90B",
+    "name": null,
+    "hex": "#D5E2E9"
+  },
+  {
+    "code": "NCS S 1015-R90B",
+    "name": null,
+    "hex": "#CDDEE8"
+  },
+  {
+    "code": "NCS S 1020-R90B",
+    "name": null,
+    "hex": "#BCD8E5"
+  },
+  {
+    "code": "NCS S 1030-R90B",
+    "name": null,
+    "hex": "#A7CBDF"
+  },
+  {
+    "code": "NCS S 1040-R90B",
+    "name": null,
+    "hex": "#88C3E2"
+  },
+  {
+    "code": "NCS S 1050-R90B",
+    "name": null,
+    "hex": "#6DB7DB"
+  },
+  {
+    "code": "NCS S 1510-R90B",
+    "name": null,
+    "hex": "#BEC8CE"
+  },
+  {
+    "code": "NCS S 1515-R90B",
+    "name": null,
+    "hex": "#B6CCD6"
+  },
+  {
+    "code": "NCS S 1560-R90B",
+    "name": null,
+    "hex": "#2B95C7"
+  },
+  {
+    "code": "NCS S 2005-R90B",
+    "name": null,
+    "hex": "#BEC6CA"
+  },
+  {
+    "code": "NCS S 2010-R90B",
+    "name": null,
+    "hex": "#AFBFC6"
+  },
+  {
+    "code": "NCS S 2020-R90B",
+    "name": null,
+    "hex": "#99B4C5"
+  },
+  {
+    "code": "NCS S 2030-R90B",
+    "name": null,
+    "hex": "#7DA9BF"
+  },
+  {
+    "code": "NCS S 2040-R90B",
+    "name": null,
+    "hex": "#639BC0"
+  },
+  {
+    "code": "NCS S 2050-R90B",
+    "name": null,
+    "hex": "#2F8CBB"
+  },
+  {
+    "code": "NCS S 2060-R90B",
+    "name": null,
+    "hex": "#0083BC"
+  },
+  {
+    "code": "NCS S 2065-R90B",
+    "name": null,
+    "hex": "#0075B3"
+  },
+  {
+    "code": "NCS S 3010-R90B",
+    "name": null,
+    "hex": "#8696A2"
+  },
+  {
+    "code": "NCS S 3020-R90B",
+    "name": null,
+    "hex": "#6C8D9E"
+  },
+  {
+    "code": "NCS S 3030-R90B",
+    "name": null,
+    "hex": "#618AA7"
+  },
+  {
+    "code": "NCS S 3040-R90B",
+    "name": null,
+    "hex": "#3C80A6"
+  },
+  {
+    "code": "NCS S 3050-R90B",
+    "name": null,
+    "hex": "#156E9C"
+  },
+  {
+    "code": "NCS S 3060-R90B",
+    "name": null,
+    "hex": "#005998"
+  },
+  {
+    "code": "NCS S 3065-R90B",
+    "name": null,
+    "hex": "#005592"
+  },
+  {
+    "code": "NCS S 3560-R90B",
+    "name": null,
+    "hex": "#004C85"
+  },
+  {
+    "code": "NCS S 4010-R90B",
+    "name": null,
+    "hex": "#6D7C87"
+  },
+  {
+    "code": "NCS S 4020-R90B",
+    "name": null,
+    "hex": "#5C7384"
+  },
+  {
+    "code": "NCS S 4030-R90B",
+    "name": null,
+    "hex": "#406C87"
+  },
+  {
+    "code": "NCS S 4040-R90B",
+    "name": null,
+    "hex": "#1C5882"
+  },
+  {
+    "code": "NCS S 4050-R90B",
+    "name": null,
+    "hex": "#004378"
+  },
+  {
+    "code": "NCS S 4550-R90B",
+    "name": null,
+    "hex": "#003C69"
+  },
+  {
+    "code": "NCS S 5010-R90B",
+    "name": null,
+    "hex": "#606D76"
+  },
+  {
+    "code": "NCS S 5020-R90B",
+    "name": null,
+    "hex": "#466070"
+  },
+  {
+    "code": "NCS S 5030-R90B",
+    "name": null,
+    "hex": "#24526E"
+  },
+  {
+    "code": "NCS S 5040-R90B",
+    "name": null,
+    "hex": "#003A69"
+  },
+  {
+    "code": "NCS S 5540-R90B",
+    "name": null,
+    "hex": "#00305A"
+  },
+  {
+    "code": "NCS S 6010-R90B",
+    "name": null,
+    "hex": "#47555D"
+  },
+  {
+    "code": "NCS S 6020-R90B",
+    "name": null,
+    "hex": "#294C5E"
+  },
+  {
+    "code": "NCS S 6030-R90B",
+    "name": null,
+    "hex": "#003351"
+  },
+  {
+    "code": "NCS S 7010-R90B",
+    "name": null,
+    "hex": "#2D3B45"
+  },
+  {
+    "code": "NCS S 7020-R90B",
+    "name": null,
+    "hex": "#001829"
+  },
+  {
+    "code": "NCS S 8010-R90B",
+    "name": null,
+    "hex": "#00070D"
+  },
+  {
+    "code": "NCS S 0502-B",
+    "name": null,
+    "hex": "#FAFDFF"
+  },
+  {
+    "code": "NCS S 0505-B",
+    "name": null,
+    "hex": "#F7FCFB"
+  },
+  {
+    "code": "NCS S 0507-B",
+    "name": null,
+    "hex": "#F4FBFB"
+  },
+  {
+    "code": "NCS S 0510-B",
+    "name": null,
+    "hex": "#EBF8FB"
+  },
+  {
+    "code": "NCS S 0515-B",
+    "name": null,
+    "hex": "#E2F5FB"
+  },
+  {
+    "code": "NCS S 0520-B",
+    "name": null,
+    "hex": "#D8F1F9"
+  },
+  {
+    "code": "NCS S 0530-B",
+    "name": null,
+    "hex": "#C2E8F4"
+  },
+  {
+    "code": "NCS S 0540-B",
+    "name": null,
+    "hex": "#A2DDEE"
+  },
+  {
+    "code": "NCS S 1002-B",
+    "name": null,
+    "hex": "#E3E8EA"
+  },
+  {
+    "code": "NCS S 1005-B",
+    "name": null,
+    "hex": "#E1E7E9"
+  },
+  {
+    "code": "NCS S 1010-B",
+    "name": null,
+    "hex": "#D4E2E7"
+  },
+  {
+    "code": "NCS S 1015-B",
+    "name": null,
+    "hex": "#CADFE7"
+  },
+  {
+    "code": "NCS S 1020-B",
+    "name": null,
+    "hex": "#BDDAE5"
+  },
+  {
+    "code": "NCS S 1030-B",
+    "name": null,
+    "hex": "#9DCEDF"
+  },
+  {
+    "code": "NCS S 1040-B",
+    "name": null,
+    "hex": "#7FC3D8"
+  },
+  {
+    "code": "NCS S 1050-B",
+    "name": null,
+    "hex": "#47B0CF"
+  },
+  {
+    "code": "NCS S 1060-B",
+    "name": null,
+    "hex": "#07A6CB"
+  },
+  {
+    "code": "NCS S 1502-B",
+    "name": null,
+    "hex": "#D2D7DA"
+  },
+  {
+    "code": "NCS S 1510-B",
+    "name": null,
+    "hex": "#D7E4E8"
+  },
+  {
+    "code": "NCS S 1515-B",
+    "name": null,
+    "hex": "#D0E1E8"
+  },
+  {
+    "code": "NCS S 1565-B",
+    "name": null,
+    "hex": "#0087B2"
+  },
+  {
+    "code": "NCS S 2002-B",
+    "name": null,
+    "hex": "#BFC4C7"
+  },
+  {
+    "code": "NCS S 2005-B",
+    "name": null,
+    "hex": "#BAC4C8"
+  },
+  {
+    "code": "NCS S 2010-B",
+    "name": null,
+    "hex": "#ABC0C8"
+  },
+  {
+    "code": "NCS S 2020-B",
+    "name": null,
+    "hex": "#97B8C4"
+  },
+  {
+    "code": "NCS S 2030-B",
+    "name": null,
+    "hex": "#74A9BC"
+  },
+  {
+    "code": "NCS S 2040-B",
+    "name": null,
+    "hex": "#579EB8"
+  },
+  {
+    "code": "NCS S 2050-B",
+    "name": null,
+    "hex": "#008BAE"
+  },
+  {
+    "code": "NCS S 2060-B",
+    "name": null,
+    "hex": "#0082AA"
+  },
+  {
+    "code": "NCS S 2065-B",
+    "name": null,
+    "hex": "#0074A2"
+  },
+  {
+    "code": "NCS S 2502-B",
+    "name": null,
+    "hex": "#AEB3B6"
+  },
+  {
+    "code": "NCS S 3010-B",
+    "name": null,
+    "hex": "#889AA2"
+  },
+  {
+    "code": "NCS S 3020-B",
+    "name": null,
+    "hex": "#6C90A0"
+  },
+  {
+    "code": "NCS S 3030-B",
+    "name": null,
+    "hex": "#54859A"
+  },
+  {
+    "code": "NCS S 3040-B",
+    "name": null,
+    "hex": "#257A96"
+  },
+  {
+    "code": "NCS S 3050-B",
+    "name": null,
+    "hex": "#007192"
+  },
+  {
+    "code": "NCS S 3060-B",
+    "name": null,
+    "hex": "#005D84"
+  },
+  {
+    "code": "NCS S 3502-B",
+    "name": null,
+    "hex": "#8D9194"
+  },
+  {
+    "code": "NCS S 4020-B",
+    "name": null,
+    "hex": "#547687"
+  },
+  {
+    "code": "NCS S 4030-B",
+    "name": null,
+    "hex": "#366573"
+  },
+  {
+    "code": "NCS S 4040-B",
+    "name": null,
+    "hex": "#00607C"
+  },
+  {
+    "code": "NCS S 4050-B",
+    "name": null,
+    "hex": "#005676"
+  },
+  {
+    "code": "NCS S 4055-B",
+    "name": null,
+    "hex": "#005271"
+  },
+  {
+    "code": "NCS S 4502-B",
+    "name": null,
+    "hex": "#767A7C"
+  },
+  {
+    "code": "NCS S 4550-B",
+    "name": null,
+    "hex": "#00465F"
+  },
+  {
+    "code": "NCS S 5020-B",
+    "name": null,
+    "hex": "#466774"
+  },
+  {
+    "code": "NCS S 5030-B",
+    "name": null,
+    "hex": "#1C546A"
+  },
+  {
+    "code": "NCS S 5040-B",
+    "name": null,
+    "hex": "#00475F"
+  },
+  {
+    "code": "NCS S 5502-B",
+    "name": null,
+    "hex": "#5B5F61"
+  },
+  {
+    "code": "NCS S 5540-B",
+    "name": null,
+    "hex": "#002D40"
+  },
+  {
+    "code": "NCS S 6020-B",
+    "name": null,
+    "hex": "#1D3F4B"
+  },
+  {
+    "code": "NCS S 6030-B",
+    "name": null,
+    "hex": "#002E42"
+  },
+  {
+    "code": "NCS S 6502-B",
+    "name": null,
+    "hex": "#434749"
+  },
+  {
+    "code": "NCS S 7020-B",
+    "name": null,
+    "hex": "#001A28"
+  },
+  {
+    "code": "NCS S 7502-B",
+    "name": null,
+    "hex": "#292D2F"
+  },
+  {
+    "code": "NCS S 8502-B",
+    "name": null,
+    "hex": "#091115"
+  },
+  {
+    "code": "NCS S 0510-B10G",
+    "name": null,
+    "hex": "#E9F9F9"
+  },
+  {
+    "code": "NCS S 0520-B10G",
+    "name": null,
+    "hex": "#D3F2F7"
+  },
+  {
+    "code": "NCS S 0530-B10G",
+    "name": null,
+    "hex": "#B4E6F0"
+  },
+  {
+    "code": "NCS S 0540-B10G",
+    "name": null,
+    "hex": "#97DCE8"
+  },
+  {
+    "code": "NCS S 1010-B10G",
+    "name": null,
+    "hex": "#D4E7E8"
+  },
+  {
+    "code": "NCS S 1020-B10G",
+    "name": null,
+    "hex": "#BCEBF0"
+  },
+  {
+    "code": "NCS S 1030-B10G",
+    "name": null,
+    "hex": "#9DDFE9"
+  },
+  {
+    "code": "NCS S 1040-B10G",
+    "name": null,
+    "hex": "#80D6DF"
+  },
+  {
+    "code": "NCS S 1050-B10G",
+    "name": null,
+    "hex": "#45C3D4"
+  },
+  {
+    "code": "NCS S 1555-B10G",
+    "name": null,
+    "hex": "#00A6BA"
+  },
+  {
+    "code": "NCS S 2010-B10G",
+    "name": null,
+    "hex": "#AAC0C4"
+  },
+  {
+    "code": "NCS S 2020-B10G",
+    "name": null,
+    "hex": "#90C1C8"
+  },
+  {
+    "code": "NCS S 2030-B10G",
+    "name": null,
+    "hex": "#78BAC6"
+  },
+  {
+    "code": "NCS S 2040-B10G",
+    "name": null,
+    "hex": "#53A7B5"
+  },
+  {
+    "code": "NCS S 2050-B10G",
+    "name": null,
+    "hex": "#0098AC"
+  },
+  {
+    "code": "NCS S 2055-B10G",
+    "name": null,
+    "hex": "#0091A4"
+  },
+  {
+    "code": "NCS S 3010-B10G",
+    "name": null,
+    "hex": "#869799"
+  },
+  {
+    "code": "NCS S 3020-B10G",
+    "name": null,
+    "hex": "#6E9CA4"
+  },
+  {
+    "code": "NCS S 3030-B10G",
+    "name": null,
+    "hex": "#508E99"
+  },
+  {
+    "code": "NCS S 3040-B10G",
+    "name": null,
+    "hex": "#248291"
+  },
+  {
+    "code": "NCS S 3050-B10G",
+    "name": null,
+    "hex": "#007288"
+  },
+  {
+    "code": "NCS S 3060-B10G",
+    "name": null,
+    "hex": "#00677F"
+  },
+  {
+    "code": "NCS S 4010-B10G",
+    "name": null,
+    "hex": "#717F82"
+  },
+  {
+    "code": "NCS S 4020-B10G",
+    "name": null,
+    "hex": "#587B82"
+  },
+  {
+    "code": "NCS S 4030-B10G",
+    "name": null,
+    "hex": "#3B727E"
+  },
+  {
+    "code": "NCS S 4040-B10G",
+    "name": null,
+    "hex": "#006372"
+  },
+  {
+    "code": "NCS S 4050-B10G",
+    "name": null,
+    "hex": "#00556A"
+  },
+  {
+    "code": "NCS S 5010-B10G",
+    "name": null,
+    "hex": "#5A6E70"
+  },
+  {
+    "code": "NCS S 5020-B10G",
+    "name": null,
+    "hex": "#436971"
+  },
+  {
+    "code": "NCS S 5030-B10G",
+    "name": null,
+    "hex": "#1C5E6D"
+  },
+  {
+    "code": "NCS S 5040-B10G",
+    "name": null,
+    "hex": "#004655"
+  },
+  {
+    "code": "NCS S 5045-B10G",
+    "name": null,
+    "hex": "#004452"
+  },
+  {
+    "code": "NCS S 5540-B10G",
+    "name": null,
+    "hex": "#003A46"
+  },
+  {
+    "code": "NCS S 6010-B10G",
+    "name": null,
+    "hex": "#485D60"
+  },
+  {
+    "code": "NCS S 6020-B10G",
+    "name": null,
+    "hex": "#234A53"
+  },
+  {
+    "code": "NCS S 6030-B10G",
+    "name": null,
+    "hex": "#003140"
+  },
+  {
+    "code": "NCS S 7010-B10G",
+    "name": null,
+    "hex": "#27393B"
+  },
+  {
+    "code": "NCS S 7020-B10G",
+    "name": null,
+    "hex": "#002832"
+  },
+  {
+    "code": "NCS S 8010-B10G",
+    "name": null,
+    "hex": "#001318"
+  },
+  {
+    "code": "NCS S 0505-B20G",
+    "name": null,
+    "hex": "#F3FCF6"
+  },
+  {
+    "code": "NCS S 0507-B20G",
+    "name": null,
+    "hex": "#F2FBF6"
+  },
+  {
+    "code": "NCS S 0515-B20G",
+    "name": null,
+    "hex": "#DFF7F7"
+  },
+  {
+    "code": "NCS S 0907-B20G",
+    "name": null,
+    "hex": "#E8FAF9"
+  },
+  {
+    "code": "NCS S 1005-B20G",
+    "name": null,
+    "hex": "#DFEBE8"
+  },
+  {
+    "code": "NCS S 1015-B20G",
+    "name": null,
+    "hex": "#CEF2F2"
+  },
+  {
+    "code": "NCS S 1040-B20G",
+    "name": null,
+    "hex": "#7AD5DB"
+  },
+  {
+    "code": "NCS S 1050-B20G",
+    "name": null,
+    "hex": "#4EC8CC"
+  },
+  {
+    "code": "NCS S 1510-B20G",
+    "name": null,
+    "hex": "#BDDCDD"
+  },
+  {
+    "code": "NCS S 1515-B20G",
+    "name": null,
+    "hex": "#B4D9DB"
+  },
+  {
+    "code": "NCS S 2005-B20G",
+    "name": null,
+    "hex": "#B9C4C3"
+  },
+  {
+    "code": "NCS S 2040-B20G",
+    "name": null,
+    "hex": "#4AB6BA"
+  },
+  {
+    "code": "NCS S 2050-B20G",
+    "name": null,
+    "hex": "#00A8AD"
+  },
+  {
+    "code": "NCS S 2555-B20G",
+    "name": null,
+    "hex": "#008993"
+  },
+  {
+    "code": "NCS S 3005-B20G",
+    "name": null,
+    "hex": "#97A4A1"
+  },
+  {
+    "code": "NCS S 3040-B20G",
+    "name": null,
+    "hex": "#008690"
+  },
+  {
+    "code": "NCS S 3050-B20G",
+    "name": null,
+    "hex": "#00828B"
+  },
+  {
+    "code": "NCS S 3060-B20G",
+    "name": null,
+    "hex": "#007278"
+  },
+  {
+    "code": "NCS S 4005-B20G",
+    "name": null,
+    "hex": "#808B88"
+  },
+  {
+    "code": "NCS S 4040-B20G",
+    "name": null,
+    "hex": "#006B70"
+  },
+  {
+    "code": "NCS S 4050-B20G",
+    "name": null,
+    "hex": "#006165"
+  },
+  {
+    "code": "NCS S 4550-B20G",
+    "name": null,
+    "hex": "#00575D"
+  },
+  {
+    "code": "NCS S 5005-B20G",
+    "name": null,
+    "hex": "#6F7977"
+  },
+  {
+    "code": "NCS S 5040-B20G",
+    "name": null,
+    "hex": "#00575C"
+  },
+  {
+    "code": "NCS S 5540-B20G",
+    "name": null,
+    "hex": "#004447"
+  },
+  {
+    "code": "NCS S 6005-B20G",
+    "name": null,
+    "hex": "#55605F"
+  },
+  {
+    "code": "NCS S 7005-B20G",
+    "name": null,
+    "hex": "#313D3E"
+  },
+  {
+    "code": "NCS S 8005-B20G",
+    "name": null,
+    "hex": "#192426"
+  },
+  {
+    "code": "NCS S 8505-B20G",
+    "name": null,
+    "hex": "#011014"
+  },
+  {
+    "code": "NCS S 0510-B30G",
+    "name": null,
+    "hex": "#E7FAF6"
+  },
+  {
+    "code": "NCS S 0520-B30G",
+    "name": null,
+    "hex": "#D9F6F3"
+  },
+  {
+    "code": "NCS S 0530-B30G",
+    "name": null,
+    "hex": "#BEEEEC"
+  },
+  {
+    "code": "NCS S 0540-B30G",
+    "name": null,
+    "hex": "#A2E5E2"
+  },
+  {
+    "code": "NCS S 1010-B30G",
+    "name": null,
+    "hex": "#DAF5F4"
+  },
+  {
+    "code": "NCS S 1020-B30G",
+    "name": null,
+    "hex": "#BEEEEC"
+  },
+  {
+    "code": "NCS S 1030-B30G",
+    "name": null,
+    "hex": "#9BE2E0"
+  },
+  {
+    "code": "NCS S 1040-B30G",
+    "name": null,
+    "hex": "#88DDD7"
+  },
+  {
+    "code": "NCS S 1050-B30G",
+    "name": null,
+    "hex": "#43C6C6"
+  },
+  {
+    "code": "NCS S 2010-B30G",
+    "name": null,
+    "hex": "#A8C5C5"
+  },
+  {
+    "code": "NCS S 2020-B30G",
+    "name": null,
+    "hex": "#9FD3D0"
+  },
+  {
+    "code": "NCS S 2030-B30G",
+    "name": null,
+    "hex": "#7BD9D3"
+  },
+  {
+    "code": "NCS S 2040-B30G",
+    "name": null,
+    "hex": "#4FC5BE"
+  },
+  {
+    "code": "NCS S 2050-B30G",
+    "name": null,
+    "hex": "#00B8B4"
+  },
+  {
+    "code": "NCS S 2555-B30G",
+    "name": null,
+    "hex": "#00908E"
+  },
+  {
+    "code": "NCS S 3010-B30G",
+    "name": null,
+    "hex": "#86A2A3"
+  },
+  {
+    "code": "NCS S 3020-B30G",
+    "name": null,
+    "hex": "#72A1A4"
+  },
+  {
+    "code": "NCS S 3030-B30G",
+    "name": null,
+    "hex": "#549B97"
+  },
+  {
+    "code": "NCS S 3040-B30G",
+    "name": null,
+    "hex": "#00908E"
+  },
+  {
+    "code": "NCS S 3050-B30G",
+    "name": null,
+    "hex": "#008383"
+  },
+  {
+    "code": "NCS S 3060-B30G",
+    "name": null,
+    "hex": "#00787B"
+  },
+  {
+    "code": "NCS S 4010-B30G",
+    "name": null,
+    "hex": "#708481"
+  },
+  {
+    "code": "NCS S 4020-B30G",
+    "name": null,
+    "hex": "#54807C"
+  },
+  {
+    "code": "NCS S 4030-B30G",
+    "name": null,
+    "hex": "#357875"
+  },
+  {
+    "code": "NCS S 4040-B30G",
+    "name": null,
+    "hex": "#007371"
+  },
+  {
+    "code": "NCS S 4050-B30G",
+    "name": null,
+    "hex": "#006465"
+  },
+  {
+    "code": "NCS S 4550-B30G",
+    "name": null,
+    "hex": "#005658"
+  },
+  {
+    "code": "NCS S 5010-B30G",
+    "name": null,
+    "hex": "#5A6D6C"
+  },
+  {
+    "code": "NCS S 5020-B30G",
+    "name": null,
+    "hex": "#436865"
+  },
+  {
+    "code": "NCS S 5030-B30G",
+    "name": null,
+    "hex": "#1F6262"
+  },
+  {
+    "code": "NCS S 5040-B30G",
+    "name": null,
+    "hex": "#005658"
+  },
+  {
+    "code": "NCS S 5540-B30G",
+    "name": null,
+    "hex": "#004345"
+  },
+  {
+    "code": "NCS S 6010-B30G",
+    "name": null,
+    "hex": "#475B5B"
+  },
+  {
+    "code": "NCS S 6020-B30G",
+    "name": null,
+    "hex": "#264F4F"
+  },
+  {
+    "code": "NCS S 6030-B30G",
+    "name": null,
+    "hex": "#004645"
+  },
+  {
+    "code": "NCS S 6530-B30G",
+    "name": null,
+    "hex": "#003032"
+  },
+  {
+    "code": "NCS S 7010-B30G",
+    "name": null,
+    "hex": "#2A3B3C"
+  },
+  {
+    "code": "NCS S 7020-B30G",
+    "name": null,
+    "hex": "#002627"
+  },
+  {
+    "code": "NCS S 8010-B30G",
+    "name": null,
+    "hex": "#0F1E1A"
+  },
+  {
+    "code": "NCS S 0520-B40G",
+    "name": null,
+    "hex": "#CAF2ED"
+  },
+  {
+    "code": "NCS S 0530-B40G",
+    "name": null,
+    "hex": "#A7E7E4"
+  },
+  {
+    "code": "NCS S 1020-B40G",
+    "name": null,
+    "hex": "#C1EFEC"
+  },
+  {
+    "code": "NCS S 1030-B40G",
+    "name": null,
+    "hex": "#A8E8E1"
+  },
+  {
+    "code": "NCS S 1040-B40G",
+    "name": null,
+    "hex": "#7BD9D0"
+  },
+  {
+    "code": "NCS S 1050-B40G",
+    "name": null,
+    "hex": "#3BC7BF"
+  },
+  {
+    "code": "NCS S 2020-B40G",
+    "name": null,
+    "hex": "#A3D5CD"
+  },
+  {
+    "code": "NCS S 2030-B40G",
+    "name": null,
+    "hex": "#6DCBC1"
+  },
+  {
+    "code": "NCS S 2040-B40G",
+    "name": null,
+    "hex": "#43BFB6"
+  },
+  {
+    "code": "NCS S 2050-B40G",
+    "name": null,
+    "hex": "#00BAAF"
+  },
+  {
+    "code": "NCS S 2555-B40G",
+    "name": null,
+    "hex": "#00907E"
+  },
+  {
+    "code": "NCS S 3020-B40G",
+    "name": null,
+    "hex": "#79A39E"
+  },
+  {
+    "code": "NCS S 3030-B40G",
+    "name": null,
+    "hex": "#43A398"
+  },
+  {
+    "code": "NCS S 3040-B40G",
+    "name": null,
+    "hex": "#00978F"
+  },
+  {
+    "code": "NCS S 3050-B40G",
+    "name": null,
+    "hex": "#008D7F"
+  },
+  {
+    "code": "NCS S 3060-B40G",
+    "name": null,
+    "hex": "#007D77"
+  },
+  {
+    "code": "NCS S 4040-B40G",
+    "name": null,
+    "hex": "#006F6C"
+  },
+  {
+    "code": "NCS S 4050-B40G",
+    "name": null,
+    "hex": "#006A63"
+  },
+  {
+    "code": "NCS S 4055-B40G",
+    "name": null,
+    "hex": "#00635A"
+  },
+  {
+    "code": "NCS S 4550-B40G",
+    "name": null,
+    "hex": "#005953"
+  },
+  {
+    "code": "NCS S 5040-B40G",
+    "name": null,
+    "hex": "#00554F"
+  },
+  {
+    "code": "NCS S 5540-B40G",
+    "name": null,
+    "hex": "#004D47"
+  },
+  {
+    "code": "NCS S 0502-B50G",
+    "name": null,
+    "hex": "#FAFDF8"
+  },
+  {
+    "code": "NCS S 0505-B50G",
+    "name": null,
+    "hex": "#F3FCF5"
+  },
+  {
+    "code": "NCS S 0510-B50G",
+    "name": null,
+    "hex": "#E7FAF2"
+  },
+  {
+    "code": "NCS S 0515-B50G",
+    "name": null,
+    "hex": "#D2F5EF"
+  },
+  {
+    "code": "NCS S 0520-B50G",
+    "name": null,
+    "hex": "#C5F1EA"
+  },
+  {
+    "code": "NCS S 0530-B50G",
+    "name": null,
+    "hex": "#B8EEE3"
+  },
+  {
+    "code": "NCS S 0804-B50G",
+    "name": null,
+    "hex": "#F0FCF5"
+  },
+  {
+    "code": "NCS S 1002-B50G",
+    "name": null,
+    "hex": "#E7EBE6"
+  },
+  {
+    "code": "NCS S 1005-B50G",
+    "name": null,
+    "hex": "#E3EFEB"
+  },
+  {
+    "code": "NCS S 1010-B50G",
+    "name": null,
+    "hex": "#DFF8F1"
+  },
+  {
+    "code": "NCS S 1015-B50G",
+    "name": null,
+    "hex": "#CDF3EE"
+  },
+  {
+    "code": "NCS S 1020-B50G",
+    "name": null,
+    "hex": "#C1F1E8"
+  },
+  {
+    "code": "NCS S 1030-B50G",
+    "name": null,
+    "hex": "#A7E8DE"
+  },
+  {
+    "code": "NCS S 1040-B50G",
+    "name": null,
+    "hex": "#7AD9CE"
+  },
+  {
+    "code": "NCS S 1050-B50G",
+    "name": null,
+    "hex": "#17C1B6"
+  },
+  {
+    "code": "NCS S 1502-B50G",
+    "name": null,
+    "hex": "#CBD3D0"
+  },
+  {
+    "code": "NCS S 1510-B50G",
+    "name": null,
+    "hex": "#BEDDD7"
+  },
+  {
+    "code": "NCS S 1515-B50G",
+    "name": null,
+    "hex": "#B9E4E0"
+  },
+  {
+    "code": "NCS S 2002-B50G",
+    "name": null,
+    "hex": "#B6BFBD"
+  },
+  {
+    "code": "NCS S 2005-B50G",
+    "name": null,
+    "hex": "#BACBC7"
+  },
+  {
+    "code": "NCS S 2010-B50G",
+    "name": null,
+    "hex": "#A8C5C0"
+  },
+  {
+    "code": "NCS S 2020-B50G",
+    "name": null,
+    "hex": "#96D1C5"
+  },
+  {
+    "code": "NCS S 2030-B50G",
+    "name": null,
+    "hex": "#70CDBD"
+  },
+  {
+    "code": "NCS S 2040-B50G",
+    "name": null,
+    "hex": "#40BEAE"
+  },
+  {
+    "code": "NCS S 2050-B50G",
+    "name": null,
+    "hex": "#00B1A0"
+  },
+  {
+    "code": "NCS S 2060-B50G",
+    "name": null,
+    "hex": "#00A28F"
+  },
+  {
+    "code": "NCS S 3010-B50G",
+    "name": null,
+    "hex": "#8AA4A0"
+  },
+  {
+    "code": "NCS S 3020-B50G",
+    "name": null,
+    "hex": "#72A29A"
+  },
+  {
+    "code": "NCS S 3030-B50G",
+    "name": null,
+    "hex": "#40A598"
+  },
+  {
+    "code": "NCS S 3040-B50G",
+    "name": null,
+    "hex": "#009284"
+  },
+  {
+    "code": "NCS S 3050-B50G",
+    "name": null,
+    "hex": "#008E7F"
+  },
+  {
+    "code": "NCS S 3055-B50G",
+    "name": null,
+    "hex": "#00826E"
+  },
+  {
+    "code": "NCS S 4010-B50G",
+    "name": null,
+    "hex": "#728581"
+  },
+  {
+    "code": "NCS S 4020-B50G",
+    "name": null,
+    "hex": "#547F76"
+  },
+  {
+    "code": "NCS S 4030-B50G",
+    "name": null,
+    "hex": "#00796F"
+  },
+  {
+    "code": "NCS S 4040-B50G",
+    "name": null,
+    "hex": "#007468"
+  },
+  {
+    "code": "NCS S 4050-B50G",
+    "name": null,
+    "hex": "#006858"
+  },
+  {
+    "code": "NCS S 4550-B50G",
+    "name": null,
+    "hex": "#005C4D"
+  },
+  {
+    "code": "NCS S 5010-B50G",
+    "name": null,
+    "hex": "#5A6D68"
+  },
+  {
+    "code": "NCS S 5020-B50G",
+    "name": null,
+    "hex": "#386C5E"
+  },
+  {
+    "code": "NCS S 5030-B50G",
+    "name": null,
+    "hex": "#005D53"
+  },
+  {
+    "code": "NCS S 5040-B50G",
+    "name": null,
+    "hex": "#005849"
+  },
+  {
+    "code": "NCS S 5540-B50G",
+    "name": null,
+    "hex": "#004237"
+  },
+  {
+    "code": "NCS S 6010-B50G",
+    "name": null,
+    "hex": "#465E58"
+  },
+  {
+    "code": "NCS S 6020-B50G",
+    "name": null,
+    "hex": "#165850"
+  },
+  {
+    "code": "NCS S 6030-B50G",
+    "name": null,
+    "hex": "#00443E"
+  },
+  {
+    "code": "NCS S 6530-B50G",
+    "name": null,
+    "hex": "#004039"
+  },
+  {
+    "code": "NCS S 7010-B50G",
+    "name": null,
+    "hex": "#253E39"
+  },
+  {
+    "code": "NCS S 7020-B50G",
+    "name": null,
+    "hex": "#00322C"
+  },
+  {
+    "code": "NCS S 8010-B50G",
+    "name": null,
+    "hex": "#0C2622"
+  },
+  {
+    "code": "NCS S 0520-B60G",
+    "name": null,
+    "hex": "#D1F5EC"
+  },
+  {
+    "code": "NCS S 0530-B60G",
+    "name": null,
+    "hex": "#BEF0E0"
+  },
+  {
+    "code": "NCS S 1020-B60G",
+    "name": null,
+    "hex": "#CBF3EB"
+  },
+  {
+    "code": "NCS S 1030-B60G",
+    "name": null,
+    "hex": "#B7EEDE"
+  },
+  {
+    "code": "NCS S 1040-B60G",
+    "name": null,
+    "hex": "#95E4D0"
+  },
+  {
+    "code": "NCS S 1050-B60G",
+    "name": null,
+    "hex": "#48CBB6"
+  },
+  {
+    "code": "NCS S 2020-B60G",
+    "name": null,
+    "hex": "#9EDAC7"
+  },
+  {
+    "code": "NCS S 2030-B60G",
+    "name": null,
+    "hex": "#7BDBC8"
+  },
+  {
+    "code": "NCS S 2040-B60G",
+    "name": null,
+    "hex": "#52CEB9"
+  },
+  {
+    "code": "NCS S 2050-B60G",
+    "name": null,
+    "hex": "#00BCA9"
+  },
+  {
+    "code": "NCS S 2555-B60G",
+    "name": null,
+    "hex": "#00A38B"
+  },
+  {
+    "code": "NCS S 3020-B60G",
+    "name": null,
+    "hex": "#72AA9C"
+  },
+  {
+    "code": "NCS S 3030-B60G",
+    "name": null,
+    "hex": "#419F90"
+  },
+  {
+    "code": "NCS S 3040-B60G",
+    "name": null,
+    "hex": "#009E89"
+  },
+  {
+    "code": "NCS S 3050-B60G",
+    "name": null,
+    "hex": "#00876D"
+  },
+  {
+    "code": "NCS S 3555-B60G",
+    "name": null,
+    "hex": "#007764"
+  },
+  {
+    "code": "NCS S 4040-B60G",
+    "name": null,
+    "hex": "#007361"
+  },
+  {
+    "code": "NCS S 4050-B60G",
+    "name": null,
+    "hex": "#006855"
+  },
+  {
+    "code": "NCS S 5040-B60G",
+    "name": null,
+    "hex": "#005546"
+  },
+  {
+    "code": "NCS S 6035-B60G",
+    "name": null,
+    "hex": "#002F27"
+  },
+  {
+    "code": "NCS S 0510-B70G",
+    "name": null,
+    "hex": "#DFF9EB"
+  },
+  {
+    "code": "NCS S 0520-B70G",
+    "name": null,
+    "hex": "#CCF4E1"
+  },
+  {
+    "code": "NCS S 0530-B70G",
+    "name": null,
+    "hex": "#C3F2DF"
+  },
+  {
+    "code": "NCS S 1010-B70G",
+    "name": null,
+    "hex": "#D2ECE1"
+  },
+  {
+    "code": "NCS S 1020-B70G",
+    "name": null,
+    "hex": "#C6F3E6"
+  },
+  {
+    "code": "NCS S 1030-B70G",
+    "name": null,
+    "hex": "#AFEBD6"
+  },
+  {
+    "code": "NCS S 1040-B70G",
+    "name": null,
+    "hex": "#81DCC3"
+  },
+  {
+    "code": "NCS S 1050-B70G",
+    "name": null,
+    "hex": "#54CEB2"
+  },
+  {
+    "code": "NCS S 2010-B70G",
+    "name": null,
+    "hex": "#A9C5BF"
+  },
+  {
+    "code": "NCS S 2020-B70G",
+    "name": null,
+    "hex": "#94D8BC"
+  },
+  {
+    "code": "NCS S 2030-B70G",
+    "name": null,
+    "hex": "#73CEB4"
+  },
+  {
+    "code": "NCS S 2040-B70G",
+    "name": null,
+    "hex": "#4ACCB2"
+  },
+  {
+    "code": "NCS S 2050-B70G",
+    "name": null,
+    "hex": "#00BEA3"
+  },
+  {
+    "code": "NCS S 2060-B70G",
+    "name": null,
+    "hex": "#00A287"
+  },
+  {
+    "code": "NCS S 3010-B70G",
+    "name": null,
+    "hex": "#8EA5A0"
+  },
+  {
+    "code": "NCS S 3020-B70G",
+    "name": null,
+    "hex": "#75A591"
+  },
+  {
+    "code": "NCS S 3030-B70G",
+    "name": null,
+    "hex": "#3AA08D"
+  },
+  {
+    "code": "NCS S 3040-B70G",
+    "name": null,
+    "hex": "#00A085"
+  },
+  {
+    "code": "NCS S 3050-B70G",
+    "name": null,
+    "hex": "#008C6F"
+  },
+  {
+    "code": "NCS S 3060-B70G",
+    "name": null,
+    "hex": "#007860"
+  },
+  {
+    "code": "NCS S 4010-B70G",
+    "name": null,
+    "hex": "#6C877D"
+  },
+  {
+    "code": "NCS S 4020-B70G",
+    "name": null,
+    "hex": "#507C6C"
+  },
+  {
+    "code": "NCS S 4030-B70G",
+    "name": null,
+    "hex": "#2C806D"
+  },
+  {
+    "code": "NCS S 4040-B70G",
+    "name": null,
+    "hex": "#00725A"
+  },
+  {
+    "code": "NCS S 4050-B70G",
+    "name": null,
+    "hex": "#00674F"
+  },
+  {
+    "code": "NCS S 5010-B70G",
+    "name": null,
+    "hex": "#63766C"
+  },
+  {
+    "code": "NCS S 5020-B70G",
+    "name": null,
+    "hex": "#367062"
+  },
+  {
+    "code": "NCS S 5030-B70G",
+    "name": null,
+    "hex": "#006856"
+  },
+  {
+    "code": "NCS S 5040-B70G",
+    "name": null,
+    "hex": "#005341"
+  },
+  {
+    "code": "NCS S 6010-B70G",
+    "name": null,
+    "hex": "#475A4F"
+  },
+  {
+    "code": "NCS S 6020-B70G",
+    "name": null,
+    "hex": "#195A48"
+  },
+  {
+    "code": "NCS S 6030-B70G",
+    "name": null,
+    "hex": "#004031"
+  },
+  {
+    "code": "NCS S 7010-B70G",
+    "name": null,
+    "hex": "#263F34"
+  },
+  {
+    "code": "NCS S 7020-B70G",
+    "name": null,
+    "hex": "#002F22"
+  },
+  {
+    "code": "NCS S 8010-B70G",
+    "name": null,
+    "hex": "#022216"
+  },
+  {
+    "code": "NCS S 0505-B80G",
+    "name": null,
+    "hex": "#F3FDF3"
+  },
+  {
+    "code": "NCS S 0507-B80G",
+    "name": null,
+    "hex": "#F0FBF0"
+  },
+  {
+    "code": "NCS S 0515-B80G",
+    "name": null,
+    "hex": "#DFF9EB"
+  },
+  {
+    "code": "NCS S 0907-B80G",
+    "name": null,
+    "hex": "#E9FBF2"
+  },
+  {
+    "code": "NCS S 1005-B80G",
+    "name": null,
+    "hex": "#E4EFE5"
+  },
+  {
+    "code": "NCS S 1015-B80G",
+    "name": null,
+    "hex": "#D3F5E6"
+  },
+  {
+    "code": "NCS S 1040-B80G",
+    "name": null,
+    "hex": "#91E1C2"
+  },
+  {
+    "code": "NCS S 1050-B80G",
+    "name": null,
+    "hex": "#82DBB8"
+  },
+  {
+    "code": "NCS S 1510-B80G",
+    "name": null,
+    "hex": "#C6E7DE"
+  },
+  {
+    "code": "NCS S 1515-B80G",
+    "name": null,
+    "hex": "#C2F2E3"
+  },
+  {
+    "code": "NCS S 2005-B80G",
+    "name": null,
+    "hex": "#B9CABE"
+  },
+  {
+    "code": "NCS S 2040-B80G",
+    "name": null,
+    "hex": "#59CEAB"
+  },
+  {
+    "code": "NCS S 2050-B80G",
+    "name": null,
+    "hex": "#1EC097"
+  },
+  {
+    "code": "NCS S 2555-B80G",
+    "name": null,
+    "hex": "#009B77"
+  },
+  {
+    "code": "NCS S 3005-B80G",
+    "name": null,
+    "hex": "#93A097"
+  },
+  {
+    "code": "NCS S 3040-B80G",
+    "name": null,
+    "hex": "#009D7C"
+  },
+  {
+    "code": "NCS S 3050-B80G",
+    "name": null,
+    "hex": "#008E6E"
+  },
+  {
+    "code": "NCS S 3555-B80G",
+    "name": null,
+    "hex": "#007558"
+  },
+  {
+    "code": "NCS S 4005-B80G",
+    "name": null,
+    "hex": "#7F8A83"
+  },
+  {
+    "code": "NCS S 4040-B80G",
+    "name": null,
+    "hex": "#007356"
+  },
+  {
+    "code": "NCS S 4050-B80G",
+    "name": null,
+    "hex": "#00674D"
+  },
+  {
+    "code": "NCS S 4550-B80G",
+    "name": null,
+    "hex": "#005740"
+  },
+  {
+    "code": "NCS S 5005-B80G",
+    "name": null,
+    "hex": "#69736E"
+  },
+  {
+    "code": "NCS S 5040-B80G",
+    "name": null,
+    "hex": "#00523E"
+  },
+  {
+    "code": "NCS S 5540-B80G",
+    "name": null,
+    "hex": "#004633"
+  },
+  {
+    "code": "NCS S 6005-B80G",
+    "name": null,
+    "hex": "#556058"
+  },
+  {
+    "code": "NCS S 7005-B80G",
+    "name": null,
+    "hex": "#35423E"
+  },
+  {
+    "code": "NCS S 8005-B80G",
+    "name": null,
+    "hex": "#15281E"
+  },
+  {
+    "code": "NCS S 8505-B80G",
+    "name": null,
+    "hex": "#001209"
+  },
+  {
+    "code": "NCS S 0510-B90G",
+    "name": null,
+    "hex": "#E7FAE7"
+  },
+  {
+    "code": "NCS S 0520-B90G",
+    "name": null,
+    "hex": "#DDF9DD"
+  },
+  {
+    "code": "NCS S 0530-B90G",
+    "name": null,
+    "hex": "#CCF4D0"
+  },
+  {
+    "code": "NCS S 1010-B90G",
+    "name": null,
+    "hex": "#DFF9E8"
+  },
+  {
+    "code": "NCS S 1020-B90G",
+    "name": null,
+    "hex": "#C2F1D0"
+  },
+  {
+    "code": "NCS S 1030-B90G",
+    "name": null,
+    "hex": "#AAEAC6"
+  },
+  {
+    "code": "NCS S 1040-B90G",
+    "name": null,
+    "hex": "#9FE5C1"
+  },
+  {
+    "code": "NCS S 1050-B90G",
+    "name": null,
+    "hex": "#90E0B8"
+  },
+  {
+    "code": "NCS S 1055-B90G",
+    "name": null,
+    "hex": "#83DBB2"
+  },
+  {
+    "code": "NCS S 2010-B90G",
+    "name": null,
+    "hex": "#B7D9C4"
+  },
+  {
+    "code": "NCS S 2020-B90G",
+    "name": null,
+    "hex": "#94CDAC"
+  },
+  {
+    "code": "NCS S 2030-B90G",
+    "name": null,
+    "hex": "#85DDBA"
+  },
+  {
+    "code": "NCS S 2040-B90G",
+    "name": null,
+    "hex": "#5DCEA6"
+  },
+  {
+    "code": "NCS S 2050-B90G",
+    "name": null,
+    "hex": "#29C091"
+  },
+  {
+    "code": "NCS S 2060-B90G",
+    "name": null,
+    "hex": "#00AB79"
+  },
+  {
+    "code": "NCS S 3010-B90G",
+    "name": null,
+    "hex": "#92A99E"
+  },
+  {
+    "code": "NCS S 3020-B90G",
+    "name": null,
+    "hex": "#73A58A"
+  },
+  {
+    "code": "NCS S 3030-B90G",
+    "name": null,
+    "hex": "#3F9D77"
+  },
+  {
+    "code": "NCS S 3040-B90G",
+    "name": null,
+    "hex": "#1A9F77"
+  },
+  {
+    "code": "NCS S 3050-B90G",
+    "name": null,
+    "hex": "#009268"
+  },
+  {
+    "code": "NCS S 3060-B90G",
+    "name": null,
+    "hex": "#00875C"
+  },
+  {
+    "code": "NCS S 4010-B90G",
+    "name": null,
+    "hex": "#6F8473"
+  },
+  {
+    "code": "NCS S 4020-B90G",
+    "name": null,
+    "hex": "#547D67"
+  },
+  {
+    "code": "NCS S 4030-B90G",
+    "name": null,
+    "hex": "#2B7D5C"
+  },
+  {
+    "code": "NCS S 4040-B90G",
+    "name": null,
+    "hex": "#00764F"
+  },
+  {
+    "code": "NCS S 4050-B90G",
+    "name": null,
+    "hex": "#006C48"
+  },
+  {
+    "code": "NCS S 4550-B90G",
+    "name": null,
+    "hex": "#005839"
+  },
+  {
+    "code": "NCS S 5010-B90G",
+    "name": null,
+    "hex": "#567161"
+  },
+  {
+    "code": "NCS S 5020-B90G",
+    "name": null,
+    "hex": "#396C53"
+  },
+  {
+    "code": "NCS S 5030-B90G",
+    "name": null,
+    "hex": "#216645"
+  },
+  {
+    "code": "NCS S 5040-B90G",
+    "name": null,
+    "hex": "#005134"
+  },
+  {
+    "code": "NCS S 5540-B90G",
+    "name": null,
+    "hex": "#003E27"
+  },
+  {
+    "code": "NCS S 6010-B90G",
+    "name": null,
+    "hex": "#435F4E"
+  },
+  {
+    "code": "NCS S 6020-B90G",
+    "name": null,
+    "hex": "#124A35"
+  },
+  {
+    "code": "NCS S 6030-B90G",
+    "name": null,
+    "hex": "#00462E"
+  },
+  {
+    "code": "NCS S 7010-B90G",
+    "name": null,
+    "hex": "#31483A"
+  },
+  {
+    "code": "NCS S 7020-B90G",
+    "name": null,
+    "hex": "#002E1D"
+  },
+  {
+    "code": "NCS S 8010-B90G",
+    "name": null,
+    "hex": "#0C2517"
+  },
+  {
+    "code": "NCS S 0502-G",
+    "name": null,
+    "hex": "#FAFDF7"
+  },
+  {
+    "code": "NCS S 0505-G",
+    "name": null,
+    "hex": "#F4FCEF"
+  },
+  {
+    "code": "NCS S 0507-G",
+    "name": null,
+    "hex": "#F5FCEC"
+  },
+  {
+    "code": "NCS S 0510-G",
+    "name": null,
+    "hex": "#F0FBEB"
+  },
+  {
+    "code": "NCS S 0515-G",
+    "name": null,
+    "hex": "#EDFBE7"
+  },
+  {
+    "code": "NCS S 0520-G",
+    "name": null,
+    "hex": "#E8FAE8"
+  },
+  {
+    "code": "NCS S 0530-G",
+    "name": null,
+    "hex": "#D6F7D6"
+  },
+  {
+    "code": "NCS S 0540-G",
+    "name": null,
+    "hex": "#B4EEB6"
+  },
+  {
+    "code": "NCS S 1002-G",
+    "name": null,
+    "hex": "#EBF0E7"
+  },
+  {
+    "code": "NCS S 1005-G",
+    "name": null,
+    "hex": "#EAF2E7"
+  },
+  {
+    "code": "NCS S 1010-G",
+    "name": null,
+    "hex": "#DBF8E0"
+  },
+  {
+    "code": "NCS S 1015-G",
+    "name": null,
+    "hex": "#D6F7DB"
+  },
+  {
+    "code": "NCS S 1020-G",
+    "name": null,
+    "hex": "#CCF4D3"
+  },
+  {
+    "code": "NCS S 1030-G",
+    "name": null,
+    "hex": "#A9E9B9"
+  },
+  {
+    "code": "NCS S 1040-G",
+    "name": null,
+    "hex": "#9DE5B7"
+  },
+  {
+    "code": "NCS S 1050-G",
+    "name": null,
+    "hex": "#89DEA0"
+  },
+  {
+    "code": "NCS S 1060-G",
+    "name": null,
+    "hex": "#46C37C"
+  },
+  {
+    "code": "NCS S 1502-G",
+    "name": null,
+    "hex": "#D6DBD3"
+  },
+  {
+    "code": "NCS S 1510-G",
+    "name": null,
+    "hex": "#CCDEC8"
+  },
+  {
+    "code": "NCS S 1515-G",
+    "name": null,
+    "hex": "#B6E2C4"
+  },
+  {
+    "code": "NCS S 1565-G",
+    "name": null,
+    "hex": "#00AF72"
+  },
+  {
+    "code": "NCS S 2002-G",
+    "name": null,
+    "hex": "#C1C6BF"
+  },
+  {
+    "code": "NCS S 2005-G",
+    "name": null,
+    "hex": "#B4C2B6"
+  },
+  {
+    "code": "NCS S 2010-G",
+    "name": null,
+    "hex": "#B3CDB6"
+  },
+  {
+    "code": "NCS S 2020-G",
+    "name": null,
+    "hex": "#9FD5AA"
+  },
+  {
+    "code": "NCS S 2030-G",
+    "name": null,
+    "hex": "#82DA99"
+  },
+  {
+    "code": "NCS S 2040-G",
+    "name": null,
+    "hex": "#67CF93"
+  },
+  {
+    "code": "NCS S 2050-G",
+    "name": null,
+    "hex": "#32BD7E"
+  },
+  {
+    "code": "NCS S 2060-G",
+    "name": null,
+    "hex": "#00B270"
+  },
+  {
+    "code": "NCS S 2502-G",
+    "name": null,
+    "hex": "#B0B5B0"
+  },
+  {
+    "code": "NCS S 2565-G",
+    "name": null,
+    "hex": "#009250"
+  },
+  {
+    "code": "NCS S 3010-G",
+    "name": null,
+    "hex": "#8EA595"
+  },
+  {
+    "code": "NCS S 3020-G",
+    "name": null,
+    "hex": "#789E80"
+  },
+  {
+    "code": "NCS S 3030-G",
+    "name": null,
+    "hex": "#5B9E6D"
+  },
+  {
+    "code": "NCS S 3040-G",
+    "name": null,
+    "hex": "#2AA06E"
+  },
+  {
+    "code": "NCS S 3050-G",
+    "name": null,
+    "hex": "#00935E"
+  },
+  {
+    "code": "NCS S 3060-G",
+    "name": null,
+    "hex": "#007D44"
+  },
+  {
+    "code": "NCS S 3502-G",
+    "name": null,
+    "hex": "#919692"
+  },
+  {
+    "code": "NCS S 3560-G",
+    "name": null,
+    "hex": "#00723E"
+  },
+  {
+    "code": "NCS S 4020-G",
+    "name": null,
+    "hex": "#487D64"
+  },
+  {
+    "code": "NCS S 4030-G",
+    "name": null,
+    "hex": "#388257"
+  },
+  {
+    "code": "NCS S 4040-G",
+    "name": null,
+    "hex": "#007144"
+  },
+  {
+    "code": "NCS S 4050-G",
+    "name": null,
+    "hex": "#005D30"
+  },
+  {
+    "code": "NCS S 4502-G",
+    "name": null,
+    "hex": "#808481"
+  },
+  {
+    "code": "NCS S 4550-G",
+    "name": null,
+    "hex": "#00552E"
+  },
+  {
+    "code": "NCS S 5020-G",
+    "name": null,
+    "hex": "#436E53"
+  },
+  {
+    "code": "NCS S 5030-G",
+    "name": null,
+    "hex": "#00623E"
+  },
+  {
+    "code": "NCS S 5040-G",
+    "name": null,
+    "hex": "#005026"
+  },
+  {
+    "code": "NCS S 5502-G",
+    "name": null,
+    "hex": "#5C5F5C"
+  },
+  {
+    "code": "NCS S 5540-G",
+    "name": null,
+    "hex": "#003C1C"
+  },
+  {
+    "code": "NCS S 6020-G",
+    "name": null,
+    "hex": "#124933"
+  },
+  {
+    "code": "NCS S 6030-G",
+    "name": null,
+    "hex": "#003B16"
+  },
+  {
+    "code": "NCS S 6502-G",
+    "name": null,
+    "hex": "#464845"
+  },
+  {
+    "code": "NCS S 7020-G",
+    "name": null,
+    "hex": "#002C0F"
+  },
+  {
+    "code": "NCS S 7502-G",
+    "name": null,
+    "hex": "#2B2E2C"
+  },
+  {
+    "code": "NCS S 8502-G",
+    "name": null,
+    "hex": "#131411"
+  },
+  {
+    "code": "NCS S 0505-G10Y",
+    "name": null,
+    "hex": "#F6FDEF"
+  },
+  {
+    "code": "NCS S 0510-G10Y",
+    "name": null,
+    "hex": "#F1FBEA"
+  },
+  {
+    "code": "NCS S 0520-G10Y",
+    "name": null,
+    "hex": "#E7F9D7"
+  },
+  {
+    "code": "NCS S 0530-G10Y",
+    "name": null,
+    "hex": "#D5F4C3"
+  },
+  {
+    "code": "NCS S 0540-G10Y",
+    "name": null,
+    "hex": "#B6EDAC"
+  },
+  {
+    "code": "NCS S 0550-G10Y",
+    "name": null,
+    "hex": "#A9EAA0"
+  },
+  {
+    "code": "NCS S 0560-G10Y",
+    "name": null,
+    "hex": "#8ADE97"
+  },
+  {
+    "code": "NCS S 0565-G10Y",
+    "name": null,
+    "hex": "#78D588"
+  },
+  {
+    "code": "NCS S 1005-G10Y",
+    "name": null,
+    "hex": "#E6EFE0"
+  },
+  {
+    "code": "NCS S 1010-G10Y",
+    "name": null,
+    "hex": "#E5F9DD"
+  },
+  {
+    "code": "NCS S 1020-G10Y",
+    "name": null,
+    "hex": "#D2F5CB"
+  },
+  {
+    "code": "NCS S 1030-G10Y",
+    "name": null,
+    "hex": "#BDF0B6"
+  },
+  {
+    "code": "NCS S 1040-G10Y",
+    "name": null,
+    "hex": "#B7EDA9"
+  },
+  {
+    "code": "NCS S 1050-G10Y",
+    "name": null,
+    "hex": "#9CE492"
+  },
+  {
+    "code": "NCS S 1060-G10Y",
+    "name": null,
+    "hex": "#67CE7D"
+  },
+  {
+    "code": "NCS S 1070-G10Y",
+    "name": null,
+    "hex": "#41C06C"
+  },
+  {
+    "code": "NCS S 2005-G10Y",
+    "name": null,
+    "hex": "#B9C5B8"
+  },
+  {
+    "code": "NCS S 2010-G10Y",
+    "name": null,
+    "hex": "#B3CBB4"
+  },
+  {
+    "code": "NCS S 2020-G10Y",
+    "name": null,
+    "hex": "#9FCD9D"
+  },
+  {
+    "code": "NCS S 2030-G10Y",
+    "name": null,
+    "hex": "#88CF92"
+  },
+  {
+    "code": "NCS S 2040-G10Y",
+    "name": null,
+    "hex": "#73D384"
+  },
+  {
+    "code": "NCS S 2050-G10Y",
+    "name": null,
+    "hex": "#4DC471"
+  },
+  {
+    "code": "NCS S 2060-G10Y",
+    "name": null,
+    "hex": "#00B15D"
+  },
+  {
+    "code": "NCS S 2070-G10Y",
+    "name": null,
+    "hex": "#00984A"
+  },
+  {
+    "code": "NCS S 3010-G10Y",
+    "name": null,
+    "hex": "#92A78F"
+  },
+  {
+    "code": "NCS S 3020-G10Y",
+    "name": null,
+    "hex": "#79A580"
+  },
+  {
+    "code": "NCS S 3030-G10Y",
+    "name": null,
+    "hex": "#5F9E6C"
+  },
+  {
+    "code": "NCS S 3040-G10Y",
+    "name": null,
+    "hex": "#439F64"
+  },
+  {
+    "code": "NCS S 3050-G10Y",
+    "name": null,
+    "hex": "#0E9155"
+  },
+  {
+    "code": "NCS S 3060-G10Y",
+    "name": null,
+    "hex": "#008240"
+  },
+  {
+    "code": "NCS S 3065-G10Y",
+    "name": null,
+    "hex": "#007C3F"
+  },
+  {
+    "code": "NCS S 3560-G10Y",
+    "name": null,
+    "hex": "#006331"
+  },
+  {
+    "code": "NCS S 4010-G10Y",
+    "name": null,
+    "hex": "#71856F"
+  },
+  {
+    "code": "NCS S 4020-G10Y",
+    "name": null,
+    "hex": "#58805C"
+  },
+  {
+    "code": "NCS S 4030-G10Y",
+    "name": null,
+    "hex": "#40794D"
+  },
+  {
+    "code": "NCS S 4040-G10Y",
+    "name": null,
+    "hex": "#00743B"
+  },
+  {
+    "code": "NCS S 4050-G10Y",
+    "name": null,
+    "hex": "#006E35"
+  },
+  {
+    "code": "NCS S 4550-G10Y",
+    "name": null,
+    "hex": "#005529"
+  },
+  {
+    "code": "NCS S 5010-G10Y",
+    "name": null,
+    "hex": "#5E6F58"
+  },
+  {
+    "code": "NCS S 5020-G10Y",
+    "name": null,
+    "hex": "#3D6E48"
+  },
+  {
+    "code": "NCS S 5030-G10Y",
+    "name": null,
+    "hex": "#22663C"
+  },
+  {
+    "code": "NCS S 5040-G10Y",
+    "name": null,
+    "hex": "#00541E"
+  },
+  {
+    "code": "NCS S 5540-G10Y",
+    "name": null,
+    "hex": "#00441C"
+  },
+  {
+    "code": "NCS S 6010-G10Y",
+    "name": null,
+    "hex": "#4C5F4C"
+  },
+  {
+    "code": "NCS S 6020-G10Y",
+    "name": null,
+    "hex": "#2E4F32"
+  },
+  {
+    "code": "NCS S 6030-G10Y",
+    "name": null,
+    "hex": "#004414"
+  },
+  {
+    "code": "NCS S 6530-G10Y",
+    "name": null,
+    "hex": "#00300D"
+  },
+  {
+    "code": "NCS S 7010-G10Y",
+    "name": null,
+    "hex": "#39513A"
+  },
+  {
+    "code": "NCS S 7020-G10Y",
+    "name": null,
+    "hex": "#00341A"
+  },
+  {
+    "code": "NCS S 8010-G10Y",
+    "name": null,
+    "hex": "#13280F"
+  },
+  {
+    "code": "NCS S 0505-G20Y",
+    "name": null,
+    "hex": "#F8FCEE"
+  },
+  {
+    "code": "NCS S 0510-G20Y",
+    "name": null,
+    "hex": "#F4FCE5"
+  },
+  {
+    "code": "NCS S 0515-G20Y",
+    "name": null,
+    "hex": "#EBFADD"
+  },
+  {
+    "code": "NCS S 0520-G20Y",
+    "name": null,
+    "hex": "#E6F8CF"
+  },
+  {
+    "code": "NCS S 0530-G20Y",
+    "name": null,
+    "hex": "#D3F2B6"
+  },
+  {
+    "code": "NCS S 0540-G20Y",
+    "name": null,
+    "hex": "#BEED9E"
+  },
+  {
+    "code": "NCS S 0550-G20Y",
+    "name": null,
+    "hex": "#B0E891"
+  },
+  {
+    "code": "NCS S 0560-G20Y",
+    "name": null,
+    "hex": "#9FDE75"
+  },
+  {
+    "code": "NCS S 0570-G20Y",
+    "name": null,
+    "hex": "#7AD366"
+  },
+  {
+    "code": "NCS S 0575-G20Y",
+    "name": null,
+    "hex": "#34B733"
+  },
+  {
+    "code": "NCS S 0804-G20Y",
+    "name": null,
+    "hex": "#F4F8EB"
+  },
+  {
+    "code": "NCS S 0907-G20Y",
+    "name": null,
+    "hex": "#E7F1DE"
+  },
+  {
+    "code": "NCS S 1005-G20Y",
+    "name": null,
+    "hex": "#E8EFDF"
+  },
+  {
+    "code": "NCS S 1010-G20Y",
+    "name": null,
+    "hex": "#E3F0CD"
+  },
+  {
+    "code": "NCS S 1015-G20Y",
+    "name": null,
+    "hex": "#DEF6CA"
+  },
+  {
+    "code": "NCS S 1020-G20Y",
+    "name": null,
+    "hex": "#D2F3B9"
+  },
+  {
+    "code": "NCS S 1030-G20Y",
+    "name": null,
+    "hex": "#C8F0AE"
+  },
+  {
+    "code": "NCS S 1040-G20Y",
+    "name": null,
+    "hex": "#BBEC9B"
+  },
+  {
+    "code": "NCS S 1050-G20Y",
+    "name": null,
+    "hex": "#A0DD70"
+  },
+  {
+    "code": "NCS S 1060-G20Y",
+    "name": null,
+    "hex": "#7DCD4B"
+  },
+  {
+    "code": "NCS S 1070-G20Y",
+    "name": null,
+    "hex": "#4FBD2D"
+  },
+  {
+    "code": "NCS S 1075-G20Y",
+    "name": null,
+    "hex": "#00AD10"
+  },
+  {
+    "code": "NCS S 1510-G20Y",
+    "name": null,
+    "hex": "#C8DABA"
+  },
+  {
+    "code": "NCS S 1515-G20Y",
+    "name": null,
+    "hex": "#C4E3B6"
+  },
+  {
+    "code": "NCS S 2005-G20Y",
+    "name": null,
+    "hex": "#BAC2B5"
+  },
+  {
+    "code": "NCS S 2010-G20Y",
+    "name": null,
+    "hex": "#B1C6AA"
+  },
+  {
+    "code": "NCS S 2020-G20Y",
+    "name": null,
+    "hex": "#A6D29B"
+  },
+  {
+    "code": "NCS S 2030-G20Y",
+    "name": null,
+    "hex": "#90CF7C"
+  },
+  {
+    "code": "NCS S 2040-G20Y",
+    "name": null,
+    "hex": "#75C268"
+  },
+  {
+    "code": "NCS S 2050-G20Y",
+    "name": null,
+    "hex": "#58C053"
+  },
+  {
+    "code": "NCS S 2060-G20Y",
+    "name": null,
+    "hex": "#20AF3D"
+  },
+  {
+    "code": "NCS S 2070-G20Y",
+    "name": null,
+    "hex": "#00A51D"
+  },
+  {
+    "code": "NCS S 2075-G20Y",
+    "name": null,
+    "hex": "#00A134"
+  },
+  {
+    "code": "NCS S 2570-G20Y",
+    "name": null,
+    "hex": "#008C32"
+  },
+  {
+    "code": "NCS S 3005-G20Y",
+    "name": null,
+    "hex": "#99A191"
+  },
+  {
+    "code": "NCS S 3010-G20Y",
+    "name": null,
+    "hex": "#9BAA8F"
+  },
+  {
+    "code": "NCS S 3020-G20Y",
+    "name": null,
+    "hex": "#85A77D"
+  },
+  {
+    "code": "NCS S 3030-G20Y",
+    "name": null,
+    "hex": "#6B9761"
+  },
+  {
+    "code": "NCS S 3040-G20Y",
+    "name": null,
+    "hex": "#599651"
+  },
+  {
+    "code": "NCS S 3050-G20Y",
+    "name": null,
+    "hex": "#38934B"
+  },
+  {
+    "code": "NCS S 3060-G20Y",
+    "name": null,
+    "hex": "#008730"
+  },
+  {
+    "code": "NCS S 3560-G20Y",
+    "name": null,
+    "hex": "#007529"
+  },
+  {
+    "code": "NCS S 4005-G20Y",
+    "name": null,
+    "hex": "#7B8479"
+  },
+  {
+    "code": "NCS S 4040-G20Y",
+    "name": null,
+    "hex": "#2A7833"
+  },
+  {
+    "code": "NCS S 4050-G20Y",
+    "name": null,
+    "hex": "#006A20"
+  },
+  {
+    "code": "NCS S 4550-G20Y",
+    "name": null,
+    "hex": "#00591E"
+  },
+  {
+    "code": "NCS S 5005-G20Y",
+    "name": null,
+    "hex": "#68715F"
+  },
+  {
+    "code": "NCS S 5040-G20Y",
+    "name": null,
+    "hex": "#005916"
+  },
+  {
+    "code": "NCS S 5540-G20Y",
+    "name": null,
+    "hex": "#00480A"
+  },
+  {
+    "code": "NCS S 6005-G20Y",
+    "name": null,
+    "hex": "#535C4E"
+  },
+  {
+    "code": "NCS S 7005-G20Y",
+    "name": null,
+    "hex": "#3A4436"
+  },
+  {
+    "code": "NCS S 8005-G20Y",
+    "name": null,
+    "hex": "#222C20"
+  },
+  {
+    "code": "NCS S 8505-G20Y",
+    "name": null,
+    "hex": "#172016"
+  },
+  {
+    "code": "NCS S 0505-G30Y",
+    "name": null,
+    "hex": "#F9FCEA"
+  },
+  {
+    "code": "NCS S 0510-G30Y",
+    "name": null,
+    "hex": "#F6FBE1"
+  },
+  {
+    "code": "NCS S 0520-G30Y",
+    "name": null,
+    "hex": "#EDF9CF"
+  },
+  {
+    "code": "NCS S 0530-G30Y",
+    "name": null,
+    "hex": "#DDF4B7"
+  },
+  {
+    "code": "NCS S 0540-G30Y",
+    "name": null,
+    "hex": "#D0EF9F"
+  },
+  {
+    "code": "NCS S 0550-G30Y",
+    "name": null,
+    "hex": "#BDE785"
+  },
+  {
+    "code": "NCS S 0560-G30Y",
+    "name": null,
+    "hex": "#B0DE6A"
+  },
+  {
+    "code": "NCS S 0570-G30Y",
+    "name": null,
+    "hex": "#A1D54E"
+  },
+  {
+    "code": "NCS S 0580-G30Y",
+    "name": null,
+    "hex": "#7CC72A"
+  },
+  {
+    "code": "NCS S 1005-G30Y",
+    "name": null,
+    "hex": "#ECF0E4"
+  },
+  {
+    "code": "NCS S 1010-G30Y",
+    "name": null,
+    "hex": "#E6EFD0"
+  },
+  {
+    "code": "NCS S 1020-G30Y",
+    "name": null,
+    "hex": "#DBF4BA"
+  },
+  {
+    "code": "NCS S 1030-G30Y",
+    "name": null,
+    "hex": "#C9EE9F"
+  },
+  {
+    "code": "NCS S 1040-G30Y",
+    "name": null,
+    "hex": "#BDE785"
+  },
+  {
+    "code": "NCS S 1050-G30Y",
+    "name": null,
+    "hex": "#AFDE6A"
+  },
+  {
+    "code": "NCS S 1060-G30Y",
+    "name": null,
+    "hex": "#A1D54E"
+  },
+  {
+    "code": "NCS S 1070-G30Y",
+    "name": null,
+    "hex": "#7CC729"
+  },
+  {
+    "code": "NCS S 1080-G30Y",
+    "name": null,
+    "hex": "#4FB800"
+  },
+  {
+    "code": "NCS S 2005-G30Y",
+    "name": null,
+    "hex": "#B9C2B4"
+  },
+  {
+    "code": "NCS S 2010-G30Y",
+    "name": null,
+    "hex": "#BCC8AD"
+  },
+  {
+    "code": "NCS S 2020-G30Y",
+    "name": null,
+    "hex": "#A7C18E"
+  },
+  {
+    "code": "NCS S 2030-G30Y",
+    "name": null,
+    "hex": "#9ABC73"
+  },
+  {
+    "code": "NCS S 2040-G30Y",
+    "name": null,
+    "hex": "#88BD65"
+  },
+  {
+    "code": "NCS S 2050-G30Y",
+    "name": null,
+    "hex": "#6DB32D"
+  },
+  {
+    "code": "NCS S 2060-G30Y",
+    "name": null,
+    "hex": "#50B100"
+  },
+  {
+    "code": "NCS S 2070-G30Y",
+    "name": null,
+    "hex": "#3EA400"
+  },
+  {
+    "code": "NCS S 2075-G30Y",
+    "name": null,
+    "hex": "#009F11"
+  },
+  {
+    "code": "NCS S 2570-G30Y",
+    "name": null,
+    "hex": "#308C00"
+  },
+  {
+    "code": "NCS S 3010-G30Y",
+    "name": null,
+    "hex": "#A3AD91"
+  },
+  {
+    "code": "NCS S 3020-G30Y",
+    "name": null,
+    "hex": "#8EA47A"
+  },
+  {
+    "code": "NCS S 3030-G30Y",
+    "name": null,
+    "hex": "#78985C"
+  },
+  {
+    "code": "NCS S 3040-G30Y",
+    "name": null,
+    "hex": "#6A913F"
+  },
+  {
+    "code": "NCS S 3050-G30Y",
+    "name": null,
+    "hex": "#4A8617"
+  },
+  {
+    "code": "NCS S 3060-G30Y",
+    "name": null,
+    "hex": "#2C8500"
+  },
+  {
+    "code": "NCS S 3560-G30Y",
+    "name": null,
+    "hex": "#016C00"
+  },
+  {
+    "code": "NCS S 4010-G30Y",
+    "name": null,
+    "hex": "#768265"
+  },
+  {
+    "code": "NCS S 4020-G30Y",
+    "name": null,
+    "hex": "#70845A"
+  },
+  {
+    "code": "NCS S 4030-G30Y",
+    "name": null,
+    "hex": "#55793F"
+  },
+  {
+    "code": "NCS S 4040-G30Y",
+    "name": null,
+    "hex": "#2A7916"
+  },
+  {
+    "code": "NCS S 4050-G30Y",
+    "name": null,
+    "hex": "#026C00"
+  },
+  {
+    "code": "NCS S 4550-G30Y",
+    "name": null,
+    "hex": "#075D00"
+  },
+  {
+    "code": "NCS S 5010-G30Y",
+    "name": null,
+    "hex": "#5E6C4F"
+  },
+  {
+    "code": "NCS S 5020-G30Y",
+    "name": null,
+    "hex": "#4F6C43"
+  },
+  {
+    "code": "NCS S 5030-G30Y",
+    "name": null,
+    "hex": "#416224"
+  },
+  {
+    "code": "NCS S 5040-G30Y",
+    "name": null,
+    "hex": "#295E02"
+  },
+  {
+    "code": "NCS S 5540-G30Y",
+    "name": null,
+    "hex": "#184800"
+  },
+  {
+    "code": "NCS S 6010-G30Y",
+    "name": null,
+    "hex": "#56624C"
+  },
+  {
+    "code": "NCS S 6020-G30Y",
+    "name": null,
+    "hex": "#3C5528"
+  },
+  {
+    "code": "NCS S 6030-G30Y",
+    "name": null,
+    "hex": "#2B4912"
+  },
+  {
+    "code": "NCS S 7010-G30Y",
+    "name": null,
+    "hex": "#45553E"
+  },
+  {
+    "code": "NCS S 7020-G30Y",
+    "name": null,
+    "hex": "#1D3909"
+  },
+  {
+    "code": "NCS S 8010-G30Y",
+    "name": null,
+    "hex": "#1A290C"
+  },
+  {
+    "code": "NCS S 0505-G40Y",
+    "name": null,
+    "hex": "#FAFCE7"
+  },
+  {
+    "code": "NCS S 0507-G40Y",
+    "name": null,
+    "hex": "#F9FCE5"
+  },
+  {
+    "code": "NCS S 0510-G40Y",
+    "name": null,
+    "hex": "#F6FBE1"
+  },
+  {
+    "code": "NCS S 0515-G40Y",
+    "name": null,
+    "hex": "#F0FAD5"
+  },
+  {
+    "code": "NCS S 0520-G40Y",
+    "name": null,
+    "hex": "#F1F8CB"
+  },
+  {
+    "code": "NCS S 0530-G40Y",
+    "name": null,
+    "hex": "#E7F5B6"
+  },
+  {
+    "code": "NCS S 0540-G40Y",
+    "name": null,
+    "hex": "#E0F2A1"
+  },
+  {
+    "code": "NCS S 0550-G40Y",
+    "name": null,
+    "hex": "#D6EC87"
+  },
+  {
+    "code": "NCS S 0560-G40Y",
+    "name": null,
+    "hex": "#CDE66F"
+  },
+  {
+    "code": "NCS S 0570-G40Y",
+    "name": null,
+    "hex": "#BEDD50"
+  },
+  {
+    "code": "NCS S 0575-G40Y",
+    "name": null,
+    "hex": "#A0D02D"
+  },
+  {
+    "code": "NCS S 0603-G40Y",
+    "name": null,
+    "hex": "#F6F8EE"
+  },
+  {
+    "code": "NCS S 1005-G40Y",
+    "name": null,
+    "hex": "#EDEFDB"
+  },
+  {
+    "code": "NCS S 1010-G40Y",
+    "name": null,
+    "hex": "#E7ECCA"
+  },
+  {
+    "code": "NCS S 1015-G40Y",
+    "name": null,
+    "hex": "#EAF6C1"
+  },
+  {
+    "code": "NCS S 1020-G40Y",
+    "name": null,
+    "hex": "#E2F3AC"
+  },
+  {
+    "code": "NCS S 1030-G40Y",
+    "name": null,
+    "hex": "#DAEE93"
+  },
+  {
+    "code": "NCS S 1040-G40Y",
+    "name": null,
+    "hex": "#CBE77A"
+  },
+  {
+    "code": "NCS S 1050-G40Y",
+    "name": null,
+    "hex": "#C0E268"
+  },
+  {
+    "code": "NCS S 1060-G40Y",
+    "name": null,
+    "hex": "#AAD32F"
+  },
+  {
+    "code": "NCS S 1070-G40Y",
+    "name": null,
+    "hex": "#9FCE12"
+  },
+  {
+    "code": "NCS S 1075-G40Y",
+    "name": null,
+    "hex": "#8EC800"
+  },
+  {
+    "code": "NCS S 1510-G40Y",
+    "name": null,
+    "hex": "#D6DFC0"
+  },
+  {
+    "code": "NCS S 1515-G40Y",
+    "name": null,
+    "hex": "#CFDBA9"
+  },
+  {
+    "code": "NCS S 2005-G40Y",
+    "name": null,
+    "hex": "#BEC3B5"
+  },
+  {
+    "code": "NCS S 2010-G40Y",
+    "name": null,
+    "hex": "#BFC9AD"
+  },
+  {
+    "code": "NCS S 2020-G40Y",
+    "name": null,
+    "hex": "#B4C28B"
+  },
+  {
+    "code": "NCS S 2030-G40Y",
+    "name": null,
+    "hex": "#A4BE6F"
+  },
+  {
+    "code": "NCS S 2040-G40Y",
+    "name": null,
+    "hex": "#99B75E"
+  },
+  {
+    "code": "NCS S 2050-G40Y",
+    "name": null,
+    "hex": "#8DB048"
+  },
+  {
+    "code": "NCS S 2060-G40Y",
+    "name": null,
+    "hex": "#73B400"
+  },
+  {
+    "code": "NCS S 2070-G40Y",
+    "name": null,
+    "hex": "#68AD00"
+  },
+  {
+    "code": "NCS S 3010-G40Y",
+    "name": null,
+    "hex": "#9EA88C"
+  },
+  {
+    "code": "NCS S 3020-G40Y",
+    "name": null,
+    "hex": "#8EA372"
+  },
+  {
+    "code": "NCS S 3030-G40Y",
+    "name": null,
+    "hex": "#869D5D"
+  },
+  {
+    "code": "NCS S 3040-G40Y",
+    "name": null,
+    "hex": "#7B9444"
+  },
+  {
+    "code": "NCS S 3050-G40Y",
+    "name": null,
+    "hex": "#628611"
+  },
+  {
+    "code": "NCS S 3060-G40Y",
+    "name": null,
+    "hex": "#508600"
+  },
+  {
+    "code": "NCS S 3065-G40Y",
+    "name": null,
+    "hex": "#467F00"
+  },
+  {
+    "code": "NCS S 3560-G40Y",
+    "name": null,
+    "hex": "#2F7100"
+  },
+  {
+    "code": "NCS S 4040-G40Y",
+    "name": null,
+    "hex": "#4B7005"
+  },
+  {
+    "code": "NCS S 4050-G40Y",
+    "name": null,
+    "hex": "#376B00"
+  },
+  {
+    "code": "NCS S 4550-G40Y",
+    "name": null,
+    "hex": "#336600"
+  },
+  {
+    "code": "NCS S 5040-G40Y",
+    "name": null,
+    "hex": "#395C00"
+  },
+  {
+    "code": "NCS S 5540-G40Y",
+    "name": null,
+    "hex": "#244E00"
+  },
+  {
+    "code": "NCS S 0502-G50Y",
+    "name": null,
+    "hex": "#FCFDF7"
+  },
+  {
+    "code": "NCS S 0505-G50Y",
+    "name": null,
+    "hex": "#FCFCE7"
+  },
+  {
+    "code": "NCS S 0510-G50Y",
+    "name": null,
+    "hex": "#FBFBE3"
+  },
+  {
+    "code": "NCS S 0520-G50Y",
+    "name": null,
+    "hex": "#F6F9CB"
+  },
+  {
+    "code": "NCS S 0530-G50Y",
+    "name": null,
+    "hex": "#EFF5B7"
+  },
+  {
+    "code": "NCS S 0540-G50Y",
+    "name": null,
+    "hex": "#EAF39D"
+  },
+  {
+    "code": "NCS S 0550-G50Y",
+    "name": null,
+    "hex": "#E2EF84"
+  },
+  {
+    "code": "NCS S 0560-G50Y",
+    "name": null,
+    "hex": "#D7E86A"
+  },
+  {
+    "code": "NCS S 0565-G50Y",
+    "name": null,
+    "hex": "#CBE04C"
+  },
+  {
+    "code": "NCS S 1002-G50Y",
+    "name": null,
+    "hex": "#F0F2EB"
+  },
+  {
+    "code": "NCS S 1005-G50Y",
+    "name": null,
+    "hex": "#EDEFD8"
+  },
+  {
+    "code": "NCS S 1010-G50Y",
+    "name": null,
+    "hex": "#EBEDCA"
+  },
+  {
+    "code": "NCS S 1020-G50Y",
+    "name": null,
+    "hex": "#F0F6B3"
+  },
+  {
+    "code": "NCS S 1030-G50Y",
+    "name": null,
+    "hex": "#E1EE88"
+  },
+  {
+    "code": "NCS S 1040-G50Y",
+    "name": null,
+    "hex": "#DCEA6E"
+  },
+  {
+    "code": "NCS S 1050-G50Y",
+    "name": null,
+    "hex": "#D2E351"
+  },
+  {
+    "code": "NCS S 1060-G50Y",
+    "name": null,
+    "hex": "#C5DA31"
+  },
+  {
+    "code": "NCS S 1070-G50Y",
+    "name": null,
+    "hex": "#ADCF00"
+  },
+  {
+    "code": "NCS S 1075-G50Y",
+    "name": null,
+    "hex": "#9AC800"
+  },
+  {
+    "code": "NCS S 1502-G50Y",
+    "name": null,
+    "hex": "#DADCD0"
+  },
+  {
+    "code": "NCS S 2002-G50Y",
+    "name": null,
+    "hex": "#C4C7BD"
+  },
+  {
+    "code": "NCS S 2005-G50Y",
+    "name": null,
+    "hex": "#C1C4B2"
+  },
+  {
+    "code": "NCS S 2010-G50Y",
+    "name": null,
+    "hex": "#C3C9AC"
+  },
+  {
+    "code": "NCS S 2020-G50Y",
+    "name": null,
+    "hex": "#B1BF8A"
+  },
+  {
+    "code": "NCS S 2030-G50Y",
+    "name": null,
+    "hex": "#AEBD71"
+  },
+  {
+    "code": "NCS S 2040-G50Y",
+    "name": null,
+    "hex": "#A6B65B"
+  },
+  {
+    "code": "NCS S 2050-G50Y",
+    "name": null,
+    "hex": "#91B02A"
+  },
+  {
+    "code": "NCS S 2060-G50Y",
+    "name": null,
+    "hex": "#8CB311"
+  },
+  {
+    "code": "NCS S 2070-G50Y",
+    "name": null,
+    "hex": "#79B100"
+  },
+  {
+    "code": "NCS S 3005-G50Y",
+    "name": null,
+    "hex": "#A0A492"
+  },
+  {
+    "code": "NCS S 3010-G50Y",
+    "name": null,
+    "hex": "#9CA17E"
+  },
+  {
+    "code": "NCS S 3020-G50Y",
+    "name": null,
+    "hex": "#9AA574"
+  },
+  {
+    "code": "NCS S 3030-G50Y",
+    "name": null,
+    "hex": "#8B984A"
+  },
+  {
+    "code": "NCS S 3040-G50Y",
+    "name": null,
+    "hex": "#86983A"
+  },
+  {
+    "code": "NCS S 3050-G50Y",
+    "name": null,
+    "hex": "#778C13"
+  },
+  {
+    "code": "NCS S 3060-G50Y",
+    "name": null,
+    "hex": "#698C00"
+  },
+  {
+    "code": "NCS S 3065-G50Y",
+    "name": null,
+    "hex": "#5F8A00"
+  },
+  {
+    "code": "NCS S 3560-G50Y",
+    "name": null,
+    "hex": "#517400"
+  },
+  {
+    "code": "NCS S 4005-G50Y",
+    "name": null,
+    "hex": "#85887A"
+  },
+  {
+    "code": "NCS S 4010-G50Y",
+    "name": null,
+    "hex": "#81876C"
+  },
+  {
+    "code": "NCS S 4020-G50Y",
+    "name": null,
+    "hex": "#7C865B"
+  },
+  {
+    "code": "NCS S 4030-G50Y",
+    "name": null,
+    "hex": "#6C7E3B"
+  },
+  {
+    "code": "NCS S 4040-G50Y",
+    "name": null,
+    "hex": "#607725"
+  },
+  {
+    "code": "NCS S 4050-G50Y",
+    "name": null,
+    "hex": "#486D00"
+  },
+  {
+    "code": "NCS S 4550-G50Y",
+    "name": null,
+    "hex": "#486A00"
+  },
+  {
+    "code": "NCS S 5005-G50Y",
+    "name": null,
+    "hex": "#757766"
+  },
+  {
+    "code": "NCS S 5010-G50Y",
+    "name": null,
+    "hex": "#70745C"
+  },
+  {
+    "code": "NCS S 5020-G50Y",
+    "name": null,
+    "hex": "#666D3E"
+  },
+  {
+    "code": "NCS S 5030-G50Y",
+    "name": null,
+    "hex": "#5C6931"
+  },
+  {
+    "code": "NCS S 5040-G50Y",
+    "name": null,
+    "hex": "#446100"
+  },
+  {
+    "code": "NCS S 5540-G50Y",
+    "name": null,
+    "hex": "#3A5000"
+  },
+  {
+    "code": "NCS S 6005-G50Y",
+    "name": null,
+    "hex": "#5B5E51"
+  },
+  {
+    "code": "NCS S 6010-G50Y",
+    "name": null,
+    "hex": "#5A5D48"
+  },
+  {
+    "code": "NCS S 6020-G50Y",
+    "name": null,
+    "hex": "#52592B"
+  },
+  {
+    "code": "NCS S 6030-G50Y",
+    "name": null,
+    "hex": "#3D4D11"
+  },
+  {
+    "code": "NCS S 6530-G50Y",
+    "name": null,
+    "hex": "#213800"
+  },
+  {
+    "code": "NCS S 7005-G50Y",
+    "name": null,
+    "hex": "#3F4232"
+  },
+  {
+    "code": "NCS S 7010-G50Y",
+    "name": null,
+    "hex": "#51573C"
+  },
+  {
+    "code": "NCS S 7020-G50Y",
+    "name": null,
+    "hex": "#303B16"
+  },
+  {
+    "code": "NCS S 8005-G50Y",
+    "name": null,
+    "hex": "#2A2D1B"
+  },
+  {
+    "code": "NCS S 8010-G50Y",
+    "name": null,
+    "hex": "#252C0E"
+  },
+  {
+    "code": "NCS S 0505-G60Y",
+    "name": null,
+    "hex": "#FDFBE6"
+  },
+  {
+    "code": "NCS S 0510-G60Y",
+    "name": null,
+    "hex": "#FCFBE1"
+  },
+  {
+    "code": "NCS S 0515-G60Y",
+    "name": null,
+    "hex": "#FAF9D8"
+  },
+  {
+    "code": "NCS S 0520-G60Y",
+    "name": null,
+    "hex": "#F8F8CB"
+  },
+  {
+    "code": "NCS S 0530-G60Y",
+    "name": null,
+    "hex": "#F0F4AC"
+  },
+  {
+    "code": "NCS S 0540-G60Y",
+    "name": null,
+    "hex": "#EBF187"
+  },
+  {
+    "code": "NCS S 0550-G60Y",
+    "name": null,
+    "hex": "#E8EA6A"
+  },
+  {
+    "code": "NCS S 0560-G60Y",
+    "name": null,
+    "hex": "#DFE550"
+  },
+  {
+    "code": "NCS S 0570-G60Y",
+    "name": null,
+    "hex": "#D3DD2F"
+  },
+  {
+    "code": "NCS S 0575-G60Y",
+    "name": null,
+    "hex": "#C6D600"
+  },
+  {
+    "code": "NCS S 0804-G60Y",
+    "name": null,
+    "hex": "#F8F8EB"
+  },
+  {
+    "code": "NCS S 0907-G60Y",
+    "name": null,
+    "hex": "#F2F4DE"
+  },
+  {
+    "code": "NCS S 1005-G60Y",
+    "name": null,
+    "hex": "#EFF0DD"
+  },
+  {
+    "code": "NCS S 1010-G60Y",
+    "name": null,
+    "hex": "#F2F3C1"
+  },
+  {
+    "code": "NCS S 1015-G60Y",
+    "name": null,
+    "hex": "#EEEEB1"
+  },
+  {
+    "code": "NCS S 1020-G60Y",
+    "name": null,
+    "hex": "#F0F2AD"
+  },
+  {
+    "code": "NCS S 1030-G60Y",
+    "name": null,
+    "hex": "#EBF28D"
+  },
+  {
+    "code": "NCS S 1040-G60Y",
+    "name": null,
+    "hex": "#E1EB6D"
+  },
+  {
+    "code": "NCS S 1050-G60Y",
+    "name": null,
+    "hex": "#DFE656"
+  },
+  {
+    "code": "NCS S 1060-G60Y",
+    "name": null,
+    "hex": "#D2DD30"
+  },
+  {
+    "code": "NCS S 1070-G60Y",
+    "name": null,
+    "hex": "#C8D700"
+  },
+  {
+    "code": "NCS S 1075-G60Y",
+    "name": null,
+    "hex": "#C2D500"
+  },
+  {
+    "code": "NCS S 1510-G60Y",
+    "name": null,
+    "hex": "#DCE0B8"
+  },
+  {
+    "code": "NCS S 1515-G60Y",
+    "name": null,
+    "hex": "#D5DDA6"
+  },
+  {
+    "code": "NCS S 2005-G60Y",
+    "name": null,
+    "hex": "#C0C3AD"
+  },
+  {
+    "code": "NCS S 2010-G60Y",
+    "name": null,
+    "hex": "#BDC29F"
+  },
+  {
+    "code": "NCS S 2020-G60Y",
+    "name": null,
+    "hex": "#B9C38B"
+  },
+  {
+    "code": "NCS S 2030-G60Y",
+    "name": null,
+    "hex": "#B7BF6F"
+  },
+  {
+    "code": "NCS S 2040-G60Y",
+    "name": null,
+    "hex": "#A8B656"
+  },
+  {
+    "code": "NCS S 2050-G60Y",
+    "name": null,
+    "hex": "#A8B344"
+  },
+  {
+    "code": "NCS S 2060-G60Y",
+    "name": null,
+    "hex": "#A1B126"
+  },
+  {
+    "code": "NCS S 2070-G60Y",
+    "name": null,
+    "hex": "#9CB500"
+  },
+  {
+    "code": "NCS S 3010-G60Y",
+    "name": null,
+    "hex": "#9FA583"
+  },
+  {
+    "code": "NCS S 3020-G60Y",
+    "name": null,
+    "hex": "#9AA26D"
+  },
+  {
+    "code": "NCS S 3030-G60Y",
+    "name": null,
+    "hex": "#909A4B"
+  },
+  {
+    "code": "NCS S 3040-G60Y",
+    "name": null,
+    "hex": "#8C9837"
+  },
+  {
+    "code": "NCS S 3050-G60Y",
+    "name": null,
+    "hex": "#829013"
+  },
+  {
+    "code": "NCS S 3060-G60Y",
+    "name": null,
+    "hex": "#798C00"
+  },
+  {
+    "code": "NCS S 3065-G60Y",
+    "name": null,
+    "hex": "#798A00"
+  },
+  {
+    "code": "NCS S 3560-G60Y",
+    "name": null,
+    "hex": "#647B00"
+  },
+  {
+    "code": "NCS S 4040-G60Y",
+    "name": null,
+    "hex": "#707A32"
+  },
+  {
+    "code": "NCS S 4050-G60Y",
+    "name": null,
+    "hex": "#6B7206"
+  },
+  {
+    "code": "NCS S 4550-G60Y",
+    "name": null,
+    "hex": "#657200"
+  },
+  {
+    "code": "NCS S 5040-G60Y",
+    "name": null,
+    "hex": "#565D00"
+  },
+  {
+    "code": "NCS S 5540-G60Y",
+    "name": null,
+    "hex": "#494E00"
+  },
+  {
+    "code": "NCS S 0505-G70Y",
+    "name": null,
+    "hex": "#FDFBE3"
+  },
+  {
+    "code": "NCS S 0510-G70Y",
+    "name": null,
+    "hex": "#FEFBDE"
+  },
+  {
+    "code": "NCS S 0520-G70Y",
+    "name": null,
+    "hex": "#FBF9CB"
+  },
+  {
+    "code": "NCS S 0530-G70Y",
+    "name": null,
+    "hex": "#F7F39E"
+  },
+  {
+    "code": "NCS S 0540-G70Y",
+    "name": null,
+    "hex": "#F4EF87"
+  },
+  {
+    "code": "NCS S 0550-G70Y",
+    "name": null,
+    "hex": "#EFEB69"
+  },
+  {
+    "code": "NCS S 0560-G70Y",
+    "name": null,
+    "hex": "#E7E44D"
+  },
+  {
+    "code": "NCS S 0570-G70Y",
+    "name": null,
+    "hex": "#E0E029"
+  },
+  {
+    "code": "NCS S 0575-G70Y",
+    "name": null,
+    "hex": "#D9DA00"
+  },
+  {
+    "code": "NCS S 1005-G70Y",
+    "name": null,
+    "hex": "#F5F4E3"
+  },
+  {
+    "code": "NCS S 1010-G70Y",
+    "name": null,
+    "hex": "#F4F3C5"
+  },
+  {
+    "code": "NCS S 1020-G70Y",
+    "name": null,
+    "hex": "#F1F0A7"
+  },
+  {
+    "code": "NCS S 1030-G70Y",
+    "name": null,
+    "hex": "#E9EB85"
+  },
+  {
+    "code": "NCS S 1040-G70Y",
+    "name": null,
+    "hex": "#E3E669"
+  },
+  {
+    "code": "NCS S 1050-G70Y",
+    "name": null,
+    "hex": "#E5E44D"
+  },
+  {
+    "code": "NCS S 1060-G70Y",
+    "name": null,
+    "hex": "#CFD42D"
+  },
+  {
+    "code": "NCS S 1070-G70Y",
+    "name": null,
+    "hex": "#CDD30F"
+  },
+  {
+    "code": "NCS S 1075-G70Y",
+    "name": null,
+    "hex": "#CDD400"
+  },
+  {
+    "code": "NCS S 2005-G70Y",
+    "name": null,
+    "hex": "#C4C6B5"
+  },
+  {
+    "code": "NCS S 2010-G70Y",
+    "name": null,
+    "hex": "#BFC19E"
+  },
+  {
+    "code": "NCS S 2020-G70Y",
+    "name": null,
+    "hex": "#C0C188"
+  },
+  {
+    "code": "NCS S 2030-G70Y",
+    "name": null,
+    "hex": "#BBBE6D"
+  },
+  {
+    "code": "NCS S 2040-G70Y",
+    "name": null,
+    "hex": "#B8B94E"
+  },
+  {
+    "code": "NCS S 2050-G70Y",
+    "name": null,
+    "hex": "#A8AF34"
+  },
+  {
+    "code": "NCS S 2060-G70Y",
+    "name": null,
+    "hex": "#AEB400"
+  },
+  {
+    "code": "NCS S 2070-G70Y",
+    "name": null,
+    "hex": "#A6AA00"
+  },
+  {
+    "code": "NCS S 3010-G70Y",
+    "name": null,
+    "hex": "#A5A685"
+  },
+  {
+    "code": "NCS S 3020-G70Y",
+    "name": null,
+    "hex": "#A4A672"
+  },
+  {
+    "code": "NCS S 3030-G70Y",
+    "name": null,
+    "hex": "#9A9C48"
+  },
+  {
+    "code": "NCS S 3040-G70Y",
+    "name": null,
+    "hex": "#8E9336"
+  },
+  {
+    "code": "NCS S 3050-G70Y",
+    "name": null,
+    "hex": "#828700"
+  },
+  {
+    "code": "NCS S 3060-G70Y",
+    "name": null,
+    "hex": "#838B00"
+  },
+  {
+    "code": "NCS S 3560-G70Y",
+    "name": null,
+    "hex": "#6F7E00"
+  },
+  {
+    "code": "NCS S 4010-G70Y",
+    "name": null,
+    "hex": "#888A6A"
+  },
+  {
+    "code": "NCS S 4020-G70Y",
+    "name": null,
+    "hex": "#808252"
+  },
+  {
+    "code": "NCS S 4030-G70Y",
+    "name": null,
+    "hex": "#83843E"
+  },
+  {
+    "code": "NCS S 4040-G70Y",
+    "name": null,
+    "hex": "#6F7525"
+  },
+  {
+    "code": "NCS S 4050-G70Y",
+    "name": null,
+    "hex": "#707107"
+  },
+  {
+    "code": "NCS S 4550-G70Y",
+    "name": null,
+    "hex": "#686900"
+  },
+  {
+    "code": "NCS S 5010-G70Y",
+    "name": null,
+    "hex": "#707153"
+  },
+  {
+    "code": "NCS S 5020-G70Y",
+    "name": null,
+    "hex": "#71723E"
+  },
+  {
+    "code": "NCS S 5030-G70Y",
+    "name": null,
+    "hex": "#6D6D2E"
+  },
+  {
+    "code": "NCS S 5040-G70Y",
+    "name": null,
+    "hex": "#5F5F00"
+  },
+  {
+    "code": "NCS S 5540-G70Y",
+    "name": null,
+    "hex": "#3D4100"
+  },
+  {
+    "code": "NCS S 6010-G70Y",
+    "name": null,
+    "hex": "#626348"
+  },
+  {
+    "code": "NCS S 6020-G70Y",
+    "name": null,
+    "hex": "#5D5D38"
+  },
+  {
+    "code": "NCS S 6030-G70Y",
+    "name": null,
+    "hex": "#535421"
+  },
+  {
+    "code": "NCS S 7010-G70Y",
+    "name": null,
+    "hex": "#474833"
+  },
+  {
+    "code": "NCS S 7020-G70Y",
+    "name": null,
+    "hex": "#2A2C00"
+  },
+  {
+    "code": "NCS S 8010-G70Y",
+    "name": null,
+    "hex": "#2D2E1C"
+  },
+  {
+    "code": "NCS S 0505-G80Y",
+    "name": null,
+    "hex": "#FEFCE7"
+  },
+  {
+    "code": "NCS S 0507-G80Y",
+    "name": null,
+    "hex": "#FEFAE1"
+  },
+  {
+    "code": "NCS S 0510-G80Y",
+    "name": null,
+    "hex": "#FEFADB"
+  },
+  {
+    "code": "NCS S 0515-G80Y",
+    "name": null,
+    "hex": "#FDFAD7"
+  },
+  {
+    "code": "NCS S 0520-G80Y",
+    "name": null,
+    "hex": "#FCF8CA"
+  },
+  {
+    "code": "NCS S 0530-G80Y",
+    "name": null,
+    "hex": "#FBF4A9"
+  },
+  {
+    "code": "NCS S 0540-G80Y",
+    "name": null,
+    "hex": "#F8EF85"
+  },
+  {
+    "code": "NCS S 0550-G80Y",
+    "name": null,
+    "hex": "#F8EB6A"
+  },
+  {
+    "code": "NCS S 0560-G80Y",
+    "name": null,
+    "hex": "#F5E64E"
+  },
+  {
+    "code": "NCS S 0570-G80Y",
+    "name": null,
+    "hex": "#F3E228"
+  },
+  {
+    "code": "NCS S 0603-G80Y",
+    "name": null,
+    "hex": "#FBF9EE"
+  },
+  {
+    "code": "NCS S 1005-G80Y",
+    "name": null,
+    "hex": "#F5F1D8"
+  },
+  {
+    "code": "NCS S 1010-G80Y",
+    "name": null,
+    "hex": "#F3ECB6"
+  },
+  {
+    "code": "NCS S 1015-G80Y",
+    "name": null,
+    "hex": "#F2EEB0"
+  },
+  {
+    "code": "NCS S 1020-G80Y",
+    "name": null,
+    "hex": "#EEE9A0"
+  },
+  {
+    "code": "NCS S 1030-G80Y",
+    "name": null,
+    "hex": "#EBE27C"
+  },
+  {
+    "code": "NCS S 1040-G80Y",
+    "name": null,
+    "hex": "#EAE265"
+  },
+  {
+    "code": "NCS S 1050-G80Y",
+    "name": null,
+    "hex": "#E3DC4A"
+  },
+  {
+    "code": "NCS S 1060-G80Y",
+    "name": null,
+    "hex": "#E0D926"
+  },
+  {
+    "code": "NCS S 1070-G80Y",
+    "name": null,
+    "hex": "#DDD702"
+  },
+  {
+    "code": "NCS S 1075-G80Y",
+    "name": null,
+    "hex": "#D7D600"
+  },
+  {
+    "code": "NCS S 1505-G80Y",
+    "name": null,
+    "hex": "#DFDDC7"
+  },
+  {
+    "code": "NCS S 1510-G80Y",
+    "name": null,
+    "hex": "#E1DFAD"
+  },
+  {
+    "code": "NCS S 1515-G80Y",
+    "name": null,
+    "hex": "#D9D79E"
+  },
+  {
+    "code": "NCS S 2005-G80Y",
+    "name": null,
+    "hex": "#C7C6AE"
+  },
+  {
+    "code": "NCS S 2010-G80Y",
+    "name": null,
+    "hex": "#C3C196"
+  },
+  {
+    "code": "NCS S 2020-G80Y",
+    "name": null,
+    "hex": "#C1BE7B"
+  },
+  {
+    "code": "NCS S 2030-G80Y",
+    "name": null,
+    "hex": "#BFB75F"
+  },
+  {
+    "code": "NCS S 2040-G80Y",
+    "name": null,
+    "hex": "#BBB44E"
+  },
+  {
+    "code": "NCS S 2050-G80Y",
+    "name": null,
+    "hex": "#AEA934"
+  },
+  {
+    "code": "NCS S 2060-G80Y",
+    "name": null,
+    "hex": "#ACA500"
+  },
+  {
+    "code": "NCS S 2070-G80Y",
+    "name": null,
+    "hex": "#AEA700"
+  },
+  {
+    "code": "NCS S 3005-G80Y",
+    "name": null,
+    "hex": "#A8A68C"
+  },
+  {
+    "code": "NCS S 3010-G80Y",
+    "name": null,
+    "hex": "#A2A17E"
+  },
+  {
+    "code": "NCS S 3020-G80Y",
+    "name": null,
+    "hex": "#A39F67"
+  },
+  {
+    "code": "NCS S 3030-G80Y",
+    "name": null,
+    "hex": "#9E984F"
+  },
+  {
+    "code": "NCS S 3040-G80Y",
+    "name": null,
+    "hex": "#A39B3D"
+  },
+  {
+    "code": "NCS S 3050-G80Y",
+    "name": null,
+    "hex": "#8C851B"
+  },
+  {
+    "code": "NCS S 3060-G80Y",
+    "name": null,
+    "hex": "#848000"
+  },
+  {
+    "code": "NCS S 4005-G80Y",
+    "name": null,
+    "hex": "#8B8A75"
+  },
+  {
+    "code": "NCS S 4040-G80Y",
+    "name": null,
+    "hex": "#7C7500"
+  },
+  {
+    "code": "NCS S 4050-G80Y",
+    "name": null,
+    "hex": "#746D00"
+  },
+  {
+    "code": "NCS S 5005-G80Y",
+    "name": null,
+    "hex": "#797866"
+  },
+  {
+    "code": "NCS S 5040-G80Y",
+    "name": null,
+    "hex": "#595500"
+  },
+  {
+    "code": "NCS S 6005-G80Y",
+    "name": null,
+    "hex": "#5C5B4C"
+  },
+  {
+    "code": "NCS S 7005-G80Y",
+    "name": null,
+    "hex": "#444437"
+  },
+  {
+    "code": "NCS S 8005-G80Y",
+    "name": null,
+    "hex": "#27271E"
+  },
+  {
+    "code": "NCS S 8505-G80Y",
+    "name": null,
+    "hex": "#1F1F18"
+  },
+  {
+    "code": "NCS S 0505-G90Y",
+    "name": null,
+    "hex": "#FFFCEA"
+  },
+  {
+    "code": "NCS S 0510-G90Y",
+    "name": null,
+    "hex": "#FFFAE1"
+  },
+  {
+    "code": "NCS S 0515-G90Y",
+    "name": null,
+    "hex": "#FFF9D6"
+  },
+  {
+    "code": "NCS S 0520-G90Y",
+    "name": null,
+    "hex": "#FFF6BE"
+  },
+  {
+    "code": "NCS S 0530-G90Y",
+    "name": null,
+    "hex": "#FFF2A9"
+  },
+  {
+    "code": "NCS S 0540-G90Y",
+    "name": null,
+    "hex": "#FEED89"
+  },
+  {
+    "code": "NCS S 0550-G90Y",
+    "name": null,
+    "hex": "#FDE86A"
+  },
+  {
+    "code": "NCS S 0560-G90Y",
+    "name": null,
+    "hex": "#FCE54D"
+  },
+  {
+    "code": "NCS S 0570-G90Y",
+    "name": null,
+    "hex": "#FBE12F"
+  },
+  {
+    "code": "NCS S 0575-G90Y",
+    "name": null,
+    "hex": "#FADE00"
+  },
+  {
+    "code": "NCS S 0804-G90Y",
+    "name": null,
+    "hex": "#FBF8EA"
+  },
+  {
+    "code": "NCS S 0907-G90Y",
+    "name": null,
+    "hex": "#F7F3D5"
+  },
+  {
+    "code": "NCS S 1005-G90Y",
+    "name": null,
+    "hex": "#F3EFD1"
+  },
+  {
+    "code": "NCS S 1010-G90Y",
+    "name": null,
+    "hex": "#F4EBB4"
+  },
+  {
+    "code": "NCS S 1015-G90Y",
+    "name": null,
+    "hex": "#F1E8A8"
+  },
+  {
+    "code": "NCS S 1020-G90Y",
+    "name": null,
+    "hex": "#F4E99F"
+  },
+  {
+    "code": "NCS S 1030-G90Y",
+    "name": null,
+    "hex": "#F0E385"
+  },
+  {
+    "code": "NCS S 1040-G90Y",
+    "name": null,
+    "hex": "#EFDF5F"
+  },
+  {
+    "code": "NCS S 1050-G90Y",
+    "name": null,
+    "hex": "#EFDC44"
+  },
+  {
+    "code": "NCS S 1060-G90Y",
+    "name": null,
+    "hex": "#E3CF1B"
+  },
+  {
+    "code": "NCS S 1070-G90Y",
+    "name": null,
+    "hex": "#DDC900"
+  },
+  {
+    "code": "NCS S 1075-G90Y",
+    "name": null,
+    "hex": "#D9C500"
+  },
+  {
+    "code": "NCS S 1505-G90Y",
+    "name": null,
+    "hex": "#DFDBC0"
+  },
+  {
+    "code": "NCS S 1510-G90Y",
+    "name": null,
+    "hex": "#DEDAB8"
+  },
+  {
+    "code": "NCS S 1515-G90Y",
+    "name": null,
+    "hex": "#D2CC95"
+  },
+  {
+    "code": "NCS S 2005-G90Y",
+    "name": null,
+    "hex": "#C9C7AE"
+  },
+  {
+    "code": "NCS S 2010-G90Y",
+    "name": null,
+    "hex": "#C1BD91"
+  },
+  {
+    "code": "NCS S 2020-G90Y",
+    "name": null,
+    "hex": "#C6BE79"
+  },
+  {
+    "code": "NCS S 2030-G90Y",
+    "name": null,
+    "hex": "#C1B662"
+  },
+  {
+    "code": "NCS S 2040-G90Y",
+    "name": null,
+    "hex": "#C7B850"
+  },
+  {
+    "code": "NCS S 2050-G90Y",
+    "name": null,
+    "hex": "#B6A530"
+  },
+  {
+    "code": "NCS S 2060-G90Y",
+    "name": null,
+    "hex": "#B39E0C"
+  },
+  {
+    "code": "NCS S 2070-G90Y",
+    "name": null,
+    "hex": "#A89300"
+  },
+  {
+    "code": "NCS S 3010-G90Y",
+    "name": null,
+    "hex": "#A6A17D"
+  },
+  {
+    "code": "NCS S 3020-G90Y",
+    "name": null,
+    "hex": "#B0A86C"
+  },
+  {
+    "code": "NCS S 3030-G90Y",
+    "name": null,
+    "hex": "#A99C52"
+  },
+  {
+    "code": "NCS S 3040-G90Y",
+    "name": null,
+    "hex": "#A19334"
+  },
+  {
+    "code": "NCS S 3050-G90Y",
+    "name": null,
+    "hex": "#8F7E03"
+  },
+  {
+    "code": "NCS S 3060-G90Y",
+    "name": null,
+    "hex": "#8B7B00"
+  },
+  {
+    "code": "NCS S 4010-G90Y",
+    "name": null,
+    "hex": "#898467"
+  },
+  {
+    "code": "NCS S 4020-G90Y",
+    "name": null,
+    "hex": "#8D8555"
+  },
+  {
+    "code": "NCS S 4030-G90Y",
+    "name": null,
+    "hex": "#8B7E35"
+  },
+  {
+    "code": "NCS S 4040-G90Y",
+    "name": null,
+    "hex": "#7D6E0F"
+  },
+  {
+    "code": "NCS S 4050-G90Y",
+    "name": null,
+    "hex": "#6F6200"
+  },
+  {
+    "code": "NCS S 5010-G90Y",
+    "name": null,
+    "hex": "#736D50"
+  },
+  {
+    "code": "NCS S 5020-G90Y",
+    "name": null,
+    "hex": "#716737"
+  },
+  {
+    "code": "NCS S 5030-G90Y",
+    "name": null,
+    "hex": "#6C5D17"
+  },
+  {
+    "code": "NCS S 5040-G90Y",
+    "name": null,
+    "hex": "#594C00"
+  },
+  {
+    "code": "NCS S 6010-G90Y",
+    "name": null,
+    "hex": "#676242"
+  },
+  {
+    "code": "NCS S 6020-G90Y",
+    "name": null,
+    "hex": "#584D29"
+  },
+  {
+    "code": "NCS S 6030-G90Y",
+    "name": null,
+    "hex": "#463A00"
+  },
+  {
+    "code": "NCS S 7010-G90Y",
+    "name": null,
+    "hex": "#4C462B"
+  },
+  {
+    "code": "NCS S 7020-G90Y",
+    "name": null,
+    "hex": "#372900"
+  },
+  {
+    "code": "NCS S 8010-G90Y",
+    "name": null,
+    "hex": "#2B1F00"
+  }
+]

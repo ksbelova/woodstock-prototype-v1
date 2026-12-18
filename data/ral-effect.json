@@ -1,0 +1,2452 @@
+[
+  {
+    "code": "RAL 110-1",
+    "name": null,
+    "hex": "#E6EBEB"
+  },
+  {
+    "code": "RAL 110-2",
+    "name": null,
+    "hex": "#E0E1D9"
+  },
+  {
+    "code": "RAL 110-3",
+    "name": null,
+    "hex": "#CACBC4"
+  },
+  {
+    "code": "RAL 110-4",
+    "name": null,
+    "hex": "#C7CDCA"
+  },
+  {
+    "code": "RAL 110-5",
+    "name": null,
+    "hex": "#CAD2CD"
+  },
+  {
+    "code": "RAL 110-6",
+    "name": null,
+    "hex": "#CACECC"
+  },
+  {
+    "code": "RAL 110-M",
+    "name": null,
+    "hex": "#A2A7A9"
+  },
+  {
+    "code": "RAL 120-1",
+    "name": null,
+    "hex": "#EDF0EE"
+  },
+  {
+    "code": "RAL 120-2",
+    "name": null,
+    "hex": "#F4F6F0"
+  },
+  {
+    "code": "RAL 120-3",
+    "name": null,
+    "hex": "#F0F1E7"
+  },
+  {
+    "code": "RAL 120-4",
+    "name": null,
+    "hex": "#E8E8DA"
+  },
+  {
+    "code": "RAL 120-5",
+    "name": null,
+    "hex": "#E3E0CB"
+  },
+  {
+    "code": "RAL 120-6",
+    "name": null,
+    "hex": "#E8E8D4"
+  },
+  {
+    "code": "RAL 120-M",
+    "name": null,
+    "hex": "#969891"
+  },
+  {
+    "code": "RAL 130-1",
+    "name": null,
+    "hex": "#EDF5BF"
+  },
+  {
+    "code": "RAL 130-2",
+    "name": null,
+    "hex": "#ECF5C7"
+  },
+  {
+    "code": "RAL 130-3",
+    "name": null,
+    "hex": "#EBF4D1"
+  },
+  {
+    "code": "RAL 130-4",
+    "name": null,
+    "hex": "#F5F6D3"
+  },
+  {
+    "code": "RAL 130-5",
+    "name": null,
+    "hex": "#EBECC0"
+  },
+  {
+    "code": "RAL 130-6",
+    "name": null,
+    "hex": "#F5EEB4"
+  },
+  {
+    "code": "RAL 130-M",
+    "name": null,
+    "hex": "#ADB49B"
+  },
+  {
+    "code": "RAL 140-1",
+    "name": null,
+    "hex": "#F6DCAE"
+  },
+  {
+    "code": "RAL 140-2",
+    "name": null,
+    "hex": "#F6E4AB"
+  },
+  {
+    "code": "RAL 140-3",
+    "name": null,
+    "hex": "#F9EBC4"
+  },
+  {
+    "code": "RAL 140-4",
+    "name": null,
+    "hex": "#F6E7C3"
+  },
+  {
+    "code": "RAL 140-5",
+    "name": null,
+    "hex": "#F5EACC"
+  },
+  {
+    "code": "RAL 140-6",
+    "name": null,
+    "hex": "#E2DABA"
+  },
+  {
+    "code": "RAL 140-M",
+    "name": null,
+    "hex": "#B6B197"
+  },
+  {
+    "code": "RAL 150-1",
+    "name": null,
+    "hex": "#F6F4ED"
+  },
+  {
+    "code": "RAL 150-2",
+    "name": null,
+    "hex": "#F5EFE8"
+  },
+  {
+    "code": "RAL 150-3",
+    "name": null,
+    "hex": "#F0E6DD"
+  },
+  {
+    "code": "RAL 150-4",
+    "name": null,
+    "hex": "#F8E8D9"
+  },
+  {
+    "code": "RAL 150-5",
+    "name": null,
+    "hex": "#F5EEE1"
+  },
+  {
+    "code": "RAL 150-6",
+    "name": null,
+    "hex": "#F7E3DB"
+  },
+  {
+    "code": "RAL 150-M",
+    "name": null,
+    "hex": "#B5A79A"
+  },
+  {
+    "code": "RAL 160-1",
+    "name": null,
+    "hex": "#E9E4F0"
+  },
+  {
+    "code": "RAL 160-2",
+    "name": null,
+    "hex": "#E9E5EE"
+  },
+  {
+    "code": "RAL 160-3",
+    "name": null,
+    "hex": "#EFECEC"
+  },
+  {
+    "code": "RAL 160-4",
+    "name": null,
+    "hex": "#F0E4E6"
+  },
+  {
+    "code": "RAL 160-5",
+    "name": null,
+    "hex": "#EEE8E4"
+  },
+  {
+    "code": "RAL 160-6",
+    "name": null,
+    "hex": "#F0E6EE"
+  },
+  {
+    "code": "RAL 160-M",
+    "name": null,
+    "hex": "#BAB0BD"
+  },
+  {
+    "code": "RAL 170-1",
+    "name": null,
+    "hex": "#CACCD5"
+  },
+  {
+    "code": "RAL 170-2",
+    "name": null,
+    "hex": "#ACB0C4"
+  },
+  {
+    "code": "RAL 170-3",
+    "name": null,
+    "hex": "#C0CADF"
+  },
+  {
+    "code": "RAL 170-4",
+    "name": null,
+    "hex": "#D4DCF2"
+  },
+  {
+    "code": "RAL 170-5",
+    "name": null,
+    "hex": "#CBC8DC"
+  },
+  {
+    "code": "RAL 170-6",
+    "name": null,
+    "hex": "#CBC7DB"
+  },
+  {
+    "code": "RAL 170-M",
+    "name": null,
+    "hex": "#ACA9BA"
+  },
+  {
+    "code": "RAL 180-1",
+    "name": null,
+    "hex": "#B3C0CB"
+  },
+  {
+    "code": "RAL 180-2",
+    "name": null,
+    "hex": "#BFCEE2"
+  },
+  {
+    "code": "RAL 180-3",
+    "name": null,
+    "hex": "#CDDDF0"
+  },
+  {
+    "code": "RAL 180-4",
+    "name": null,
+    "hex": "#CCE3F1"
+  },
+  {
+    "code": "RAL 180-5",
+    "name": null,
+    "hex": "#CAE0E6"
+  },
+  {
+    "code": "RAL 180-6",
+    "name": null,
+    "hex": "#DDECF0"
+  },
+  {
+    "code": "RAL 180-M",
+    "name": null,
+    "hex": "#96A8AC"
+  },
+  {
+    "code": "RAL 190-1",
+    "name": null,
+    "hex": "#A9DDE6"
+  },
+  {
+    "code": "RAL 190-2",
+    "name": null,
+    "hex": "#BDE7F7"
+  },
+  {
+    "code": "RAL 190-3",
+    "name": null,
+    "hex": "#C3E2E8"
+  },
+  {
+    "code": "RAL 190-4",
+    "name": null,
+    "hex": "#BDDEDE"
+  },
+  {
+    "code": "RAL 190-5",
+    "name": null,
+    "hex": "#D6E8ED"
+  },
+  {
+    "code": "RAL 190-6",
+    "name": null,
+    "hex": "#A4C6C5"
+  },
+  {
+    "code": "RAL 190-M",
+    "name": null,
+    "hex": "#8FB5B4"
+  },
+  {
+    "code": "RAL 210-1",
+    "name": null,
+    "hex": "#CECEB8"
+  },
+  {
+    "code": "RAL 210-2",
+    "name": null,
+    "hex": "#EAEDD8"
+  },
+  {
+    "code": "RAL 210-3",
+    "name": null,
+    "hex": "#E3E9DE"
+  },
+  {
+    "code": "RAL 210-4",
+    "name": null,
+    "hex": "#D7EAE8"
+  },
+  {
+    "code": "RAL 210-5",
+    "name": null,
+    "hex": "#D9ECE6"
+  },
+  {
+    "code": "RAL 210-6",
+    "name": null,
+    "hex": "#D6EEDA"
+  },
+  {
+    "code": "RAL 210-M",
+    "name": null,
+    "hex": "#B2B9AA"
+  },
+  {
+    "code": "RAL 220-1",
+    "name": null,
+    "hex": "#51C27A"
+  },
+  {
+    "code": "RAL 220-2",
+    "name": null,
+    "hex": "#18A45D"
+  },
+  {
+    "code": "RAL 220-3",
+    "name": null,
+    "hex": "#00774A"
+  },
+  {
+    "code": "RAL 220-4",
+    "name": null,
+    "hex": "#118D5F"
+  },
+  {
+    "code": "RAL 220-5",
+    "name": null,
+    "hex": "#15865A"
+  },
+  {
+    "code": "RAL 220-6",
+    "name": null,
+    "hex": "#087058"
+  },
+  {
+    "code": "RAL 220-M",
+    "name": null,
+    "hex": "#008752"
+  },
+  {
+    "code": "RAL 230-1",
+    "name": null,
+    "hex": "#B2E5A0"
+  },
+  {
+    "code": "RAL 230-2",
+    "name": null,
+    "hex": "#85D375"
+  },
+  {
+    "code": "RAL 230-3",
+    "name": null,
+    "hex": "#64C04E"
+  },
+  {
+    "code": "RAL 230-4",
+    "name": null,
+    "hex": "#4AA245"
+  },
+  {
+    "code": "RAL 230-5",
+    "name": null,
+    "hex": "#307343"
+  },
+  {
+    "code": "RAL 230-6",
+    "name": null,
+    "hex": "#32663D"
+  },
+  {
+    "code": "RAL 230-M",
+    "name": null,
+    "hex": "#60B365"
+  },
+  {
+    "code": "RAL 240-1",
+    "name": null,
+    "hex": "#D2E094"
+  },
+  {
+    "code": "RAL 240-2",
+    "name": null,
+    "hex": "#A0BC6C"
+  },
+  {
+    "code": "RAL 240-3",
+    "name": null,
+    "hex": "#8AA25C"
+  },
+  {
+    "code": "RAL 240-4",
+    "name": null,
+    "hex": "#788A4D"
+  },
+  {
+    "code": "RAL 240-5",
+    "name": null,
+    "hex": "#567846"
+  },
+  {
+    "code": "RAL 240-6",
+    "name": null,
+    "hex": "#467840"
+  },
+  {
+    "code": "RAL 240-M",
+    "name": null,
+    "hex": "#5E7E47"
+  },
+  {
+    "code": "RAL 250-1",
+    "name": null,
+    "hex": "#E8EFA8"
+  },
+  {
+    "code": "RAL 250-2",
+    "name": null,
+    "hex": "#DBEB75"
+  },
+  {
+    "code": "RAL 250-3",
+    "name": null,
+    "hex": "#B2C614"
+  },
+  {
+    "code": "RAL 250-4",
+    "name": null,
+    "hex": "#96B24A"
+  },
+  {
+    "code": "RAL 250-5",
+    "name": null,
+    "hex": "#879D40"
+  },
+  {
+    "code": "RAL 250-6",
+    "name": null,
+    "hex": "#647036"
+  },
+  {
+    "code": "RAL 250-M",
+    "name": null,
+    "hex": "#AFB95C"
+  },
+  {
+    "code": "RAL 260-1",
+    "name": null,
+    "hex": "#ECF1B8"
+  },
+  {
+    "code": "RAL 260-2",
+    "name": null,
+    "hex": "#E8F088"
+  },
+  {
+    "code": "RAL 260-3",
+    "name": null,
+    "hex": "#E8E250"
+  },
+  {
+    "code": "RAL 260-4",
+    "name": null,
+    "hex": "#DECD2D"
+  },
+  {
+    "code": "RAL 260-5",
+    "name": null,
+    "hex": "#D6BE36"
+  },
+  {
+    "code": "RAL 260-6",
+    "name": null,
+    "hex": "#E4C126"
+  },
+  {
+    "code": "RAL 260-M",
+    "name": null,
+    "hex": "#B7A35C"
+  },
+  {
+    "code": "RAL 270-1",
+    "name": null,
+    "hex": "#F7E987"
+  },
+  {
+    "code": "RAL 270-2",
+    "name": null,
+    "hex": "#EFD843"
+  },
+  {
+    "code": "RAL 270-3",
+    "name": null,
+    "hex": "#EACA25"
+  },
+  {
+    "code": "RAL 270-4",
+    "name": null,
+    "hex": "#E0BF01"
+  },
+  {
+    "code": "RAL 270-5",
+    "name": null,
+    "hex": "#EDC500"
+  },
+  {
+    "code": "RAL 270-6",
+    "name": null,
+    "hex": "#F4D24A"
+  },
+  {
+    "code": "RAL 270-M",
+    "name": null,
+    "hex": "#C09A3A"
+  },
+  {
+    "code": "RAL 280-1",
+    "name": null,
+    "hex": "#F4EC99"
+  },
+  {
+    "code": "RAL 280-2",
+    "name": null,
+    "hex": "#EADE95"
+  },
+  {
+    "code": "RAL 280-3",
+    "name": null,
+    "hex": "#DCC87C"
+  },
+  {
+    "code": "RAL 280-4",
+    "name": null,
+    "hex": "#D0BC64"
+  },
+  {
+    "code": "RAL 280-5",
+    "name": null,
+    "hex": "#D7AE46"
+  },
+  {
+    "code": "RAL 280-6",
+    "name": null,
+    "hex": "#CAA345"
+  },
+  {
+    "code": "RAL 280-M",
+    "name": null,
+    "hex": "#B89E59"
+  },
+  {
+    "code": "RAL 290-1",
+    "name": null,
+    "hex": "#D1A659"
+  },
+  {
+    "code": "RAL 290-2",
+    "name": null,
+    "hex": "#BD9244"
+  },
+  {
+    "code": "RAL 290-3",
+    "name": null,
+    "hex": "#D3B666"
+  },
+  {
+    "code": "RAL 290-4",
+    "name": null,
+    "hex": "#C89F2A"
+  },
+  {
+    "code": "RAL 290-5",
+    "name": null,
+    "hex": "#E0BE48"
+  },
+  {
+    "code": "RAL 290-6",
+    "name": null,
+    "hex": "#F6B919"
+  },
+  {
+    "code": "RAL 290-M",
+    "name": null,
+    "hex": "#B99044"
+  },
+  {
+    "code": "RAL 310-1",
+    "name": null,
+    "hex": "#F1DEB8"
+  },
+  {
+    "code": "RAL 310-2",
+    "name": null,
+    "hex": "#E6CC9C"
+  },
+  {
+    "code": "RAL 310-3",
+    "name": null,
+    "hex": "#DBB779"
+  },
+  {
+    "code": "RAL 310-4",
+    "name": null,
+    "hex": "#CD9F5E"
+  },
+  {
+    "code": "RAL 310-5",
+    "name": null,
+    "hex": "#B8864B"
+  },
+  {
+    "code": "RAL 310-6",
+    "name": null,
+    "hex": "#8F6538"
+  },
+  {
+    "code": "RAL 310-M",
+    "name": null,
+    "hex": "#B68D60"
+  },
+  {
+    "code": "RAL 320-1",
+    "name": null,
+    "hex": "#CEB673"
+  },
+  {
+    "code": "RAL 320-2",
+    "name": null,
+    "hex": "#AD8B58"
+  },
+  {
+    "code": "RAL 320-3",
+    "name": null,
+    "hex": "#B49053"
+  },
+  {
+    "code": "RAL 320-4",
+    "name": null,
+    "hex": "#9D703D"
+  },
+  {
+    "code": "RAL 320-5",
+    "name": null,
+    "hex": "#81583B"
+  },
+  {
+    "code": "RAL 320-6",
+    "name": null,
+    "hex": "#735036"
+  },
+  {
+    "code": "RAL 320-M",
+    "name": null,
+    "hex": "#B7832E"
+  },
+  {
+    "code": "RAL 330-1",
+    "name": null,
+    "hex": "#AA6F61"
+  },
+  {
+    "code": "RAL 330-2",
+    "name": null,
+    "hex": "#915440"
+  },
+  {
+    "code": "RAL 330-3",
+    "name": null,
+    "hex": "#7C5648"
+  },
+  {
+    "code": "RAL 330-4",
+    "name": null,
+    "hex": "#64483B"
+  },
+  {
+    "code": "RAL 330-5",
+    "name": null,
+    "hex": "#583F38"
+  },
+  {
+    "code": "RAL 330-6",
+    "name": null,
+    "hex": "#4F3F3C"
+  },
+  {
+    "code": "RAL 330-M",
+    "name": null,
+    "hex": "#926B55"
+  },
+  {
+    "code": "RAL 340-1",
+    "name": null,
+    "hex": "#C2AAAF"
+  },
+  {
+    "code": "RAL 340-2",
+    "name": null,
+    "hex": "#A89299"
+  },
+  {
+    "code": "RAL 340-3",
+    "name": null,
+    "hex": "#845C5B"
+  },
+  {
+    "code": "RAL 340-4",
+    "name": null,
+    "hex": "#6F474C"
+  },
+  {
+    "code": "RAL 340-5",
+    "name": null,
+    "hex": "#57383C"
+  },
+  {
+    "code": "RAL 340-6",
+    "name": null,
+    "hex": "#58363D"
+  },
+  {
+    "code": "RAL 340-M",
+    "name": null,
+    "hex": "#5D4048"
+  },
+  {
+    "code": "RAL 350-1",
+    "name": null,
+    "hex": "#A23A30"
+  },
+  {
+    "code": "RAL 350-2",
+    "name": null,
+    "hex": "#AB443C"
+  },
+  {
+    "code": "RAL 350-3",
+    "name": null,
+    "hex": "#A54F3F"
+  },
+  {
+    "code": "RAL 350-4",
+    "name": null,
+    "hex": "#863C34"
+  },
+  {
+    "code": "RAL 350-5",
+    "name": null,
+    "hex": "#7E3C32"
+  },
+  {
+    "code": "RAL 350-6",
+    "name": null,
+    "hex": "#6A3F3A"
+  },
+  {
+    "code": "RAL 350-M",
+    "name": null,
+    "hex": "#5B3837"
+  },
+  {
+    "code": "RAL 360-1",
+    "name": null,
+    "hex": "#E08838"
+  },
+  {
+    "code": "RAL 360-2",
+    "name": null,
+    "hex": "#DB7F2F"
+  },
+  {
+    "code": "RAL 360-3",
+    "name": null,
+    "hex": "#C86B29"
+  },
+  {
+    "code": "RAL 360-4",
+    "name": null,
+    "hex": "#BB5E36"
+  },
+  {
+    "code": "RAL 360-5",
+    "name": null,
+    "hex": "#9C5A38"
+  },
+  {
+    "code": "RAL 360-6",
+    "name": null,
+    "hex": "#935A3E"
+  },
+  {
+    "code": "RAL 360-M",
+    "name": null,
+    "hex": "#A76645"
+  },
+  {
+    "code": "RAL 370-1",
+    "name": null,
+    "hex": "#F9BC50"
+  },
+  {
+    "code": "RAL 370-2",
+    "name": null,
+    "hex": "#FEA942"
+  },
+  {
+    "code": "RAL 370-3",
+    "name": null,
+    "hex": "#FB9E2B"
+  },
+  {
+    "code": "RAL 370-4",
+    "name": null,
+    "hex": "#E68E2B"
+  },
+  {
+    "code": "RAL 370-5",
+    "name": null,
+    "hex": "#D4832E"
+  },
+  {
+    "code": "RAL 370-6",
+    "name": null,
+    "hex": "#CD7722"
+  },
+  {
+    "code": "RAL 370-M",
+    "name": null,
+    "hex": "#B48146"
+  },
+  {
+    "code": "RAL 380-1",
+    "name": null,
+    "hex": "#FFA92F"
+  },
+  {
+    "code": "RAL 380-2",
+    "name": null,
+    "hex": "#FB9F18"
+  },
+  {
+    "code": "RAL 380-3",
+    "name": null,
+    "hex": "#F8902B"
+  },
+  {
+    "code": "RAL 380-4",
+    "name": null,
+    "hex": "#E37B2E"
+  },
+  {
+    "code": "RAL 380-5",
+    "name": null,
+    "hex": "#F5843B"
+  },
+  {
+    "code": "RAL 380-6",
+    "name": null,
+    "hex": "#ED7432"
+  },
+  {
+    "code": "RAL 380-M",
+    "name": null,
+    "hex": "#B0653E"
+  },
+  {
+    "code": "RAL 390-1",
+    "name": null,
+    "hex": "#ED7F48"
+  },
+  {
+    "code": "RAL 390-2",
+    "name": null,
+    "hex": "#E76A35"
+  },
+  {
+    "code": "RAL 390-3",
+    "name": null,
+    "hex": "#E45E28"
+  },
+  {
+    "code": "RAL 390-4",
+    "name": null,
+    "hex": "#DE582C"
+  },
+  {
+    "code": "RAL 390-5",
+    "name": null,
+    "hex": "#E05027"
+  },
+  {
+    "code": "RAL 390-6",
+    "name": null,
+    "hex": "#D26636"
+  },
+  {
+    "code": "RAL 390-M",
+    "name": null,
+    "hex": "#C07048"
+  },
+  {
+    "code": "RAL 410-1",
+    "name": null,
+    "hex": "#F0896C"
+  },
+  {
+    "code": "RAL 410-2",
+    "name": null,
+    "hex": "#EE7A57"
+  },
+  {
+    "code": "RAL 410-3",
+    "name": null,
+    "hex": "#E86B48"
+  },
+  {
+    "code": "RAL 410-4",
+    "name": null,
+    "hex": "#E06442"
+  },
+  {
+    "code": "RAL 410-5",
+    "name": null,
+    "hex": "#D65A40"
+  },
+  {
+    "code": "RAL 410-6",
+    "name": null,
+    "hex": "#D4644C"
+  },
+  {
+    "code": "RAL 410-M",
+    "name": null,
+    "hex": "#B15136"
+  },
+  {
+    "code": "RAL 420-1",
+    "name": null,
+    "hex": "#EEB4A0"
+  },
+  {
+    "code": "RAL 420-2",
+    "name": null,
+    "hex": "#F4A48C"
+  },
+  {
+    "code": "RAL 420-3",
+    "name": null,
+    "hex": "#EC9374"
+  },
+  {
+    "code": "RAL 420-4",
+    "name": null,
+    "hex": "#E86C4D"
+  },
+  {
+    "code": "RAL 420-5",
+    "name": null,
+    "hex": "#CF5E42"
+  },
+  {
+    "code": "RAL 420-6",
+    "name": null,
+    "hex": "#C2583C"
+  },
+  {
+    "code": "RAL 420-M",
+    "name": null,
+    "hex": "#A8604D"
+  },
+  {
+    "code": "RAL 430-1",
+    "name": null,
+    "hex": "#F4C8BB"
+  },
+  {
+    "code": "RAL 430-2",
+    "name": null,
+    "hex": "#EFA092"
+  },
+  {
+    "code": "RAL 430-3",
+    "name": null,
+    "hex": "#E9877A"
+  },
+  {
+    "code": "RAL 430-4",
+    "name": null,
+    "hex": "#E46056"
+  },
+  {
+    "code": "RAL 430-5",
+    "name": null,
+    "hex": "#DD4846"
+  },
+  {
+    "code": "RAL 430-6",
+    "name": null,
+    "hex": "#C44134"
+  },
+  {
+    "code": "RAL 430-M",
+    "name": null,
+    "hex": "#AE6460"
+  },
+  {
+    "code": "RAL 440-1",
+    "name": null,
+    "hex": "#D13D46"
+  },
+  {
+    "code": "RAL 440-2",
+    "name": null,
+    "hex": "#D95052"
+  },
+  {
+    "code": "RAL 440-3",
+    "name": null,
+    "hex": "#C04249"
+  },
+  {
+    "code": "RAL 440-4",
+    "name": null,
+    "hex": "#A33138"
+  },
+  {
+    "code": "RAL 440-5",
+    "name": null,
+    "hex": "#AC3938"
+  },
+  {
+    "code": "RAL 440-6",
+    "name": null,
+    "hex": "#BE3C34"
+  },
+  {
+    "code": "RAL 440-M",
+    "name": null,
+    "hex": "#A12D3A"
+  },
+  {
+    "code": "RAL 450-1",
+    "name": null,
+    "hex": "#F7CAD0"
+  },
+  {
+    "code": "RAL 450-2",
+    "name": null,
+    "hex": "#F3A8B0"
+  },
+  {
+    "code": "RAL 450-3",
+    "name": null,
+    "hex": "#E67E88"
+  },
+  {
+    "code": "RAL 450-4",
+    "name": null,
+    "hex": "#CE5B69"
+  },
+  {
+    "code": "RAL 450-5",
+    "name": null,
+    "hex": "#B7363A"
+  },
+  {
+    "code": "RAL 450-6",
+    "name": null,
+    "hex": "#C3272F"
+  },
+  {
+    "code": "RAL 450-M",
+    "name": null,
+    "hex": "#AD2536"
+  },
+  {
+    "code": "RAL 460-1",
+    "name": null,
+    "hex": "#F5A7AC"
+  },
+  {
+    "code": "RAL 460-2",
+    "name": null,
+    "hex": "#EA838F"
+  },
+  {
+    "code": "RAL 460-3",
+    "name": null,
+    "hex": "#E7666F"
+  },
+  {
+    "code": "RAL 460-4",
+    "name": null,
+    "hex": "#DA555C"
+  },
+  {
+    "code": "RAL 460-5",
+    "name": null,
+    "hex": "#AE3E46"
+  },
+  {
+    "code": "RAL 460-6",
+    "name": null,
+    "hex": "#932535"
+  },
+  {
+    "code": "RAL 460-M",
+    "name": null,
+    "hex": "#B44A56"
+  },
+  {
+    "code": "RAL 470-1",
+    "name": null,
+    "hex": "#F5B5C8"
+  },
+  {
+    "code": "RAL 470-2",
+    "name": null,
+    "hex": "#EF8EA3"
+  },
+  {
+    "code": "RAL 470-3",
+    "name": null,
+    "hex": "#E67689"
+  },
+  {
+    "code": "RAL 470-4",
+    "name": null,
+    "hex": "#D24E6D"
+  },
+  {
+    "code": "RAL 470-5",
+    "name": null,
+    "hex": "#B62F55"
+  },
+  {
+    "code": "RAL 470-6",
+    "name": null,
+    "hex": "#A62849"
+  },
+  {
+    "code": "RAL 470-M",
+    "name": null,
+    "hex": "#B45365"
+  },
+  {
+    "code": "RAL 480-1",
+    "name": null,
+    "hex": "#F8CDCE"
+  },
+  {
+    "code": "RAL 480-2",
+    "name": null,
+    "hex": "#F5C4C3"
+  },
+  {
+    "code": "RAL 480-3",
+    "name": null,
+    "hex": "#F2BEC2"
+  },
+  {
+    "code": "RAL 480-4",
+    "name": null,
+    "hex": "#F4A8B7"
+  },
+  {
+    "code": "RAL 480-5",
+    "name": null,
+    "hex": "#F093A4"
+  },
+  {
+    "code": "RAL 480-6",
+    "name": null,
+    "hex": "#E26F88"
+  },
+  {
+    "code": "RAL 480-M",
+    "name": null,
+    "hex": "#B78388"
+  },
+  {
+    "code": "RAL 490-1",
+    "name": null,
+    "hex": "#F4D3D4"
+  },
+  {
+    "code": "RAL 490-2",
+    "name": null,
+    "hex": "#F9CEC8"
+  },
+  {
+    "code": "RAL 490-3",
+    "name": null,
+    "hex": "#ECA098"
+  },
+  {
+    "code": "RAL 490-4",
+    "name": null,
+    "hex": "#C88280"
+  },
+  {
+    "code": "RAL 490-5",
+    "name": null,
+    "hex": "#C48493"
+  },
+  {
+    "code": "RAL 490-6",
+    "name": null,
+    "hex": "#D8A2AF"
+  },
+  {
+    "code": "RAL 490-M",
+    "name": null,
+    "hex": "#AF8892"
+  },
+  {
+    "code": "RAL 510-1",
+    "name": null,
+    "hex": "#F1C9E1"
+  },
+  {
+    "code": "RAL 510-2",
+    "name": null,
+    "hex": "#EAA4D0"
+  },
+  {
+    "code": "RAL 510-3",
+    "name": null,
+    "hex": "#E083B5"
+  },
+  {
+    "code": "RAL 510-4",
+    "name": null,
+    "hex": "#CE6292"
+  },
+  {
+    "code": "RAL 510-5",
+    "name": null,
+    "hex": "#C4467E"
+  },
+  {
+    "code": "RAL 510-6",
+    "name": null,
+    "hex": "#A43C71"
+  },
+  {
+    "code": "RAL 510-M",
+    "name": null,
+    "hex": "#A0427E"
+  },
+  {
+    "code": "RAL 520-1",
+    "name": null,
+    "hex": "#F4D4E4"
+  },
+  {
+    "code": "RAL 520-2",
+    "name": null,
+    "hex": "#F0BCDA"
+  },
+  {
+    "code": "RAL 520-3",
+    "name": null,
+    "hex": "#E4A6C7"
+  },
+  {
+    "code": "RAL 520-4",
+    "name": null,
+    "hex": "#C4739A"
+  },
+  {
+    "code": "RAL 520-5",
+    "name": null,
+    "hex": "#A84F75"
+  },
+  {
+    "code": "RAL 520-6",
+    "name": null,
+    "hex": "#9A5676"
+  },
+  {
+    "code": "RAL 520-M",
+    "name": null,
+    "hex": "#B76BA0"
+  },
+  {
+    "code": "RAL 530-1",
+    "name": null,
+    "hex": "#9E4B56"
+  },
+  {
+    "code": "RAL 530-2",
+    "name": null,
+    "hex": "#964657"
+  },
+  {
+    "code": "RAL 530-3",
+    "name": null,
+    "hex": "#803F50"
+  },
+  {
+    "code": "RAL 530-4",
+    "name": null,
+    "hex": "#853754"
+  },
+  {
+    "code": "RAL 530-5",
+    "name": null,
+    "hex": "#6E2E48"
+  },
+  {
+    "code": "RAL 530-6",
+    "name": null,
+    "hex": "#6C3454"
+  },
+  {
+    "code": "RAL 530-M",
+    "name": null,
+    "hex": "#6F3D4F"
+  },
+  {
+    "code": "RAL 540-1",
+    "name": null,
+    "hex": "#DBC1DB"
+  },
+  {
+    "code": "RAL 540-2",
+    "name": null,
+    "hex": "#C8A2C7"
+  },
+  {
+    "code": "RAL 540-3",
+    "name": null,
+    "hex": "#8A6189"
+  },
+  {
+    "code": "RAL 540-4",
+    "name": null,
+    "hex": "#A36B9E"
+  },
+  {
+    "code": "RAL 540-5",
+    "name": null,
+    "hex": "#8E5884"
+  },
+  {
+    "code": "RAL 540-6",
+    "name": null,
+    "hex": "#613459"
+  },
+  {
+    "code": "RAL 540-M",
+    "name": null,
+    "hex": "#754568"
+  },
+  {
+    "code": "RAL 550-1",
+    "name": null,
+    "hex": "#E5D4DF"
+  },
+  {
+    "code": "RAL 550-2",
+    "name": null,
+    "hex": "#D5BECF"
+  },
+  {
+    "code": "RAL 550-3",
+    "name": null,
+    "hex": "#BB94AE"
+  },
+  {
+    "code": "RAL 550-4",
+    "name": null,
+    "hex": "#A3788F"
+  },
+  {
+    "code": "RAL 550-5",
+    "name": null,
+    "hex": "#92657E"
+  },
+  {
+    "code": "RAL 550-6",
+    "name": null,
+    "hex": "#805369"
+  },
+  {
+    "code": "RAL 550-M",
+    "name": null,
+    "hex": "#B8A0A8"
+  },
+  {
+    "code": "RAL 560-1",
+    "name": null,
+    "hex": "#D2BFCD"
+  },
+  {
+    "code": "RAL 560-2",
+    "name": null,
+    "hex": "#B89FB2"
+  },
+  {
+    "code": "RAL 560-3",
+    "name": null,
+    "hex": "#947388"
+  },
+  {
+    "code": "RAL 560-4",
+    "name": null,
+    "hex": "#7E5A69"
+  },
+  {
+    "code": "RAL 560-5",
+    "name": null,
+    "hex": "#8D7888"
+  },
+  {
+    "code": "RAL 560-6",
+    "name": null,
+    "hex": "#847387"
+  },
+  {
+    "code": "RAL 560-M",
+    "name": null,
+    "hex": "#B29CAE"
+  },
+  {
+    "code": "RAL 570-1",
+    "name": null,
+    "hex": "#D9CFEC"
+  },
+  {
+    "code": "RAL 570-2",
+    "name": null,
+    "hex": "#CDBFE8"
+  },
+  {
+    "code": "RAL 570-3",
+    "name": null,
+    "hex": "#BAABE1"
+  },
+  {
+    "code": "RAL 570-4",
+    "name": null,
+    "hex": "#AC98D4"
+  },
+  {
+    "code": "RAL 570-5",
+    "name": null,
+    "hex": "#9275B8"
+  },
+  {
+    "code": "RAL 570-6",
+    "name": null,
+    "hex": "#8867A1"
+  },
+  {
+    "code": "RAL 570-M",
+    "name": null,
+    "hex": "#9070AC"
+  },
+  {
+    "code": "RAL 580-1",
+    "name": null,
+    "hex": "#C8D0EB"
+  },
+  {
+    "code": "RAL 580-2",
+    "name": null,
+    "hex": "#C5C8E6"
+  },
+  {
+    "code": "RAL 580-3",
+    "name": null,
+    "hex": "#B0B3D7"
+  },
+  {
+    "code": "RAL 580-4",
+    "name": null,
+    "hex": "#7774A0"
+  },
+  {
+    "code": "RAL 580-5",
+    "name": null,
+    "hex": "#4F5475"
+  },
+  {
+    "code": "RAL 580-6",
+    "name": null,
+    "hex": "#3A3A5D"
+  },
+  {
+    "code": "RAL 580-M",
+    "name": null,
+    "hex": "#7F819C"
+  },
+  {
+    "code": "RAL 590-1",
+    "name": null,
+    "hex": "#786EA2"
+  },
+  {
+    "code": "RAL 590-2",
+    "name": null,
+    "hex": "#58467E"
+  },
+  {
+    "code": "RAL 590-3",
+    "name": null,
+    "hex": "#453A73"
+  },
+  {
+    "code": "RAL 590-4",
+    "name": null,
+    "hex": "#3B3764"
+  },
+  {
+    "code": "RAL 590-5",
+    "name": null,
+    "hex": "#333562"
+  },
+  {
+    "code": "RAL 590-6",
+    "name": null,
+    "hex": "#3A3C82"
+  },
+  {
+    "code": "RAL 590-M",
+    "name": null,
+    "hex": "#44426E"
+  },
+  {
+    "code": "RAL 610-1",
+    "name": null,
+    "hex": "#7890B2"
+  },
+  {
+    "code": "RAL 610-2",
+    "name": null,
+    "hex": "#6D7E9C"
+  },
+  {
+    "code": "RAL 610-3",
+    "name": null,
+    "hex": "#7B96C0"
+  },
+  {
+    "code": "RAL 610-4",
+    "name": null,
+    "hex": "#96B1DD"
+  },
+  {
+    "code": "RAL 610-5",
+    "name": null,
+    "hex": "#6176B6"
+  },
+  {
+    "code": "RAL 610-6",
+    "name": null,
+    "hex": "#5868A0"
+  },
+  {
+    "code": "RAL 610-M",
+    "name": null,
+    "hex": "#8CA0C1"
+  },
+  {
+    "code": "RAL 620-1",
+    "name": null,
+    "hex": "#476990"
+  },
+  {
+    "code": "RAL 620-2",
+    "name": null,
+    "hex": "#6C94B2"
+  },
+  {
+    "code": "RAL 620-3",
+    "name": null,
+    "hex": "#6B8697"
+  },
+  {
+    "code": "RAL 620-4",
+    "name": null,
+    "hex": "#465F71"
+  },
+  {
+    "code": "RAL 620-5",
+    "name": null,
+    "hex": "#283D56"
+  },
+  {
+    "code": "RAL 620-6",
+    "name": null,
+    "hex": "#31394C"
+  },
+  {
+    "code": "RAL 620-M",
+    "name": null,
+    "hex": "#243E54"
+  },
+  {
+    "code": "RAL 630-1",
+    "name": null,
+    "hex": "#6AA0D8"
+  },
+  {
+    "code": "RAL 630-2",
+    "name": null,
+    "hex": "#566C94"
+  },
+  {
+    "code": "RAL 630-3",
+    "name": null,
+    "hex": "#415277"
+  },
+  {
+    "code": "RAL 630-4",
+    "name": null,
+    "hex": "#424E74"
+  },
+  {
+    "code": "RAL 630-5",
+    "name": null,
+    "hex": "#343C5E"
+  },
+  {
+    "code": "RAL 630-6",
+    "name": null,
+    "hex": "#323E5E"
+  },
+  {
+    "code": "RAL 630-M",
+    "name": null,
+    "hex": "#384764"
+  },
+  {
+    "code": "RAL 640-1",
+    "name": null,
+    "hex": "#5F9FCC"
+  },
+  {
+    "code": "RAL 640-2",
+    "name": null,
+    "hex": "#3884BC"
+  },
+  {
+    "code": "RAL 640-3",
+    "name": null,
+    "hex": "#2C76B3"
+  },
+  {
+    "code": "RAL 640-4",
+    "name": null,
+    "hex": "#1A5A94"
+  },
+  {
+    "code": "RAL 640-5",
+    "name": null,
+    "hex": "#275291"
+  },
+  {
+    "code": "RAL 640-6",
+    "name": null,
+    "hex": "#224E84"
+  },
+  {
+    "code": "RAL 640-M",
+    "name": null,
+    "hex": "#0C4B8C"
+  },
+  {
+    "code": "RAL 650-1",
+    "name": null,
+    "hex": "#75B4DE"
+  },
+  {
+    "code": "RAL 650-2",
+    "name": null,
+    "hex": "#0E74A7"
+  },
+  {
+    "code": "RAL 650-3",
+    "name": null,
+    "hex": "#15699E"
+  },
+  {
+    "code": "RAL 650-4",
+    "name": null,
+    "hex": "#115480"
+  },
+  {
+    "code": "RAL 650-5",
+    "name": null,
+    "hex": "#385E80"
+  },
+  {
+    "code": "RAL 650-6",
+    "name": null,
+    "hex": "#2C4F6B"
+  },
+  {
+    "code": "RAL 650-M",
+    "name": null,
+    "hex": "#0072A3"
+  },
+  {
+    "code": "RAL 660-1",
+    "name": null,
+    "hex": "#0C93B8"
+  },
+  {
+    "code": "RAL 660-2",
+    "name": null,
+    "hex": "#358EAF"
+  },
+  {
+    "code": "RAL 660-3",
+    "name": null,
+    "hex": "#5BA6C0"
+  },
+  {
+    "code": "RAL 660-4",
+    "name": null,
+    "hex": "#58B8D6"
+  },
+  {
+    "code": "RAL 660-5",
+    "name": null,
+    "hex": "#74C3DA"
+  },
+  {
+    "code": "RAL 660-6",
+    "name": null,
+    "hex": "#92CADD"
+  },
+  {
+    "code": "RAL 660-M",
+    "name": null,
+    "hex": "#6CA1B4"
+  },
+  {
+    "code": "RAL 670-1",
+    "name": null,
+    "hex": "#98D4F0"
+  },
+  {
+    "code": "RAL 670-2",
+    "name": null,
+    "hex": "#A0DAF5"
+  },
+  {
+    "code": "RAL 670-3",
+    "name": null,
+    "hex": "#96C6DD"
+  },
+  {
+    "code": "RAL 670-4",
+    "name": null,
+    "hex": "#77BCDA"
+  },
+  {
+    "code": "RAL 670-5",
+    "name": null,
+    "hex": "#6AB9DC"
+  },
+  {
+    "code": "RAL 670-6",
+    "name": null,
+    "hex": "#68C0EE"
+  },
+  {
+    "code": "RAL 670-M",
+    "name": null,
+    "hex": "#81ACBF"
+  },
+  {
+    "code": "RAL 680-1",
+    "name": null,
+    "hex": "#7AACBF"
+  },
+  {
+    "code": "RAL 680-2",
+    "name": null,
+    "hex": "#4992AB"
+  },
+  {
+    "code": "RAL 680-3",
+    "name": null,
+    "hex": "#32748C"
+  },
+  {
+    "code": "RAL 680-4",
+    "name": null,
+    "hex": "#397793"
+  },
+  {
+    "code": "RAL 680-5",
+    "name": null,
+    "hex": "#216B8D"
+  },
+  {
+    "code": "RAL 680-6",
+    "name": null,
+    "hex": "#105C7C"
+  },
+  {
+    "code": "RAL 680-M",
+    "name": null,
+    "hex": "#285270"
+  },
+  {
+    "code": "RAL 690-1",
+    "name": null,
+    "hex": "#4FBFD2"
+  },
+  {
+    "code": "RAL 690-2",
+    "name": null,
+    "hex": "#26A3B6"
+  },
+  {
+    "code": "RAL 690-3",
+    "name": null,
+    "hex": "#168396"
+  },
+  {
+    "code": "RAL 690-4",
+    "name": null,
+    "hex": "#016D84"
+  },
+  {
+    "code": "RAL 690-5",
+    "name": null,
+    "hex": "#14586A"
+  },
+  {
+    "code": "RAL 690-6",
+    "name": null,
+    "hex": "#16576D"
+  },
+  {
+    "code": "RAL 690-M",
+    "name": null,
+    "hex": "#00687C"
+  },
+  {
+    "code": "RAL 710-1",
+    "name": null,
+    "hex": "#7BD4D6"
+  },
+  {
+    "code": "RAL 710-2",
+    "name": null,
+    "hex": "#0DACB2"
+  },
+  {
+    "code": "RAL 710-3",
+    "name": null,
+    "hex": "#1D8E94"
+  },
+  {
+    "code": "RAL 710-4",
+    "name": null,
+    "hex": "#107780"
+  },
+  {
+    "code": "RAL 710-5",
+    "name": null,
+    "hex": "#025F6A"
+  },
+  {
+    "code": "RAL 710-6",
+    "name": null,
+    "hex": "#235050"
+  },
+  {
+    "code": "RAL 710-M",
+    "name": null,
+    "hex": "#006E7A"
+  },
+  {
+    "code": "RAL 720-1",
+    "name": null,
+    "hex": "#C0E7E4"
+  },
+  {
+    "code": "RAL 720-2",
+    "name": null,
+    "hex": "#A6E6E1"
+  },
+  {
+    "code": "RAL 720-3",
+    "name": null,
+    "hex": "#8AD6DB"
+  },
+  {
+    "code": "RAL 720-4",
+    "name": null,
+    "hex": "#5FC0C8"
+  },
+  {
+    "code": "RAL 720-5",
+    "name": null,
+    "hex": "#4294A6"
+  },
+  {
+    "code": "RAL 720-6",
+    "name": null,
+    "hex": "#2C808E"
+  },
+  {
+    "code": "RAL 720-M",
+    "name": null,
+    "hex": "#4EA0AA"
+  },
+  {
+    "code": "RAL 730-1",
+    "name": null,
+    "hex": "#CAEBE8"
+  },
+  {
+    "code": "RAL 730-2",
+    "name": null,
+    "hex": "#9AD7DB"
+  },
+  {
+    "code": "RAL 730-3",
+    "name": null,
+    "hex": "#7DBCC1"
+  },
+  {
+    "code": "RAL 730-4",
+    "name": null,
+    "hex": "#7EBEBB"
+  },
+  {
+    "code": "RAL 730-5",
+    "name": null,
+    "hex": "#7AB0B3"
+  },
+  {
+    "code": "RAL 730-6",
+    "name": null,
+    "hex": "#468B86"
+  },
+  {
+    "code": "RAL 730-M",
+    "name": null,
+    "hex": "#6CAA9E"
+  },
+  {
+    "code": "RAL 740-1",
+    "name": null,
+    "hex": "#C2E2D5"
+  },
+  {
+    "code": "RAL 740-2",
+    "name": null,
+    "hex": "#B0DCD0"
+  },
+  {
+    "code": "RAL 740-3",
+    "name": null,
+    "hex": "#93C9BA"
+  },
+  {
+    "code": "RAL 740-4",
+    "name": null,
+    "hex": "#498A7C"
+  },
+  {
+    "code": "RAL 740-5",
+    "name": null,
+    "hex": "#037466"
+  },
+  {
+    "code": "RAL 740-6",
+    "name": null,
+    "hex": "#03645A"
+  },
+  {
+    "code": "RAL 740-M",
+    "name": null,
+    "hex": "#427A6C"
+  },
+  {
+    "code": "RAL 750-1",
+    "name": null,
+    "hex": "#BEDCCE"
+  },
+  {
+    "code": "RAL 750-2",
+    "name": null,
+    "hex": "#8EBAA8"
+  },
+  {
+    "code": "RAL 750-3",
+    "name": null,
+    "hex": "#3E7C69"
+  },
+  {
+    "code": "RAL 750-4",
+    "name": null,
+    "hex": "#214D42"
+  },
+  {
+    "code": "RAL 750-5",
+    "name": null,
+    "hex": "#395C54"
+  },
+  {
+    "code": "RAL 750-6",
+    "name": null,
+    "hex": "#38494A"
+  },
+  {
+    "code": "RAL 750-M",
+    "name": null,
+    "hex": "#21483E"
+  },
+  {
+    "code": "RAL 760-1",
+    "name": null,
+    "hex": "#D0EAD0"
+  },
+  {
+    "code": "RAL 760-2",
+    "name": null,
+    "hex": "#B3D4B0"
+  },
+  {
+    "code": "RAL 760-3",
+    "name": null,
+    "hex": "#ACC7A3"
+  },
+  {
+    "code": "RAL 760-4",
+    "name": null,
+    "hex": "#86A380"
+  },
+  {
+    "code": "RAL 760-5",
+    "name": null,
+    "hex": "#688664"
+  },
+  {
+    "code": "RAL 760-6",
+    "name": null,
+    "hex": "#4A6D52"
+  },
+  {
+    "code": "RAL 760-M",
+    "name": null,
+    "hex": "#406246"
+  },
+  {
+    "code": "RAL 770-1",
+    "name": null,
+    "hex": "#96A68B"
+  },
+  {
+    "code": "RAL 770-2",
+    "name": null,
+    "hex": "#A8B198"
+  },
+  {
+    "code": "RAL 770-3",
+    "name": null,
+    "hex": "#7A7F62"
+  },
+  {
+    "code": "RAL 770-4",
+    "name": null,
+    "hex": "#82816E"
+  },
+  {
+    "code": "RAL 770-5",
+    "name": null,
+    "hex": "#B4B5A6"
+  },
+  {
+    "code": "RAL 770-6",
+    "name": null,
+    "hex": "#818A7B"
+  },
+  {
+    "code": "RAL 770-M",
+    "name": null,
+    "hex": "#868C69"
+  },
+  {
+    "code": "RAL 780-1",
+    "name": null,
+    "hex": "#E7E4D1"
+  },
+  {
+    "code": "RAL 780-2",
+    "name": null,
+    "hex": "#E4DDBD"
+  },
+  {
+    "code": "RAL 780-3",
+    "name": null,
+    "hex": "#DACDA0"
+  },
+  {
+    "code": "RAL 780-4",
+    "name": null,
+    "hex": "#CCBA8C"
+  },
+  {
+    "code": "RAL 780-5",
+    "name": null,
+    "hex": "#A3967F"
+  },
+  {
+    "code": "RAL 780-6",
+    "name": null,
+    "hex": "#767165"
+  },
+  {
+    "code": "RAL 780-M",
+    "name": null,
+    "hex": "#AEA984"
+  },
+  {
+    "code": "RAL 790-1",
+    "name": null,
+    "hex": "#475256"
+  },
+  {
+    "code": "RAL 790-2",
+    "name": null,
+    "hex": "#444B51"
+  },
+  {
+    "code": "RAL 790-3",
+    "name": null,
+    "hex": "#3E4346"
+  },
+  {
+    "code": "RAL 790-4",
+    "name": null,
+    "hex": "#3C3E42"
+  },
+  {
+    "code": "RAL 790-5",
+    "name": null,
+    "hex": "#2F3235"
+  },
+  {
+    "code": "RAL 790-6",
+    "name": null,
+    "hex": "#30313B"
+  },
+  {
+    "code": "RAL 790-M",
+    "name": null,
+    "hex": "#393A37"
+  },
+  {
+    "code": "RAL 810-1",
+    "name": null,
+    "hex": "#9CA3AA"
+  },
+  {
+    "code": "RAL 810-2",
+    "name": null,
+    "hex": "#8E9AA0"
+  },
+  {
+    "code": "RAL 810-3",
+    "name": null,
+    "hex": "#7E8E94"
+  },
+  {
+    "code": "RAL 810-4",
+    "name": null,
+    "hex": "#63717B"
+  },
+  {
+    "code": "RAL 810-5",
+    "name": null,
+    "hex": "#566065"
+  },
+  {
+    "code": "RAL 810-6",
+    "name": null,
+    "hex": "#424A50"
+  },
+  {
+    "code": "RAL 810-M",
+    "name": null,
+    "hex": "#545A5D"
+  },
+  {
+    "code": "RAL 820-1",
+    "name": null,
+    "hex": "#C7CCCE"
+  },
+  {
+    "code": "RAL 820-2",
+    "name": null,
+    "hex": "#AEB4BA"
+  },
+  {
+    "code": "RAL 820-3",
+    "name": null,
+    "hex": "#91999C"
+  },
+  {
+    "code": "RAL 820-4",
+    "name": null,
+    "hex": "#828B91"
+  },
+  {
+    "code": "RAL 820-5",
+    "name": null,
+    "hex": "#585D66"
+  },
+  {
+    "code": "RAL 820-6",
+    "name": null,
+    "hex": "#4D525A"
+  },
+  {
+    "code": "RAL 820-M",
+    "name": null,
+    "hex": "#9D9E9C"
+  },
+  {
+    "code": "RAL 830-1",
+    "name": null,
+    "hex": "#BAC1C0"
+  },
+  {
+    "code": "RAL 830-2",
+    "name": null,
+    "hex": "#A7ADAA"
+  },
+  {
+    "code": "RAL 830-3",
+    "name": null,
+    "hex": "#919897"
+  },
+  {
+    "code": "RAL 830-4",
+    "name": null,
+    "hex": "#707676"
+  },
+  {
+    "code": "RAL 830-5",
+    "name": null,
+    "hex": "#575E5D"
+  },
+  {
+    "code": "RAL 830-6",
+    "name": null,
+    "hex": "#5D666A"
+  },
+  {
+    "code": "RAL 830-M",
+    "name": null,
+    "hex": "#868683"
+  },
+  {
+    "code": "RAL 840-1",
+    "name": null,
+    "hex": "#E4E8DE"
+  },
+  {
+    "code": "RAL 840-2",
+    "name": null,
+    "hex": "#D6DAD2"
+  },
+  {
+    "code": "RAL 840-3",
+    "name": null,
+    "hex": "#B7BAAE"
+  },
+  {
+    "code": "RAL 840-4",
+    "name": null,
+    "hex": "#83887E"
+  },
+  {
+    "code": "RAL 840-5",
+    "name": null,
+    "hex": "#5D665D"
+  },
+  {
+    "code": "RAL 840-6",
+    "name": null,
+    "hex": "#4C4C41"
+  },
+  {
+    "code": "RAL 840-M",
+    "name": null,
+    "hex": "#5B5B56"
+  },
+  {
+    "code": "RAL 850-1",
+    "name": null,
+    "hex": "#C3C7BF"
+  },
+  {
+    "code": "RAL 850-2",
+    "name": null,
+    "hex": "#B3B8B1"
+  },
+  {
+    "code": "RAL 850-3",
+    "name": null,
+    "hex": "#A7ACA6"
+  },
+  {
+    "code": "RAL 850-4",
+    "name": null,
+    "hex": "#92948D"
+  },
+  {
+    "code": "RAL 850-5",
+    "name": null,
+    "hex": "#6E7069"
+  },
+  {
+    "code": "RAL 850-6",
+    "name": null,
+    "hex": "#525552"
+  },
+  {
+    "code": "RAL 850-M",
+    "name": null,
+    "hex": "#7A7A75"
+  },
+  {
+    "code": "RAL 860-1",
+    "name": null,
+    "hex": "#D9DEE0"
+  },
+  {
+    "code": "RAL 860-2",
+    "name": null,
+    "hex": "#D1D5D9"
+  },
+  {
+    "code": "RAL 860-3",
+    "name": null,
+    "hex": "#C4C7CB"
+  },
+  {
+    "code": "RAL 860-4",
+    "name": null,
+    "hex": "#9EA0A2"
+  },
+  {
+    "code": "RAL 860-5",
+    "name": null,
+    "hex": "#7D8181"
+  },
+  {
+    "code": "RAL 860-6",
+    "name": null,
+    "hex": "#5F6667"
+  },
+  {
+    "code": "RAL 860-M",
+    "name": null,
+    "hex": "#B0AEAC"
+  },
+  {
+    "code": "RAL 870-1",
+    "name": null,
+    "hex": "#D5D4D5"
+  },
+  {
+    "code": "RAL 870-2",
+    "name": null,
+    "hex": "#9A9A9A"
+  },
+  {
+    "code": "RAL 870-3",
+    "name": null,
+    "hex": "#68696D"
+  },
+  {
+    "code": "RAL 870-4",
+    "name": null,
+    "hex": "#575558"
+  },
+  {
+    "code": "RAL 870-5",
+    "name": null,
+    "hex": "#535254"
+  },
+  {
+    "code": "RAL 870-6",
+    "name": null,
+    "hex": "#484546"
+  },
+  {
+    "code": "RAL 870-M",
+    "name": null,
+    "hex": "#635D5E"
+  }
+]

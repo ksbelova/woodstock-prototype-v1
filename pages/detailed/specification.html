@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Woodstock — спецификация</title>
+    <link rel="stylesheet" href="../../css/main.css?v=20261217-structure" />
+  </head>
+  <body>
+    <main class="start-page calc-page specification-page">
+      <header class="page-head calc-head">
+        <div class="page-head__content">
+          <p class="kicker">WOODSTOCK · Подробный расчёт</p>
+          <h1>Спецификация</h1>
+          <p class="lead">Проверьте изделия, данные клиента и услуги.</p>
+        </div>
+        <a class="back-link" href="product-type.html">К выбору изделия</a>
+      </header>
+      <div class="spec-workspace">
+        <div class="spec-main">
+          <section class="form-block">
+            <div class="field-grid field-grid--two">
+              <div>
+                <h2>Состав заказа</h2>
+                <p class="field__note" id="calculationMeta"></p>
+              </div>
+              <div class="spec-actions">
+                <button class="secondary-button" id="addPosition" type="button">Добавить позицию</button>
+              </div>
+            </div>
+            <p id="pageStatus" class="save-status" role="status" aria-live="polite"></p>
+            <div id="emptyState" class="field-status">В спецификации пока нет позиций.</div>
+            <div id="productTables"></div>
+          </section>
+
+          <section class="form-block is-hidden" id="edgeSection">
+            <h2>Редактирование кромки</h2>
+            <div id="edgeTable"></div>
+            <p class="field__note">
+              Кромка связана с изделием. Изменения вносятся через «Редактировать». Стоимость материала и
+              кромления учитывается в итогах один раз.
+            </p>
+          </section>
+          <section class="form-block is-hidden" id="productionSection">
+            <div class="spec-section-head">
+              <div>
+                <h2 id="productionHeading">Стоимость производства</h2>
+                <p id="productionSubtitle" class="field__note">
+                  Общая стоимость производства по всему заказу
+                </p>
+              </div>
+              <span class="spec-tag spec-tag--warning" id="productionState">Не подтверждена</span>
+            </div>
+
+            <div class="spec-production-coverage">
+              <div>
+                <h3>Входит в сумму</h3>
+                <p>
+                  Основа, бумага, материал кромки для облицовки и выбранные производственные работы, включая
+                  обработку, кромление и покрытие.
+                </p>
+              </div>
+              <div>
+                <h3>Считается отдельно</h3>
+                <p>
+                  Шпон, готовые рубашки из шпона и кромка в рулоне. Отдельно учтённые составляющие перечислены
+                  для каждого изделия в запросе. Упаковка и услуги — отдельно.
+                </p>
+              </div>
+            </div>
+            <div id="productionRequest"></div>
+            <div id="productionInputs">
+              <h3 class="spec-production-step">Полученная стоимость</h3>
+              <div class="field-grid field-grid--two">
+                <label class="field"
+                  ><span class="field__label">Общая себестоимость от производства, ₽ с НДС</span
+                  ><input type="text" inputmode="decimal" id="productionCostInput"
+                /></label>
+                <label class="field"
+                  ><span class="field__label">Наценка на производство, %</span
+                  ><input type="text" inputmode="decimal" id="productionMarkupInput" value="50"
+                /></label>
+              </div>
+              <div id="productionSummary"></div>
+              <button type="button" class="secondary-button" id="confirmProduction">
+                Подтвердить стоимость для текущего состава
+              </button>
+              <p class="save-status" id="productionStatus" role="status"></p>
+            </div>
+          </section>
+          <section class="form-block">
+            <h2>Данные заказа</h2>
+            <details class="spec-admin">
+              <summary>
+                <strong>Менеджер и клиент</strong><small id="contactsPreview"></small
+                ><span>Заполнить / изменить</span>
+              </summary>
+              <div class="spec-admin-body">
+                <div class="field-grid field-grid--two">
+                  <label class="field"
+                    ><span class="field__label">Менеджер / ЛПР</span
+                    ><input id="managerNameInput" data-order type="text" autocomplete="name"
+                  /></label>
+                  <label class="field"
+                    ><span class="field__label">Филиал</span
+                    ><select id="branchSelect" data-order>
+                      <option value="">Выберите филиал</option>
+                      <option>Москва</option>
+                      <option>Санкт-Петербург</option>
+                      <option>Краснодар</option>
+                      <option>Другой филиал</option>
+                    </select></label
+                  >
+                  <label class="field"
+                    ><span class="field__label">Статус расчёта</span
+                    ><select id="orderStatusSelect" data-order>
+                      <option>Черновик</option>
+                      <option>Предварительный расчёт</option>
+                      <option>Готов к отправке клиенту</option>
+                    </select></label
+                  >
+                  <label class="field"
+                    ><span class="field__label">Имя / контактное лицо</span
+                    ><input id="clientNameInput" data-order type="text"
+                  /></label>
+                  <label class="field"
+                    ><span class="field__label">Телефон</span
+                    ><input id="clientPhoneInput" data-order type="tel"
+                  /></label>
+                  <label class="field"
+                    ><span class="field__label">Email</span
+                    ><input id="clientEmailInput" data-order type="email"
+                  /></label>
+                  <label class="field"
+                    ><span class="field__label">Тип клиента</span
+                    ><select id="clientTypeSelect" data-order>
+                      <option value="individual">Физлицо</option>
+                      <option value="company">Юрлицо</option>
+                    </select></label
+                  >
+                  <label class="field is-hidden" id="companyNameField"
+                    ><span class="field__label">Компания</span
+                    ><input id="companyNameInput" data-order type="text"
+                  /></label>
+                  <label class="field is-hidden" id="innField"
+                    ><span class="field__label">ИНН</span
+                    ><input id="clientInnInput" data-order type="text" inputmode="numeric"
+                  /></label>
+                </div>
+                <p class="field__note">Данные необязательны для скачивания спецификации.</p>
+              </div>
+            </details>
+            <details class="spec-admin">
+              <summary>
+                <strong>Упаковка и услуги</strong><small id="servicesPreview"></small
+                ><span>Заполнить / изменить</span>
+              </summary>
+              <div class="spec-admin-body">
+                <div class="field-grid field-grid--two">
+                  <label class="field"
+                    ><span class="field__label">Упаковка</span
+                    ><select id="packagingSelect" data-order>
+                      <option value="">Нет</option>
+                      <option>Жёсткая</option>
+                      <option>Глухая</option>
+                    </select></label
+                  ><label class="field is-hidden" id="packagingCostField"
+                    ><span class="field__label">Стоимость упаковки от производства с НДС, ₽</span
+                    ><input
+                      id="packagingCostInput"
+                      data-order
+                      type="text"
+                      inputmode="decimal"
+                      autocomplete="off"
+                    /><span class="field__note"
+                      >Общая стоимость упаковки заказа до наценки. Наценка 50% начисляется
+                      автоматически.</span
+                    ><span class="field__error is-hidden" id="packagingCostError"
+                      >Введите неотрицательную сумму, не более двух знаков после запятой.</span
+                    ></label
+                  >
+                </div>
+                <div class="spec-services">
+                  <label><input type="checkbox" data-order id="delivery" /> Доставка</label
+                  ><label><input type="checkbox" data-order id="installation" /> Монтаж</label
+                  ><label><input type="checkbox" data-order id="measurement" /> Замер</label
+                  ><label><input type="checkbox" data-order id="design" /> Конструкторские услуги</label
+                  ><label><input type="checkbox" data-order id="other" /> Другое</label>
+                </div>
+                <label class="field"
+                  ><span class="field__label">Комментарий к услугам</span
+                  ><textarea rows="3" id="servicesCommentInput" data-order></textarea>
+                </label>
+                <p class="field__note">
+                  Стоимость упаковки запрашивается у производства и вводится отдельно от стоимости
+                  изготовления изделий. Стоимость выбранных услуг уточняется.
+                </p>
+                <div id="servicesTable"></div>
+              </div>
+            </details>
+          </section>
+        </div>
+        <aside class="spec-summary">
+          <section class="form-block">
+            <div class="spec-section-head">
+              <h2>Итог заказа</h2>
+              <span class="spec-tag" id="summaryState"></span>
+            </div>
+            <div class="total-box">
+              <span id="totalLabel">Итого с НДС</span><strong id="orderTotal">—</strong
+              ><small id="orderVat">В том числе НДС: —</small>
+            </div>
+            <div id="orderBreakdown"></div>
+            <div class="spec-final-status is-hidden" id="finalOrderStatus">
+              <span>Итоговая стоимость заказа с НДС</span><strong>Уточняется</strong>
+            </div>
+            <p id="partialNote" class="field-warning is-hidden"></p>
+            <button class="next-step-button" id="downloadSpecification" type="button">
+              Скачать спецификацию в PDF</button
+            ><button class="secondary-button" id="downloadExcel" type="button">Скачать в Excel</button>
+            <p id="downloadStatus" class="save-status" role="status" aria-live="polite"></p>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <iframe id="calculationEngine" title="Расчёт позиции" hidden aria-hidden="true"></iframe>
+    <script src="../../vendor/pdfmake/pdfmake.min.js"></script>
+    <script src="../../vendor/pdfmake/vfs_fonts.js"></script>
+    <script src="../../js/core/specification-state.js?v=20261125-page-edit"></script>
+    <script src="../../js/core/quick-common.js"></script>
+    <script src="../../js/core/excel-export.js"></script>
+    <script src="../../js/core/flooring-pdf.js?v=20261217-logo"></script>
+    <script src="../../js/specification.js?v=20261217-audit"></script>
+    <script src="../../js/core/select-menu.js?v=20261217-310"></script>
+  </body>
+</html>

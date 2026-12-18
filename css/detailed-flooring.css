@@ -1,0 +1,129 @@
+/* Подробный расчёт инженерной доски */
+.mode-audience {
+  display: block;
+  margin-bottom: 6px;
+}
+.detailed-flooring-page .field__note:empty {
+  display: none;
+}
+.detailed-flooring-page .form-block > h2 + .field__note {
+  display: block;
+  margin: 0 0 18px;
+}
+.detailed-flooring-page .field-grid + .field-grid {
+  margin-top: 16px;
+}
+.detailed-flooring-page #customBaseThicknessField {
+  margin: 12px 0 0;
+}
+.detailed-flooring-page .area-summary {
+  margin-top: 16px;
+}
+@media (min-width: 761px) {
+  .detailed-flooring-page #baseThicknessField {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 14px;
+    align-items: start;
+  }
+  .detailed-flooring-page #baseThicknessField > :not(#customBaseThicknessField) {
+    grid-column: 1;
+  }
+  .detailed-flooring-page #customBaseThicknessField {
+    grid-column: 2;
+    grid-row: 1 / span 5;
+    margin: 0;
+  }
+}
+.detailed-flooring-page .price-category {
+  grid-template-columns: minmax(0, 1fr);
+}
+.detailed-flooring-page .selection-option > span {
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+.detailed-flooring-page .selection-option .field__note {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.detailed-flooring-page .file-target {
+  position: relative;
+  padding: 18px;
+  border: 1px dashed var(--line-dark);
+  border-radius: 12px;
+  text-align: center;
+}
+.detailed-flooring-page .file-target:focus-within {
+  outline: 2px solid currentColor;
+}
+.detailed-flooring-page .file-target > #filesInput {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.detailed-flooring-page #selectedFiles .uploaded-file {
+  width: 100%;
+}
+.detailed-flooring-page #selectedFiles small {
+  white-space: nowrap;
+  margin-left: auto;
+}
+.detailed-flooring-page .spec-list div {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  padding: 8px 0;
+}
+.detailed-flooring-page .spec-list dd {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.detailed-flooring-page #specAreaWithWaste,
+.detailed-flooring-page #specTotal {
+  font-size: 18px;
+  font-weight: 700;
+}
+.detailed-flooring-page #addToSpecButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.flooring-characteristics {
+  display: grid;
+  gap: 18px;
+}
+@media (min-width: 981px) {
+  .detailed-flooring-page .spec-note + .spec-note {
+    margin-top: 5px;
+  }
+  .detailed-flooring-page .spec-list div {
+    padding: 6px 0;
+  }
+}
+
+/* Цены в подробном расчёте доски */
+.detailed-flooring-page .price-reference {
+  padding: 0;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+}
+.detailed-flooring-page .price-reference > span:first-child {
+  font-size: 14px;
+  line-height: 1.25;
+  color: var(--text);
+}
+.detailed-flooring-page #retailPriceValue {
+  background: var(--soft);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.detailed-flooring-page #finalUnitPriceValue {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.15;
+}

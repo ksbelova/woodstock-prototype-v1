@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Краткий расчёт ориентировочной стоимости инженерной доски WOODSTOCK." />
+    <title>Инженерная доска — краткий расчёт WOODSTOCK</title>
+    <link rel="stylesheet" href="../../css/main.css?v=20261217-structure" />
+  </head>
+  <body>
+    <main class="start-page calc-page flooring-page quick-flooring-page">
+      <header class="page-head calc-head">
+        <div class="page-head__content">
+          <p class="kicker">WOODSTOCK · Краткий расчёт</p>
+          <h1>Инженерная доска</h1>
+          <p class="lead">
+            Выберите материал, раскладку и площадь помещения, чтобы узнать ориентировочную стоимость.
+          </p>
+        </div>
+        <a class="back-link" href="./product-type.html">Назад</a>
+      </header>
+
+      <section class="calc-layout">
+        <form class="calc-form" id="quickFlooringForm" novalidate>
+          <section class="form-block">
+            <h2>Шпон</h2>
+
+            <div class="field-grid field-grid--two">
+              <label class="field" id="materialTypeField">
+                <span class="field__label">Тип шпона</span>
+                <select id="materialTypeSelect">
+                  <option value="">Выберите тип шпона</option>
+                </select>
+              </label>
+
+              <div class="field autocomplete-field" id="speciesField">
+                <label class="field__label" for="speciesInput">Порода</label>
+                <div class="autocomplete-control">
+                  <input
+                    id="speciesInput"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Выберите шпон"
+                    aria-controls="speciesSuggestions"
+                    aria-expanded="false"
+                  />
+                  <button
+                    class="autocomplete-clear is-hidden"
+                    id="speciesClearButton"
+                    type="button"
+                    aria-label="Очистить наименование шпона"
+                  >
+                    ×
+                  </button>
+                  <div class="autocomplete-menu is-hidden" id="speciesSuggestions" role="listbox"></div>
+                </div>
+                <span class="field__note" id="speciesHint"></span>
+                <span class="field__error" id="speciesError"></span>
+              </div>
+            </div>
+
+            <div class="field-grid field-grid--two">
+              <label class="field" id="topLayerField">
+                <span class="field__label">Верхний слой</span>
+                <select id="topLayerSelect" disabled>
+                  <option value="">Выберите верхний слой</option>
+                </select>
+                <span class="field__note">Верхний слой отвечает за внешний вид пола: текстуру и цвет.</span>
+                <span class="field__note is-hidden" id="topLayerHint"></span>
+                <span class="field__error" id="topLayerError"></span>
+              </label>
+            </div>
+          </section>
+
+          <section class="form-block">
+            <h2>Раскладка, размер и метраж</h2>
+
+            <div class="form-subsection quick-layout-options">
+              <label class="field" id="patternField">
+                <span class="field__label">Раскладка</span>
+                <select id="patternSelect">
+                  <option value="">Выберите раскладку</option>
+                </select>
+                <span class="field__error" id="patternError"></span>
+              </label>
+
+              <div class="field is-hidden" id="customPatternField">
+                <label class="field__label" for="customPatternInput">Описание раскладки</label>
+                <textarea
+                  id="customPatternInput"
+                  rows="4"
+                  placeholder="Опишите желаемую раскладку и дополнительные требования"
+                ></textarea>
+                <span class="field__error" id="customPatternError"></span>
+
+                <div class="file-upload-box">
+                  <label class="field__label" for="customPatternFileInput">Материалы к раскладке</label>
+                  <input
+                    id="customPatternFileInput"
+                    type="file"
+                    multiple
+                    accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx"
+                  />
+                  <span class="field__note">План, схема раскладки или техническое задание.</span>
+                  <div class="uploaded-files is-hidden" id="customPatternFileName">Файлы не выбраны</div>
+                </div>
+              </div>
+
+              <p class="field-warning is-hidden" id="customPatternWarning">
+                Индивидуальная раскладка требует дополнительной проверки перед подтверждением заказа.
+              </p>
+
+              <div class="field-grid field-grid--two" id="boardSizeFields">
+                <label class="field" id="boardLengthField">
+                  <span class="field__label">Длина, мм</span>
+                  <input
+                    id="boardLengthInput"
+                    placeholder="Сначала выберите раскладку"
+                    type="number"
+                    step="0.01"
+                    inputmode="decimal"
+                    disabled
+                  />
+                  <span class="field__error" id="boardLengthError"></span>
+                </label>
+                <label class="field" id="boardWidthField">
+                  <span class="field__label">Ширина, мм</span>
+                  <input
+                    id="boardWidthInput"
+                    placeholder="Сначала выберите раскладку"
+                    type="number"
+                    step="0.01"
+                    inputmode="decimal"
+                    disabled
+                  />
+                  <span class="field__error" id="boardWidthError"></span>
+                </label>
+              </div>
+
+              <p class="field-warning is-hidden" id="boardWidthWarning">
+                Для ширины более 130 мм наличие подходящего материала проверяется при подтверждении заказа.
+              </p>
+            </div>
+
+            <div class="form-subsection quick-area-subsection">
+              <label class="field" id="roomAreaField">
+                <span class="field__label">Площадь помещения, м²</span>
+                <input
+                  id="roomAreaInput"
+                  placeholder="Введите площадь"
+                  type="number"
+                  min="0.01"
+                  step="0.01"
+                  inputmode="decimal"
+                />
+                <span class="field__note"
+                  >Укажите площадь, которую нужно покрыть этой доской. Участки с другими покрытиями не
+                  учитываются. Для больших объёмов заказа предусмотрена скидка. Размер скидки можно уточнить у
+                  менеджера.</span
+                >
+                <span class="field__error" id="roomAreaError"></span>
+              </label>
+              <input id="wasteInput" type="hidden" />
+
+              <div class="area-summary" id="areaSummary" aria-live="polite">
+                <span class="area-summary__label">Метраж с запасом</span>
+                <strong class="area-summary__value" id="areaWithWasteValue">—</strong>
+                <span class="area-summary__formula" id="areaWithWasteFormula"
+                  >Сначала выберите раскладку.</span
+                >
+              </div>
+            </div>
+          </section>
+
+          <section class="form-block">
+            <h2>Финишное покрытие</h2>
+            <label class="field" id="finishField">
+              <span class="field__label">Покрытие</span>
+              <select id="finishSelect">
+                <option value="">Выберите покрытие</option>
+              </select>
+              <span class="field__error" id="finishError"></span>
+              <span class="field__note is-hidden" id="finishDescription"></span>
+              <span class="field__note is-hidden" id="finishHint"></span>
+            </label>
+          </section>
+
+          <section class="form-block" id="contactBlock">
+            <h2>Контактная информация</h2>
+
+            <div class="field-grid field-grid--two">
+              <label class="field" id="nameField">
+                <span class="field__label">Имя *</span>
+                <input id="nameInput" type="text" autocomplete="name" placeholder="Ваше имя" />
+                <span class="field__error" id="nameError"></span>
+              </label>
+
+              <div class="field autocomplete-field" id="cityField">
+                <label class="field__label" for="cityInput">Город *</label>
+                <div class="autocomplete-control">
+                  <input
+                    id="cityInput"
+                    type="text"
+                    autocomplete="address-level2"
+                    placeholder="Введите город"
+                    aria-controls="citySuggestions"
+                    aria-expanded="false"
+                  />
+                  <div class="autocomplete-menu is-hidden" id="citySuggestions" role="listbox"></div>
+                </div>
+                <span class="field__error" id="cityError"></span>
+              </div>
+            </div>
+
+            <div class="field-grid field-grid--two">
+              <label class="field" id="phoneField">
+                <span class="field__label">Телефон *</span>
+                <input
+                  id="phoneInput"
+                  type="tel"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  maxlength="25"
+                  placeholder="+7, +375 или другой код страны"
+                />
+                <span class="field__error" id="phoneError"></span>
+              </label>
+
+              <label class="field" id="emailField">
+                <span class="field__label">Email</span>
+                <input
+                  id="emailInput"
+                  type="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  maxlength="254"
+                  placeholder="example@example.com"
+                />
+                <span class="field__error" id="emailError"></span>
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="field__label">Комментарии</span>
+              <textarea
+                id="commentInput"
+                rows="4"
+                placeholder="Дополнительные требования к инженерной доске"
+              ></textarea>
+            </label>
+
+            <div class="field file-upload-box">
+              <label class="field__label" for="filesInput">Файлы</label>
+              <span class="file-target">
+                <input
+                  id="filesInput"
+                  type="file"
+                  multiple
+                  accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx,.zip,.rar,.7z"
+                  aria-label="Выберите файлы"
+                />
+                <span class="field__note">Выберите или перетащите файл сюда</span>
+              </span>
+              <span class="field__note"
+                >Допустимые форматы файлов: .pdf, .dwg, .dxf, .jpg, .jpeg, .png, .doc, .docx, .xls, .xlsx,
+                .zip, .rar, .7z.</span
+              >
+              <span class="field__note"
+                >Чертёж, план, визуализация, техническое задание, таблица или другой файл по проекту.</span
+              >
+              <div class="uploaded-files is-hidden" id="selectedFiles">Файлы не выбраны</div>
+            </div>
+
+            <label class="field" for="managerContactInput">
+              <span class="contact-choice">
+                <input id="managerContactInput" type="checkbox" class="contact-choice__input" />
+                <span class="contact-choice__text">Хочу, чтобы менеджер связался со мной</span>
+              </span>
+            </label>
+
+            <label class="field" id="privacyField" for="privacyInput">
+              <span class="contact-choice">
+                <input id="privacyInput" type="checkbox" class="contact-choice__input" />
+                <span class="contact-choice__text"
+                  >Согласен на
+                  <a
+                    class="privacy-policy-link"
+                    href="https://www.woodstock.su/helpful/privacy_policy/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >обработку персональных данных</a
+                  ></span
+                >
+              </span>
+              <span class="field__error" id="privacyError"></span>
+            </label>
+          </section>
+        </form>
+
+        <aside class="spec-panel">
+          <div class="spec-panel__inner">
+            <h2 class="spec-title">Результат</h2>
+            <div class="total-box">
+              <span>Ориентировочная стоимость с НДС</span>
+              <strong id="resultTotal">—</strong>
+            </div>
+
+            <button class="next-step-button" id="getCalculationButton" type="button">Скачать расчёт</button>
+            <p class="save-status" id="saveStatus" aria-live="polite"></p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <dialog class="download-modal" id="downloadModal" aria-labelledby="downloadModalTitle">
+      <div class="download-modal__content">
+        <button class="download-modal__close" id="downloadModalClose" type="button" aria-label="Закрыть">
+          <span aria-hidden="true">×</span>
+        </button>
+
+        <h2 class="download-modal__title" id="downloadModalTitle">Спецификация скачана</h2>
+
+        <p class="download-modal__text">
+          Мы получили ваш расчёт. Менеджер WOODSTOCK проверит параметры. Если потребуется уточнение, мы
+          свяжемся с вами.
+        </p>
+
+        <p class="download-modal__legal">Расчёт является предварительным и не является публичной офертой.</p>
+
+        <div class="download-modal__contacts">
+          <strong>Остались вопросы?</strong>
+          <a href="tel:+74956171799">+7 (495) 617-17-99</a>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="../../vendor/pdfmake/pdfmake.min.js"></script>
+    <script src="../../vendor/pdfmake/vfs_fonts.js"></script>
+    <script src="../../js/core/flooring-core.js"></script>
+    <script src="../../js/core/quick-common.js"></script>
+    <script src="../../js/core/flooring-pdf.js?v=20261217-logo"></script>
+    <script src="../../js/quick-flooring.js?v=20261217-quick-6"></script>
+    <script src="../../js/core/select-menu.js?v=20261217-310"></script>
+  </body>
+</html>

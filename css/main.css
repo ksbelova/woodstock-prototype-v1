@@ -1,0 +1,12 @@
+/* Общие стили и стили разделов в порядке применения. */
+@import url("./base.css");
+@import url("./layout.css");
+@import url("./start.css");
+@import url("./components.css");
+@import url("./flooring.css");
+@import url("./responsive.css");
+@import url("./panels.css");
+@import url("./specification.css");
+@import url("./detailed-flooring.css");
+@import url("./select-menu.css");
+@import url("./quick-flooring.css");

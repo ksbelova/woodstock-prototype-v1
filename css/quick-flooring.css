@@ -1,0 +1,69 @@
+/* Краткий расчёт: компактный ритм внутри блока «Раскладка и метраж». */
+#quickFlooringForm .board-size-toggle {
+  margin-top: -20px;
+  margin-bottom: 0;
+}
+
+#quickFlooringForm .field-warning:not(.is-hidden) + .board-size-toggle {
+  margin-top: 24px;
+}
+
+#quickFlooringForm .quick-layout-options + .quick-area-subsection {
+  margin-top: 16px;
+  padding-top: 20px;
+}
+
+#quickFlooringForm .quick-area-subsection .area-summary {
+  margin-top: 16px;
+}
+
+#quickFlooringForm .quick-waste-hint {
+  margin-top: 16px;
+}
+
+/* Краткий расчёт доски */
+.quick-flooring-page .field__note:empty {
+  display: none;
+}
+.quick-flooring-page #quickFlooringForm .quick-area-subsection > .field {
+  margin-bottom: 0;
+}
+.quick-flooring-page #boardSizeFields {
+  margin-top: 16px;
+}
+.quick-flooring-page .file-target {
+  position: relative;
+  display: block;
+  padding: 18px;
+  border: 1px dashed var(--line-dark);
+  border-radius: 12px;
+  text-align: center;
+}
+.quick-flooring-page .file-target:focus-within {
+  outline: 2px solid currentColor;
+}
+.quick-flooring-page .file-target > #filesInput {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.quick-flooring-page #selectedFiles .uploaded-file {
+  width: 100%;
+}
+.quick-flooring-page .total-box {
+  margin-top: 0;
+  padding-top: 0;
+  border: 0;
+  background: transparent;
+}
+.quick-flooring-page .total-box strong {
+  font-weight: 700;
+}
+.privacy-policy-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
