@@ -1,0 +1,351 @@
+/* ========================================
+   Инженерная доска: служебные элементы
+======================================== */
+
+.flooring-page .page-head {
+  max-width: none;
+}
+
+.autocomplete-field {
+  position: relative;
+}
+
+.autocomplete-field input {
+  padding-right: 40px;
+}
+
+.autocomplete-clear {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.autocomplete-clear:hover,
+.autocomplete-clear:focus-visible {
+  color: var(--text);
+  background: var(--soft);
+  outline: none;
+}
+
+.save-status {
+  min-height: 18px;
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Поиск шпона */
+.autocomplete-control {
+  position: relative;
+}
+
+.autocomplete-menu {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 8px;
+  border: 1px solid #d7d7d7;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.14);
+}
+
+.autocomplete-option,
+.autocomplete-empty {
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+
+.autocomplete-option {
+  cursor: pointer;
+}
+
+.autocomplete-option:hover,
+.autocomplete-option:focus-visible {
+  background: #f3f3f1;
+  outline: none;
+}
+
+.autocomplete-empty {
+  color: #747474;
+}
+
+/* Группы параметров доски */
+.spec-groups {
+  display: grid;
+  gap: 18px;
+}
+
+.spec-group {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.spec-group:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.spec-group__title {
+  margin: 0 0 12px;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.spec-list--full .spec-list__nested {
+  padding-left: 18px;
+}
+
+.spec-list--full .spec-list__nested dt::before {
+  content: "— ";
+  color: var(--muted);
+}
+
+.spec-list--full .spec-list__nested--2 {
+  padding-left: 36px;
+}
+
+.spec-positions {
+  display: grid;
+}
+
+.spec-position-block {
+  padding: 16px 0 4px;
+  border-top: 1px solid var(--line);
+}
+
+.spec-position-block:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.spec-position-block__title {
+  margin: 0 0 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.spec-group--total .total-box {
+  margin-top: 0;
+}
+
+/* Дополнительные элементы инженерной доски. Базовые стили сохранены из v1. */
+.static-value,
+.price-reference {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fbfbfb;
+}
+
+.static-value {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.price-reference {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  margin: 16px 0;
+}
+
+.price-reference > span,
+.price-reference > small {
+  color: var(--muted);
+}
+.price-reference > strong {
+  font-size: 24px;
+  line-height: 1.15;
+}
+.price-reference .field-action {
+  margin-top: 8px;
+}
+.price-reference--result {
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+.subheading {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+.dynamic-adjustments {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.dynamic-adjustment-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fbfbfb;
+  font-size: 14px;
+}
+.dynamic-adjustment-row__label {
+  line-height: 1.4;
+}
+.dynamic-adjustment-row__right {
+  display: grid;
+  justify-items: end;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+.inline-percent-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+.inline-percent-control input {
+  width: 150px;
+  min-height: 38px;
+  padding: 8px 10px;
+  text-align: right;
+  box-sizing: border-box;
+}
+.adjustment-manual {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.3;
+}
+.adjustment-reset {
+  padding: 0;
+  color: var(--black);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.selection-options {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+.selection-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fbfbfb;
+  cursor: pointer;
+}
+.selection-option input {
+  width: 18px;
+  min-width: 18px;
+  height: 18px;
+  margin: 1px 0 0;
+  padding: 0;
+}
+.selection-option span {
+  display: grid;
+  gap: 3px;
+}
+.selection-option strong {
+  font-size: 14px;
+}
+.selection-option small {
+  color: var(--muted);
+}
+#finalUnitPriceInput {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+@media (max-width: 720px) {
+  .dynamic-adjustment-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .dynamic-adjustment-row__right {
+    justify-items: start;
+  }
+}
+/* Отступы раскрываемых полей */
+.field-reveal-target {
+  margin-top: 20px;
+}
+
+#priceWarnings strong {
+  display: block;
+  margin-bottom: 8px;
+}
+#priceWarnings ul {
+  margin: 0;
+  padding-left: 20px;
+}
+#priceWarnings li + li {
+  margin-top: 6px;
+}
+
+.spec-inline-note {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  .standard-size-values {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .field-grid--size-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .size-row__actions {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .standard-size-values {
+    grid-template-columns: 1fr;
+  }
+  .field-grid--size-row {
+    grid-template-columns: 1fr;
+  }
+  .size-row__actions {
+    padding-top: 0;
+  }
+}

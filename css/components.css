@@ -1,0 +1,817 @@
+/* ========================================
+   Ссылка «Назад»
+======================================== */
+
+.back-link {
+  flex: 0 0 auto;
+  margin-top: 8px;
+  padding-bottom: 2px;
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--muted);
+  border-bottom: 1px solid currentColor;
+}
+
+.back-link:hover {
+  color: var(--black);
+}
+
+.back-link:focus-visible {
+  color: var(--black);
+  outline: 2px solid var(--black);
+  outline-offset: 4px;
+  border-bottom-color: transparent;
+}
+
+/* ========================================
+   Блоки формы
+======================================== */
+
+.form-block {
+  min-width: 0;
+  padding: 26px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+}
+
+.form-block h2 {
+  margin-bottom: 22px;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.field {
+  min-width: 0;
+  margin-bottom: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.field__label {
+  display: block;
+  font-size: 14px;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.field__note {
+  max-width: 680px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  background: #fbfbfb;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  outline: none;
+}
+
+select {
+  padding-right: 44px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23747474' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+textarea {
+  resize: vertical;
+  line-height: 1.45;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--line-dark);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--black);
+  background: var(--white);
+}
+
+input:disabled,
+select:disabled {
+  color: var(--muted);
+  background: var(--soft);
+  cursor: not-allowed;
+}
+
+input[readonly] {
+  color: var(--text);
+  background: var(--soft);
+  cursor: default;
+}
+
+input[readonly]:focus {
+  border-color: var(--line-dark);
+  background: var(--soft);
+}
+
+/* ========================================
+   Сетки формы
+======================================== */
+
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.field-grid > .field {
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.form-block > .field-grid:not(.is-hidden),
+.form-block > .conditional-block:not(.is-hidden) {
+  margin-bottom: 20px;
+}
+
+.form-block > .field-grid:last-child,
+.form-block > .conditional-block:last-child {
+  margin-bottom: 0;
+}
+
+.field-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ========================================
+   Условные состояния и предупреждения
+======================================== */
+
+.is-hidden {
+  display: none !important;
+}
+
+.field-warning {
+  margin: 4px 0 0;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--black);
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-line);
+  border-radius: 14px;
+}
+
+/* Индивидуальная раскладка: убираем двойной нижний отступ у поля
+   и отделяем информационное сообщение единым вертикальным ритмом. */
+#customPatternField {
+  margin-bottom: 0;
+}
+
+#customPatternField .file-upload-box {
+  margin-top: 16px;
+  margin-bottom: 0;
+  display: grid;
+  gap: 8px;
+}
+
+#customPatternWarning:not(.is-hidden) {
+  margin-top: 24px;
+}
+
+/* ========================================
+   Панель расчёта
+======================================== */
+
+.spec-panel {
+  position: sticky;
+  top: 24px;
+}
+
+.spec-panel__inner {
+  padding: 26px;
+  background: var(--white);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+}
+
+.spec-panel .kicker {
+  color: var(--muted);
+}
+
+.spec-title {
+  margin: 0 0 24px;
+  font-size: 28px;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.empty-spec {
+  min-height: 180px;
+  padding: 22px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--muted);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.spec-content {
+  display: block;
+}
+
+.spec-list {
+  margin: 0;
+  display: grid;
+  gap: 0;
+}
+
+.spec-list div {
+  padding: 13px 0;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.spec-list dt {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.spec-list dd {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text);
+  text-align: right;
+}
+
+.spec-value-note {
+  display: block;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.formula-box {
+  margin-top: 22px;
+  padding: 16px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.formula-box span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.formula-box p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.total-box {
+  margin-top: 18px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 6px;
+}
+
+.total-box span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.total-box strong {
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+}
+
+.total-box small {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.spec-note {
+  margin: 18px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* ========================================
+   Кнопки
+======================================== */
+
+.next-step-button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 22px;
+  padding: 13px 16px;
+  font-size: 14px;
+  color: var(--white);
+  background: var(--black);
+  border: 1px solid var(--black);
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.next-step-button:hover {
+  background: #333333;
+}
+
+.next-step-button:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 3px;
+}
+
+.next-step-button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* ========================================
+   Загрузка файлов
+======================================== */
+
+.file-upload-box {
+  margin-bottom: 20px;
+}
+
+input[type="file"] {
+  min-height: 48px;
+  padding: 7px 10px;
+  overflow: hidden;
+  color: var(--text);
+  background: #fbfbfb;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: var(--line-dark);
+}
+
+input[type="file"]:focus {
+  border-color: var(--black);
+  background: var(--white);
+}
+
+input[type="file"]::file-selector-button {
+  min-height: 32px;
+  margin: 0 10px 0 0;
+  padding: 6px 11px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid var(--line-dark);
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    border-color 0.16s ease,
+    background-color 0.16s ease;
+}
+
+input[type="file"]::file-selector-button:hover {
+  border-color: var(--black);
+  background: var(--soft);
+}
+
+.uploaded-files {
+  min-height: 48px;
+  margin-top: 10px;
+  padding: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.uploaded-files > span {
+  max-width: 100%;
+  padding: 7px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.uploaded-file__name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.uploaded-file__remove {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.uploaded-file__remove:hover,
+.uploaded-file__remove:focus-visible {
+  color: var(--text);
+  background: var(--soft);
+  outline: none;
+}
+
+/* ========================================
+   Скрытый контент для доступности
+======================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ========================================
+   Инженерная доска: валидация и полная спецификация
+======================================== */
+
+.field__error {
+  min-height: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9f2f2f;
+}
+
+.field__error:empty {
+  display: none;
+}
+
+.field--invalid input,
+.field--invalid select,
+.field--invalid textarea {
+  border-color: #b45a55;
+  background: #fff8f7;
+}
+
+.field--invalid input:focus,
+.field--invalid select:focus,
+.field--invalid textarea:focus {
+  border-color: #8e302b;
+}
+
+.spec-list--full {
+  max-height: none;
+  overflow: visible;
+  padding-right: 0;
+}
+
+.spec-list--full dd {
+  overflow-wrap: anywhere;
+}
+
+.price-breakdown {
+  margin-top: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+.price-breakdown > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.price-breakdown span {
+  color: var(--muted);
+}
+
+.price-breakdown strong {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: right;
+}
+
+.next-step-button:disabled {
+  color: var(--muted);
+  background: var(--soft);
+  border-color: var(--line);
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+@media (max-width: 980px) {
+  .spec-list--full {
+    max-height: none;
+  }
+}
+
+/* ========================================
+   Инженерная доска: раскладка, размер и метраж
+======================================== */
+
+.form-subsection + .form-subsection {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.form-subsection__title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.area-summary {
+  margin-top: 4px;
+  padding: 16px 18px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 18px;
+  align-items: end;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.area-summary__label {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.area-summary__value {
+  grid-row: span 2;
+  font-size: 26px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.area-summary__formula {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+@media (max-width: 720px) {
+  .area-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .area-summary__value {
+    grid-row: auto;
+  }
+}
+
+/* Блок цены инженерной доски */
+.field-action {
+  justify-self: start;
+  margin-top: 2px;
+  padding: 0;
+  color: var(--black);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+/* Примечание под итогом */
+.area-summary + .field__note {
+  margin-top: 16px;
+}
+
+.price-preview {
+  margin-top: 18px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 10px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.price-preview > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.price-preview span {
+  color: var(--muted);
+}
+
+.price-preview strong {
+  font-size: 14px;
+  font-weight: 600;
+  text-align: right;
+}
+.price-change-note {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+/* Модальное окно после скачивания спецификации */
+.download-modal {
+  width: min(560px, calc(100% - 32px));
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  color: var(--text);
+  background: #ffffff;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+}
+
+.download-modal::backdrop {
+  background: rgba(0, 0, 0, 0.48);
+}
+
+.download-modal__content {
+  position: relative;
+  padding: 40px;
+}
+
+.download-modal__close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--text);
+  background: transparent;
+  font: inherit;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.download-modal__close:hover {
+  background: var(--soft);
+}
+
+.download-modal__close:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.download-modal__title {
+  max-width: 430px;
+  margin: 0 48px 18px 0;
+  font-size: clamp(24px, 4vw, 32px);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.download-modal__text,
+.download-modal__legal {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.download-modal__contacts {
+  margin: 28px 0;
+  padding: 20px;
+  display: grid;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--soft);
+}
+
+.download-modal__contacts strong {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.download-modal__contacts a {
+  width: fit-content;
+  color: inherit;
+  font-size: 15px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.download-modal__legal {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 560px) {
+  .download-modal__content {
+    padding: 32px 24px 28px;
+  }
+
+  .download-modal__close {
+    top: 12px;
+    right: 12px;
+  }
+}
+
+/* Связь с менеджером и согласие на обработку данных */
+.field .contact-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  background: #fbfbfb;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  cursor: pointer;
+}
+.field .contact-choice .contact-choice__input {
+  width: auto;
+  min-width: 18px;
+  min-height: 18px;
+  margin: 1px 0 0;
+  padding: 0;
+}
+.field .contact-choice .contact-choice__text {
+  font-size: 14px;
+  line-height: 1.45;
+}

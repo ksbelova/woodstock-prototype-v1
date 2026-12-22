@@ -1,0 +1,145 @@
+/* ========================================
+   Адаптивность
+======================================== */
+
+@media (max-width: 1100px) {
+  .field-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 980px) {
+  .calc-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .start-page {
+    min-height: auto;
+    padding: 56px 20px 48px;
+    align-content: start;
+    gap: 48px;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .lead {
+    font-size: 19px;
+  }
+
+  .mode-card,
+  .product-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 22px;
+  }
+
+  .mode-card__action,
+  .product-card__action {
+    width: fit-content;
+  }
+
+  .product-card__number {
+    margin-bottom: -4px;
+  }
+
+  .page-head {
+    position: relative;
+    display: block;
+    padding-top: 40px;
+  }
+
+  .page-head .back-link {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 0;
+  }
+
+  .calc-page {
+    padding-top: 56px;
+  }
+
+  .calc-head {
+    position: relative;
+    display: block;
+    padding-top: 40px;
+  }
+
+  .calc-head .back-link {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 0;
+  }
+
+  .field-grid,
+  .field-grid--two {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-list div {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-list dd {
+    text-align: left;
+  }
+
+  .total-box strong {
+    font-size: 30px;
+  }
+
+  input[type="file"] {
+    padding: 7px 8px;
+  }
+
+  input[type="file"]::file-selector-button {
+    margin-right: 7px;
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .uploaded-files {
+    padding: 12px;
+  }
+
+  .uploaded-files > span {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .uploaded-file__name {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 420px) {
+  .start-page {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .mode-card,
+  .product-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .mode-card__title,
+  .product-card__title {
+    font-size: 20px;
+  }
+}

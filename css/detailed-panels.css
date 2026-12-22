@@ -1,0 +1,537 @@
+/* Подробный расчёт плит */
+.detailed-panels-page .form-block > h2 + .field__note {
+  display: block;
+  margin: 0 0 16px;
+  max-width: none;
+}
+.detailed-panels-page #detailedProductBlock > .field,
+.detailed-panels-page #finishCommonFields > .field {
+  grid-column: 1/-1;
+  width: 100%;
+}
+.detailed-panels-page select {
+  width: 100%;
+  min-width: 0;
+  appearance: none;
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='m4 6 4 4 4-4' stroke='%23666' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px 16px;
+}
+.detailed-panels-page .field {
+  min-width: 0;
+  align-content: start;
+  align-self: start;
+  grid-auto-rows: max-content;
+}
+.detailed-panels-page .field__note,
+.detailed-panels-page .field__error {
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.detailed-panels-page .field__note strong {
+  font-weight: 400;
+}
+.detailed-panels-page .field__note:empty,
+.detailed-panels-page .field__error:empty {
+  display: none;
+}
+.detailed-panels-page .form-block:has(#veneerTypeSelect),
+.detailed-panels-page #attachedEdgeFields,
+.detailed-panels-page #separateEdgeFields {
+  align-items: start;
+  align-content: start;
+}
+.detailed-panels-page .form-block:has(#veneerTypeSelect) > h2 {
+  margin-bottom: 6px;
+}
+.detailed-panels-page #veneerTypeField,
+.detailed-panels-page #veneerAField,
+.detailed-panels-page #veneerThicknessField,
+.detailed-panels-page #veneerAPricePositionField,
+.detailed-panels-page #veneerCutField,
+.detailed-panels-page #layoutField,
+.detailed-panels-page #veneeredSidesField,
+.detailed-panels-page #reverseSideField,
+.detailed-panels-page .field:has(> #veneerBModeSelect),
+.detailed-panels-page #veneerBSearchField,
+.detailed-panels-page #veneerBPricePositionField,
+.detailed-panels-page #veneerBRoughThicknessField,
+.detailed-panels-page #veneerBCutField,
+.detailed-panels-page #layoutBField {
+  margin: 0;
+}
+.detailed-panels-page .form-block:has(#veneerTypeSelect) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.detailed-panels-page .form-block:has(#veneerTypeSelect) > h2,
+.detailed-panels-page #layoutTzFields,
+.detailed-panels-page #veneerInfoMessages {
+  grid-column: 1/-1;
+}
+.detailed-panels-page .form-block:has(#veneerTypeSelect) > .field-grid:not(.is-hidden) {
+  display: contents;
+}
+.detailed-panels-page :is(#veneerASuggestions, #veneerBSuggestions) .autocomplete-option {
+  padding: 10px 12px;
+}
+.detailed-panels-page :is(.veneer-suggestion-price, .woodstock-select-option-description) {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.875em;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.detailed-panels-page :is(#veneerAPricePositionSelect, #veneerBPricePositionSelect) {
+  text-overflow: ellipsis;
+}
+.detailed-panels-page #veneerTypeField {
+  order: 1;
+  grid-column: 1;
+}
+.detailed-panels-page #veneerAField {
+  order: 2;
+  grid-column: 2;
+}
+.detailed-panels-page #veneerThicknessField {
+  order: 3;
+  grid-column: 1;
+}
+.detailed-panels-page #veneerAPricePositionField {
+  order: 4;
+  grid-column: 2;
+}
+.detailed-panels-page #veneerCutField {
+  order: 5;
+  grid-column: 1;
+}
+.detailed-panels-page #layoutField {
+  order: 6;
+  grid-column: 2;
+}
+.detailed-panels-page #veneeredSidesField {
+  order: 7;
+  grid-column: 1;
+}
+.detailed-panels-page #reverseSideField,
+.detailed-panels-page .field:has(> #veneerBModeSelect) {
+  order: 8;
+  grid-column: 2;
+}
+.detailed-panels-page #veneerBSearchField {
+  order: 9;
+  grid-column: 1;
+}
+.detailed-panels-page #veneerBPricePositionField {
+  order: 10;
+  grid-column: 2;
+}
+.detailed-panels-page #veneerBRoughThicknessField {
+  order: 11;
+  grid-column: 1/-1;
+}
+.detailed-panels-page #veneerBCutField {
+  order: 12;
+  grid-column: 1;
+}
+.detailed-panels-page #layoutBField {
+  order: 13;
+  grid-column: 2;
+}
+.detailed-panels-page #layoutTzFields {
+  order: 14;
+}
+.detailed-panels-page #veneerInfoMessages {
+  order: 15;
+}
+.detailed-panels-page #attachedEdgeFields:not(.is-hidden),
+.detailed-panels-page #separateEdgeFields:not(.is-hidden) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.detailed-panels-page #attachedEdgeFields > .field-grid:not(.is-hidden),
+.detailed-panels-page #separateEdgeFields > .field-grid:not(.is-hidden) {
+  display: contents;
+}
+.detailed-panels-page .field:has(> #edgeSidesSelect) {
+  order: 1;
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+}
+.detailed-panels-page #edgeSideDiagram {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+}
+.detailed-panels-page .field:has(> #edgeTypeSelect),
+.detailed-panels-page .field:has(> #separateEdgeTypeSelect) {
+  order: 2;
+  grid-column: 1/-1;
+}
+.detailed-panels-page .field:has(#edgeMaterialInput) {
+  order: 3;
+  grid-column: 1/-1;
+}
+.detailed-panels-page .field:has(#separateEdgeMaterialInput) {
+  order: 3;
+  grid-column: 1;
+}
+.detailed-panels-page .field:has(> #separateEdgeMetersInput) {
+  order: 4;
+  grid-column: 2;
+}
+.detailed-panels-page #edgeThicknessField,
+.detailed-panels-page #separateEdgeThicknessField {
+  order: 5;
+  grid-column: 1;
+}
+.detailed-panels-page #edgeWidthField,
+.detailed-panels-page #edgeOrderWidthField,
+.detailed-panels-page #separateEdgeWidthField,
+.detailed-panels-page #separateEdgeOrderWidthField {
+  order: 6;
+  grid-column: 2;
+}
+.detailed-panels-page .field:has(#attachedEdgeMetersSummary) {
+  display: none !important;
+}
+.detailed-panels-page #positionEdgeToggle,
+.detailed-panels-page #positionFinishToggle,
+.detailed-panels-page #positionEdgeOverrides,
+.detailed-panels-page #positionFinishOverrides {
+  display: none !important;
+}
+.detailed-panels-page .file-target {
+  position: relative;
+  display: block;
+  padding: 18px;
+  border: 1px dashed var(--line-dark);
+  border-radius: 12px;
+  text-align: center;
+}
+.detailed-panels-page .file-target:focus-within {
+  outline: 2px solid currentColor;
+}
+.detailed-panels-page .file-target > input[type="file"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.detailed-panels-page .uploaded-file {
+  width: 100%;
+}
+.detailed-panels-page .uploaded-file small {
+  white-space: nowrap;
+  margin-left: auto;
+}
+.detailed-panels-page .spec-panel,
+.detailed-panels-page .spec-panel__inner,
+.detailed-panels-page .spec-groups {
+  max-height: none;
+  overflow: visible;
+}
+.detailed-panels-page .spec-list div {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  padding: 8px 0;
+}
+.detailed-panels-page .spec-list dd {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.detailed-panels-page [hidden],
+.detailed-panels-page .is-hidden {
+  display: none !important;
+}
+.detailed-panels-page .size-row.is-collapsed > :not(.size-row__header) {
+  display: none !important;
+}
+.detailed-panels-page [data-size-collapse] {
+  white-space: nowrap;
+}
+.detailed-panels-page .size-row__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 12px;
+}
+.detailed-panels-page .size-row__header > strong {
+  min-width: 0;
+  align-self: center;
+  overflow-wrap: anywhere;
+}
+.detailed-panels-page .size-row__header > span {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.detailed-panels-page .size-row:not(.is-collapsed) > .size-row__header {
+  margin-bottom: 16px;
+}
+.detailed-panels-page .standard-size-list--row.standard-size-list--invalid {
+  outline: 1px solid #b42318;
+  outline-offset: 4px;
+}
+.detailed-panels-page .size-row[data-transition-conflict] {
+  outline: 1px solid #b42318;
+}
+.detailed-panels-page #detailedSizeTransitionBlock {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+}
+.detailed-panels-page #detailedSizeTransitionBlock > p {
+  margin: 0;
+}
+.detailed-panels-page #veneerOneSideUnavailable {
+  color: var(--muted);
+}
+.detailed-panels-page .size-row > [data-size-manufacturing-field] {
+  margin-bottom: 16px;
+}
+.detailed-panels-page .size-row > .standard-size-list {
+  margin-bottom: 16px;
+}
+.detailed-panels-page .size-row__extra {
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 16px;
+}
+.detailed-panels-page .size-row__extra > .field__note,
+.detailed-panels-page .size-row__extra > .field__error {
+  margin: 0;
+}
+body.detailed-panels-page:not(.quick-panels-page) .plate-page .field-grid--size-row > .field {
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  grid-auto-rows: auto;
+  align-self: stretch;
+  align-content: normal;
+}
+.detailed-panels-page .size-field-messages {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+}
+.detailed-panels-page .size-field-messages > :is(.field__note, .field__error) {
+  margin: 0;
+}
+.detailed-panels-page .size-field-messages:not(:has(> :not(.is-hidden):not([hidden]):not(:empty))),
+.detailed-panels-page [data-detailed-size-messages]:not(:has(> :not(:empty))) {
+  display: none;
+}
+.detailed-panels-page [data-detailed-size-messages]:has(> :not(:empty)) {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+.detailed-panels-page [data-detailed-size-messages] > p {
+  margin: 0;
+}
+.detailed-panels-page #sizeGroupFields > .field {
+  margin: 0;
+}
+.detailed-panels-page #sizeGroupFields > p {
+  margin: 0;
+}
+.detailed-panels-page #attachedEdgeFields .field,
+.detailed-panels-page #separateEdgeFields .field {
+  margin: 0;
+}
+.detailed-panels-page #finishParameterFields {
+  gap: 14px;
+}
+.detailed-panels-page #enamelParameterFields > * {
+  grid-column: 1 / -1;
+}
+.detailed-panels-page #enamelColorFields > .field,
+.detailed-panels-page #enamelColorNote {
+  margin: 0;
+}
+.detailed-panels-page #enamelColorFields:has(> #enamelBackColorField.is-hidden) > #enamelColorField,
+.detailed-panels-page #enamelColorNote {
+  grid-column: 1 / -1;
+}
+.detailed-panels-page #enamelColorNote {
+  max-width: none;
+}
+@media (min-width: 761px) {
+  .detailed-panels-page #enamelColorFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 651px) {
+  .detailed-panels-page .field-grid--size-row {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 0.7fr);
+  }
+}
+@media (max-width: 650px) {
+  body.detailed-panels-page:not(.quick-panels-page) .plate-page .field-grid--size-row > .field {
+    grid-row: auto;
+    grid-template-rows: none;
+    align-self: start;
+  }
+  .detailed-panels-page .field-grid--size-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .detailed-panels-page .size-row__header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .detailed-panels-page .size-row__header > span {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}
+.detailed-panels-page [data-size-details] {
+  display: none !important;
+}
+.detailed-panels-page #sizeGroupFields {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+.detailed-panels-page .size-row .field__error:empty,
+.detailed-panels-page .size-row .field__note:empty {
+  display: none;
+}
+.detailed-panels-page .file-target.field--invalid {
+  border-color: #b42318;
+}
+.detailed-panels-page #veneerConsumptionList:empty {
+  display: none;
+}
+@media (max-width: 650px) {
+  .detailed-panels-page .form-block:has(#veneerTypeSelect),
+  .detailed-panels-page #attachedEdgeFields:not(.is-hidden),
+  .detailed-panels-page #separateEdgeFields:not(.is-hidden) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .detailed-panels-page .form-block:has(#veneerTypeSelect) .field-grid > .field,
+  .detailed-panels-page #attachedEdgeFields .field,
+  .detailed-panels-page #separateEdgeFields .field {
+    grid-column: 1/-1;
+  }
+  .detailed-panels-page .field:has(> #edgeSidesSelect) {
+    display: flex;
+    flex-direction: column;
+  }
+  .detailed-panels-page .size-row__header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+.detailed-panels-page .detailed-size-delete-dialog {
+  max-width: min(440px, calc(100vw - 32px));
+  border: 1px solid var(--line-dark);
+  border-radius: 16px;
+  padding: 24px;
+  color: inherit;
+  background: #fff;
+}
+.detailed-panels-page .detailed-size-delete-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+.detailed-panels-page .detailed-size-delete-dialog h3 {
+  margin: 0 0 12px;
+}
+.detailed-panels-page .detailed-size-delete-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+.detailed-panels-page .detailed-size-delete-actions button {
+  cursor: pointer;
+  padding: 10px 18px;
+  border: 1px solid var(--line-dark);
+  border-radius: 8px;
+}
+
+/* Результат */
+.detailed-panels-page .panel-result-category {
+  margin: -12px 0 18px;
+}
+.detailed-panels-page #specTotal {
+  font-size: 18px;
+  font-weight: 700;
+}
+.detailed-panels-page .spec-list--full .spec-list__nested dt::before {
+  content: none;
+}
+.detailed-panels-page #veneerConsumptionEditor {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.detailed-panels-page #veneerConsumptionToggle {
+  justify-self: start;
+}
+.detailed-panels-page #veneerConsumptionList .adjustment-manual:empty {
+  display: none;
+}
+@media (min-width: 981px) {
+  .detailed-panels-page .spec-list div {
+    padding: 6px 0;
+  }
+}
+
+/* Подсказки и группы параметров */
+.detailed-panels-page [data-size-transition-qty-note] {
+  white-space: pre-line;
+}
+.detailed-panels-page #specVisibleOperations > .spec-group:first-child {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.detailed-panels-page #specVisibleCharacteristics .spec-position-block {
+  margin-top: 8px;
+}
+.detailed-panels-page .spec-list div {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+}
+.detailed-panels-page .spec-list dd {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Цены */
+.detailed-panels-page #detailedPriceBlock .price-reference {
+  padding: 0;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+}
+.detailed-panels-page #detailedPriceBlock .price-reference > span:first-child {
+  font-size: 14px;
+  line-height: 1.25;
+  color: var(--text);
+}
+.detailed-panels-page #detailedPriceBlock #retailPriceValue {
+  background: var(--soft);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.detailed-panels-page #detailedPriceBlock #finalPriceValue {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.detailed-panels-page #detailedPriceBlock > h2 + .field__note {
+  margin-bottom: 18px;
+}
+
+#baseProductionCostHint:not(.is-hidden) + #calibrationFields {
+  margin-top: 20px;
+}
